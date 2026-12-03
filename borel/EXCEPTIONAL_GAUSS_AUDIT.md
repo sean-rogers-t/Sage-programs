@@ -1,0 +1,59 @@
+# Independent audit of the crosspolytope argument
+
+I found no gap in the [geometric argument](EXCEPTIONAL_GAUSS_WORK.md) for \(F_4,E_8\). In particular, the ordered effective adjoint monodromies are \(S_{384}\) and \(S_{328320}\). The two corresponding reduced affine branch hypersurfaces have degrees \(1536\) and \(2626560\), taking projective closures in the ordinary Cartan compactification. For \(F_4\) there is also a [separate proof of symmetric monodromy by Frobenius permutations](F4_ARITHMETIC_MONODROMY.md). This audit checks the critical-divisor and generic-fold assertions in \(E_6,E_7\) as well. The crosspolytope proof of uniqueness is specific to the stated \(F_4,E_8\) setting. All checks here are internal mathematical or computational checks. Priority has not been assessed.
+
+## Independent calculation
+
+Run from this directory with Python 3 and SymPy.
+
+~~~sh
+python tools/audit_exceptional_gauss_euclidean.py
+python tools/check_e8_adjoint_torus_degree.py
+~~~
+
+I ran both. The [new checker](tools/audit_exceptional_gauss_euclidean.py) reuses the proposed witness inputs only. It constructs the roots as Euclidean vectors, converts to Bourbaki coordinates and takes the appropriate subspaces for \(E_6,E_7\). It recovers each degree-bounded section by interpolation of scalar determinants, verifies irreducibility by Frobenius powers and gcd, and recovers the second section's kernel by row reduction. The prime is 1009. The derivative below is that of \(X^{n+1}J(z'X^v)\) at the specified simple root, and the kernel vector has its last coordinate normalized to one.
+
+| Type | Irreducible degree | Derivative | Kernel cubic |
+|---|---:|---:|---:|
+| \(F_4\) | 10 | 110 | 644 |
+| \(E_6\) | 14 | 948 | 56 |
+| \(E_7\) | 16 | 134 | 570 |
+| \(E_8\) | 18 | 201 | 317 |
+
+The \(E_8\) section coefficients in descending order are
+\[
+795,544,302,894,225,759,520,887,154,434,194,530,926,111,473,855,799,55,765.
+\]
+The second \(E_8\) kernel vector is \((693,525,656,91,530,815,421,1)\). The matrices of symmetric squares of the long-coroot orbit have full rank already modulo 1009, hence full rational rank.
+
+For facet separation, form every orthogonal pair of long roots \(r,s\). Its midpoint is the center of a crosspolytope facet and \((r-s)/2\) is one of the tangential axes. The checker verifies the supporting height, exposed vertices, orthonormality and first lower layer directly. This constructs 24 and 2160 frames up to signs and permutations of the tangential axes, exhausting the corresponding oriented facets by the [\(F_4\)](F4_MIXTURE_DEGREES.md) and [\(E_8\)](E8_ADJOINT_TORUS_DEGREE.md) counts. The separate \(E_8\) degree script recovers both facet orbits and all \(17280\cdot3+2160\cdot128=328320\) units of normalized volume.
+
+At the proposed normal modulo \(1000003\), let \(h\) be its pairing with the facet center and \(v_j\) the pairings with the tangential axes. Common rescaling by four clears denominators. Start with \(f(X)=X\). For each axis set \(a=4(h^2-v_j^2)\) and replace \(f\) by
+\[
+ f(X+\sqrt a) f(X-\sqrt a).
+\]
+The product is computed over the prime field by splitting the binomial expansion into even and odd powers of \(\sqrt a\). Evaluation at \(ch\) is the complete sign product, including cases with \(h=0\) or a zero radicand. In both types precisely the centers \(\pm e_n\) are admitted. This independent test avoids Weyl frame propagation and a choice of square roots in finite fields.
+
+## Why these calculations suffice
+
+**Irreducibility.** A successful section alone can hide a factor constant in its direction. Here Cauchy–Binet bounds every exponent by \(n+1\) in absolute value along the first long coroot, since only one root can contribute \(2\) to an independent set and similarly for \(-2\). Reaching both extremes proves width preservation. Weyl invariance transports that equality to every direction of the orbit. Product widths add, so no factor can lose width on these sections. Two nonunits would supply two nonzero exponent differences. The product of the corresponding linear forms must vanish on the entire orbit by irreducibility of the specialized polynomial, contradicting the rational symmetric-square span. This also excludes repeated factors. Absolute irreducibility follows from the smooth rational point on the determinant zero locus, since transitive Frobenius conjugates would all contain it. A hypothetical complex factorization descends to algebraic numbers by the Nullstellensatz on a finite system of coefficient equations, including nonvanishing conditions for two terms of each nonunit. At a prime over 1009, scale each factor to primitive integral content. The content law and width equality ensure two nonunits survive, impossible over the algebraic closure of the residue field.
+
+**Transversality.** The simple sectional root lifts by Hensel. A nonzero minor at reduction fixes the one-dimensional kernel on a local chart at the lift. For symmetric \(H\) of corank one, the adjugate is a nonzero scalar times the outer square of a kernel vector. The cubic check therefore detects the derivative of \(J\) in the logarithmic kernel direction. It proves transversality at some characteristic-zero point and hence on a dense open of the irreducible divisor. It gives a local fold. Counting other folds with the same value requires a separate argument.
+
+**Boundary bookkeeping.** Finite projective extension follows from base-point freeness and ampleness. At a simplex face the root columns are linearly independent. At a crosspolytope facet all tangential components can vanish only at signs, where \(c+2\sum\pm1\ne0\). No lower support is missing. This proves finiteness over the affine target since the zero-exponent section vanishes precisely at infinity. The determinant section of \(n\Delta\) has no boundary divisor as a component, since its facet restriction is nonsingular as a matrix at positive identity weights. Its divisor therefore has support exactly the closure of the ordinary critical divisor, with multiplicity one by the torus calculation. The projective map itself can ramify normally at infinity. Adding this ramification to the ordinary critical closure would give the wrong count.
+
+On a simplex facet interior the determinant never vanishes by independence. On the crosspolytope facet, two or more \(x_j=0\) have too small a dimension to dominate the proposed hypersurface \(B\) in the hyperplane at infinity, and exactly one zero gives nonzero determinant. The remaining equation is irreducible on the covering torus. Indeed the last \(s_d\) satisfies \(s_d^2-(2/y_d)s_d+1=0\) after localizing at \(y_d\ne0\). The simple generic zero of \(1-y_d\) makes the discriminant nonsquare and the monic quotient embeds in its generic field. This also proves the facet equation is generically reduced. In \(E_8\) quotienting by simultaneous negation gives the actual facet torus. Differences of facet vertices generate \(D_7\), the entire tangent character lattice. No further index is hidden in the normal reconstruction.
+
+**Which critical points lie above a general boundary value?** Finiteness gives the expected image dimension. In characteristic zero a dense open of the smooth source maps with full differential rank into smooth points of \(B\), and the exceptional complement cannot dominate \(B\). The normal \(b\) is unique up to scale there. Its variation gives nonlinearity, excluding all lower orbits, whose supports span proper linear spaces in the target at infinity. The squares \(1-b_j^2\) in the normalized frame recover the \(y_j\) up to signs. The linear relation fixes the signs generically up to precisely the allowed simultaneous negation when \(c=0\). This gives one point on the standard facet.
+
+The separate sign-product test rules out equality with any nonopposite facet image. A finite-field witness alone would need care if it lived only on an extraneous component. Here it lifts by choosing \(d-1\) units \(y_j\), imposing the linear relation, and lifting the nonzero \(b_j\) as simple square roots. Setting \(x_j=2/y_j,\ w_j=-b_jx_j\) then gives actual invertible torus coordinates \(s_j=(x_j+w_j)/2\). The rational formula for the normal extends there, whether or not this particular value is smooth on \(B\). Equality of facet images would impose the closed sign condition on the dense smooth open and hence at the lift. This contradicts the nonzero reduction. Inversion supplies the second point on the opposite facet.
+
+**Why the two points do not imply degree two.** The primitive valuation has absolute normal \(2e_n\), with evaluation one on the half-sign layer. Hence adjoining square roots of local units in the given parametrization is étale. A character of valuation one pulls back to a unit times \(t\), excluding a ramified substitution in the normal parameter. Since the restricted determinant is generically reduced on the facet, its total zero set is smooth and transverse to the facet there. The first lower layer pairs nontrivially with the angular normal, as seen at \(s_j=1\) for \(j<d\) and \(x_d=-4/5,-1/3\) respectively. Neither value is \(0\) or \(-2\), and the displayed half-sign sum in the main proof is nonzero. Unit choices only change the transverse coefficient by a nonzero factor or add a tangential derivative annihilated by the normal.
+
+Thus angular projection is locally invertible on the critical closure at a general one of these two points. The radial coordinate in that chart is a nonzero quadratic-order graph function of the angular distance to \(B\). Inversion preserves the angular coordinates exactly and negates the radial function. Even though the two graphs have the same tangent space along \(B\), they are distinct germs in characteristic zero. Properness excludes other critical preimages from entering a sufficiently small neighborhood since the complement of the two source neighborhoods has closed image. On a graph away from the other there is just one critical preimage. This full-dimensional analytic piece meets the algebraic open of constant separable degree because the branch closure is irreducible. This establishes degree one.
+
+**Passage to the group.** The finite affine cover is étale off the sole branch image, with irreducible inverse open. General meridians act by single transpositions. To see normal generation, fill a loop by a disk in affine space, perturb relative to its boundary to avoid all strata of complex codimension at least two and to meet the smooth general divisor transversely, then cut out small disks around the intersections. This expresses the permutation as a product of conjugate swaps. Transitivity forces a connected graph of swaps, hence the symmetric group. The degree of the reduced branch image now follows by projection formula for the ordinary critical closure as stated in the geometric proof.
+
+For the transfer restrict first to a Weyl-stable dense open of regular semisimple targets avoiding branch. Marking an ordered target recovers the ordered cover from the simultaneous quotient. For the group cover equivariance forces every inverse to commute with its target. Over \(G/T\) times this ordered open, conjugation therefore identifies the inverse family with the product of \(G/T\) and the ordered family. Along orbit directions the differential surjects onto the non-Cartan summand by regularity of the target. These observations give the ordered permutations inside both larger-base actions of the same degree, hence equality. They imply no global finiteness for the map on the whole group.
+
+The strongest transferable ingredient for the other types is the irreducible generically folded torus critical divisor. To repeat the geometric monodromy conclusion one must also control escaping branches over divisors and rule out coincident critical values of different generic points. A proof of those steps must account for indeterminacy at infinity whenever the facet maps have base points.

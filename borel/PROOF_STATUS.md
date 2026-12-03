@@ -1,5 +1,25 @@
 # Proof and literature status of the Springer and Borel program
 
+## Inverse-branch monodromy
+
+The [exceptional theorem and all-type proof map](EXCEPTIONAL_ADJOINT_MONODROMY.md), together with the [classical adjoint theorem](CLASSICAL_ADJOINT_INVERSE_BRANCH_THEOREM.md), determine the generic geometric inverse groups for the fixed adjoint representation of every complex simple group. The [product bound](SELF_DUAL_SPRINGER_SHEET_PRODUCT.md) is sharp over the ordered Cartan. The only enlargement on the other two bases occurs for simply connected rank one. The ordered effective branch is irreducible and generically a single fold in rank at least two. The proofs distinguish escape from finite collisions. A [uniform lifting argument](POSITIVE_CHARACTER_LIFT_THEOREM.md) also determines the ordered group for arbitrary connected finite torus isogenies and the quotient group for Weyl-stable ones in rank at least two. These are internal deductions and audits, with source dependencies in each note. Priority remains unverified. The [program](INVERSE_SPRINGER_CAYLEY_PROGRAM.md) records further questions.
+
+## Classical inverse fibers, specializations and finiteness
+
+The [consolidated proof map](CLASSICAL_ADJOINT_FIBER_PROGRAM.md) records the all-rank classification of the entire generic classical semisimple-target fiber, the local scheme at the residual collision, and the specialization results. It links independent arithmetic and geometric proofs and distinguishes the published principal-nilpotent result from the mixed-target counts. The [finite-locus theorem](LOGARITHMIC_GRADIENT_NONPROPER_THEOREM.md) explains why torus escape divisors are rational hyperplanes and how rank-one Levi fibers govern the additional full-group divisors.
+
+## Counts of classes in generic fibers
+
+The [type A theorem](SL_ADJOINT_REGULAR_ORBIT_COUNTS.md) gives the regular and full-fiber counts in every rank. The [character and permutation audit](SL_ADJOINT_COUNT_CHARACTERS.md) independently gives the multiplicity and smooth scheme of each generic orbit profile. The all-type [root-data recurrence](ADJOINT_ORBIT_COUNT_RECURRENCE.md) is finite; the first family with a closed block formula is type A. The proof uses the earlier regular-quotient and generic-smoothness theorems. The comparison with the published Kuramoto root count and the limits of the numerical checks are recorded in the type A note.
+
+## All-type classification of generic regular adjoint fibers
+
+The [consolidated theorem and dependency map](ADJOINT_GENERIC_EXCESS_CLASSIFICATION.md) answer the generic occupancy and dimension questions for every proper Levi. All occupied fibers are smooth and pure on their stated target opens. Exactly three pairs have positive excess. The [partial trace theorem](ADJOINT_PARTIAL_TRACES_AND_EXCESS.md) identifies what stays fixed even along those families. The arithmetic and mathematical audits are internal; the earlier case proof of generic smoothness remains an explicit dependency.
+
+## Earlier finite-coefficient result, 1 December 2026
+
+The [coefficient theorem](ADJOINT_FIBER_BRANCHING_RULE.md) reduces generic emptiness and the set of excess dimensions to finite rational rank tests on the full branching character. It uses the earlier generic-smoothness theorem. The [single-factor proof](SINGLE_A_LEVI_BRANCHING.md) gives the complete exceptional \(A_5\) pattern, including an \(E_7\) Levi with excess one. Independent Cartan and Euclidean root calculations and a [geometric transfer audit](ADJOINT_COEFFICIENT_CONTROLS.md) support those results. A [separate proof](F4_PURE_A2_EXCESS.md) covers both \(A_2\) root lengths in \(F_4\). The [follow-up goal](ADJOINT_EXCESS_RESEARCH_GOAL.md) led to the all-type theorem above.
+
 ## Active: ordinary classical integral bases and multiplication
 
 29 October: the user returned to ordinary cohomology. The

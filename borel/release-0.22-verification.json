@@ -272,11 +272,11 @@
     "current_status_source_drift": {
       "borel/PROOF_STATUS.md": {
         "artifact_snapshot": "718d33489b7a2110561c6e65b355e6d47fdd4383abc8a3604044301fef4900b1",
-        "current": "1d4a1f22a22b2e92d0ce983c2407c1e5b01774e77c6daba509ae2541fa5f0a17"
+        "current": "4f190e0386604a48b363b09536465fb5bc02dafda681ee917a947e7633c7948f"
       },
       "borel/RESEARCH_LEDGER.md": {
         "artifact_snapshot": "ffb1b2320d94c3d9a8180e3831747f7066e6a33441333dc70a51a1e89f66a089",
-        "current": "1b0805158a6b59ef50e0fea0b6b042aea12e1b5e1337bdc7ff347d752a2ef01f"
+        "current": "e6e3ec6363c35f5e72d8696bcf7951f4175cad3bbeae9d6c9e99cec32ee4878b"
       }
     },
     "new_mathematical_claim": false,
@@ -11972,11 +11972,11 @@
     "OTHER_THEORIES_QUANTUM.md": "97c5dad8add109648feb25bcd0fb35efc6d5eaa52d9b49dc52f7f30fadd70712",
     "OTHER_THEORIES_SL3.md": "e9fc1b6a3092532b08513193c6d6e87ea338948ae42de3031296438f822f6c99",
     "OTHER_THEORIES_TYPE_A.md": "54269c7e04730b556364b0beff633aae7b2a39620983875969b11c38ad3280e3",
-    "PROOF_STATUS.md": "1d4a1f22a22b2e92d0ce983c2407c1e5b01774e77c6daba509ae2541fa5f0a17",
+    "PROOF_STATUS.md": "4f190e0386604a48b363b09536465fb5bc02dafda681ee917a947e7633c7948f",
     "QUADRATIC_BRANCHING_FIBERS.md": "8cfaf1048c51b42778b4be668f7d79166424dce3cac4956511740e3582d4ae3a",
     "README.md": "eba6fc3ecd588d613f16732ebe97c1397e4927c18bf67ba77d4a963e860b68c9",
     "REGULARITY_CLASSIFICATION.md": "5f22fb431145bf438148d74544beb51da78e6cae03c80745c2c9768d8922cf54",
-    "RESEARCH_LEDGER.md": "1b0805158a6b59ef50e0fea0b6b042aea12e1b5e1337bdc7ff347d752a2ef01f",
+    "RESEARCH_LEDGER.md": "e6e3ec6363c35f5e72d8696bcf7951f4175cad3bbeae9d6c9e99cec32ee4878b",
     "SHARED_SQUARE_COUPLINGS.md": "b85f2da48683991f190badef8e707691aa6a1d3877b5d826464a04be77fa84da",
     "SPECTRAL_BRANCHING_FIBERS.md": "0adc75c50fccb3c50d2cec0cead8ee9beddbf6fb8ec994a8f1f1ba957d53101b",
     "SPIN_CAYLEY_DEGREES.md": "b38d93a60bed0c20ab7147e53aac2805644f8fcc49f04445a002edfca3a6ad67",

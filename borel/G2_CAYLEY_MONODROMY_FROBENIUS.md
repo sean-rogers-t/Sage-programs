@@ -1,0 +1,22 @@
+# Independent geometric monodromy certificate for the two fundamental \(G_2\) maps
+
+Over the ordered complex target Cartan, the seven-dimensional minimal representation has geometric generic monodromy \(S_6\); the adjoint representation has \(S_{18}\). This audit derives the equations from the weights, and tests actual points of the torus over residue fields. It does not use the branch-curve calculation on the Weyl quotient.
+
+Use the long \(A_2\) subgroup to mark the torus with diagonal coordinates \(z_1=s,z_2=t,z_3=(st)^{-1}\). The nonzero minimal weights give \(z_i,z_i^{-1}\); the adjoint weights add \(z_i/z_j\) for \(i\ne j\). Zero weights contribute no derivative. If the exponents are \(v\), the ordered equations are \(\sum_v v_i s^{v_1}t^{v_2}=h_i,\ i=1,2\), after a fixed invertible linear change of the target. The sum of weights evaluated in logarithmic tangent directions is exactly the defining trace projection restricted to the torus. [Kostant–Michor](https://arxiv.org/abs/math/0109066)
+
+The Newton polygons lie in the short or long hexagon according to representation. The normalized areas are 6 and 18, giving these upper bounds on isolated complex torus roots by the mixed-volume theorem. The computations below realize that many simple distinct solutions at integral targets modulo 1009. Hensel lifting over unramified extensions gives the same number over the characteristic-zero generic étale open: choose a rational integral lift of each target residue off the proper discriminant closed locus. This proves that the upper bounds are sharp and that every slot of the generic fiber is detected in each chosen specialization. [Bernshtein, *The number of roots of a system of equations*](https://doi.org/10.1007/BF01075595)
+
+The [reproducible SageMath certificate](tools/check_g2_cayley_monodromy.py) clears Laurent monomials, eliminates \(t\), removes any factor \(s\) and factors in \(\mathbb F_{1009}[s]\). At every irreducible factor, it works over the residue extension and verifies a **linear** gcd for the two \(t\)-equations, a nonzero reconstructed \(t\), and a nonzero two-variable Jacobian. Thus the factor degrees are the Frobenius cycles on the genuine torus points. No point at infinity or extraneous root placed there by denominator clearing contributes.
+
+| Representation | Target modulo \(1009\) | Frobenius cycle lengths |
+|---|---|---|
+| Minimal | \((142,496)\) | \(1,5\) |
+| Minimal | \((358,58)\) | \(1,1,4\) |
+| Minimal | \((217,356)\) | \(1,2,3\) |
+| Adjoint | \((389,88)\) | \(1,1,4,12\) |
+| Adjoint | \((333,114)\) | \(1,1,2,2,2,2,8\) |
+| Adjoint | \((145,91)\) | \(1,4,13\) |
+
+The arithmetic generic group contains these permutations by specialization at the characteristic-zero lifts. It is transitive because the source torus is integral. In degree six the 5-cycle makes the stabilizer of one position transitive on the other five; by transitivity the action is doubly transitive. The cube of the \((1,2,3)\)-type element is a transposition. Its conjugates give every transposition. In degree 18 the fourth power of the last listed element yields a 13-cycle. In a nontrivial block system both the number of blocks and their size would be smaller than 13, so that 13-cycle could neither move a block nor act nontrivially inside one. The action is primitive. Jordan's theorem then supplies \(A_{18}\), since 13 is prime and leaves five points fixed. The odd permutation in the middle adjoint row gives \(S_{18}\). [Jones, *Primitive permutation groups containing a cycle*, Theorem 1.1](https://arxiv.org/abs/1209.5169)
+
+Finally the geometric generic subgroup is transitive by geometric integrality of the torus and is normal in the corresponding arithmetic symmetric group. Since both degrees are at least five it contains the alternating group. If it were exactly the alternating group, the sign quadratic of the generic splitting field would be a constant number field extension. At the same prime, every one of these completely smooth full-degree reductions gives an unramified splitting algebra on the chosen characteristic-zero lifts; the Frobenius parity of a constant sign field would have to be the same for them all. Both parities occur at \(1009\) for each representation. Thus the geometric group is symmetric in both cases. Since \(G_2\) has trivial center there is no further central lift. Over the invariant base or the full Lie algebra the same degree and simultaneous-conjugacy reconstruction admit the ordered geometric group as subgroup, so the group is symmetric there too.
