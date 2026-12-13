@@ -1,0 +1,1815 @@
+{
+  "result": "passed",
+  "sage_version": "9.5",
+  "command": "PYTHONPATH=src sage -python tools/verify_irreducible_notes.py",
+  "documents": [
+    {
+      "file": "A1_IRREDUCIBLE_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "bea56dd33beeaf4fb5f7291db69c9d3b5d558c777875775ce07eef089bdf033c"
+    },
+    {
+      "file": "A1_JOINT_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "15b6841d02513bf23bf700f1331d0315fe27bd18b47da4185d5e8f28d8414717"
+    },
+    {
+      "file": "A3_ADJACENT_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a0ccd2de07276b3fa6dd96096fea091361d3fef3262ffd9e3db34bafbfae9805"
+    },
+    {
+      "file": "A3_REGULAR_DEGREES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8e45a1a39719c916ea4c352c8c193381da718f68f13cd869002e0af1198e4e0e"
+    },
+    {
+      "file": "A3_REGULAR_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "29ca724d4de35a4858c474c3db867dc900678d125782b5c6bd4d84faec8e8ee8"
+    },
+    {
+      "file": "A3_REGULAR_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6da9519be4a78f75187edfe907e9b6fd152946d166f5325e262d739865c5aeb7"
+    },
+    {
+      "file": "A3_TWO_END_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4538cdaffbcdf0ba904ec79d06ec045b0226c2d47ef3de0e3f48defa6f59b9c7"
+    },
+    {
+      "file": "ADDITIVE_TROPICAL_PENCIL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f359a0ac038af2c4f33df2dcaafe64843a49cd3e2157719416905f34ed8ad624"
+    },
+    {
+      "file": "ADE_EDGE_GCD_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "dd0d11132b0f52121c42ab7151b106e66425533f200ce0ddf3c580ea9c67b54f"
+    },
+    {
+      "file": "ADE_REGULAR_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8923baa010731a8e1d5aedbc8fe45c4780809278a1dceff2cd8ac721c28b3e99"
+    },
+    {
+      "file": "ADJACENT_ACTIVE_SINGLE_FOLD.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e4b11054796210a5390b1a35c55650902d1f420dfabc791c71fcf4e976f6af40"
+    },
+    {
+      "file": "ADJOINT_ORDERED_SPECIALIZATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "bb895009bed005ff12835c863866dda7a604fb4c3a0e2e8203f56ae423856422"
+    },
+    {
+      "file": "ADJOINT_STRICT_COMPARISON.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "376e89fde83bde0cb918bef3e9570ee2da9daf2b37f87215c614392fac5104e1"
+    },
+    {
+      "file": "ALL_SUPPORT_SINGLE_FOLD.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8d3677a1ed149cb387296c78f33909d033fca480eb4e5ecb66834ee9d9319c94"
+    },
+    {
+      "file": "ALTERNATING_DECK_LIFTS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f8aef79b64284ed407a95e9fcd4af153ad427ac3709dcc9334730eeec8dd2973"
+    },
+    {
+      "file": "A_EXTERIOR_GLOBAL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "2cecec29b2ad7e42d844d8da7607358bdc78e786dad43614daa629449de53d87"
+    },
+    {
+      "file": "A_EXTERIOR_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "30b77cb48a75cd1159263051e00f6426ce241698f57584c285d4089bbfdd0453"
+    },
+    {
+      "file": "A_HOOK_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9be5d8d116016ecc571fc4e9cc34f288879cd93ce1ffd725e250750c4bd0e92e"
+    },
+    {
+      "file": "A_MIXED_HOOK_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ab5935a6f8cf761bf1c1cb677ced970806d9843c0ba1457b0ef3170516d47808"
+    },
+    {
+      "file": "A_STABLE_MIXED_SCHUR.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "fd21e5524f0588a6c105004b047901ee2ab0ab3c45d5021cd1671baa1c474000"
+    },
+    {
+      "file": "A_STABLE_SCHUR_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "61105f9204ee175999cef6e0ccdb60f236d125f7ed2fb4030fed9b644cda6161"
+    },
+    {
+      "file": "A_SYMMETRIC_POWER_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "5d192d34639031c0c388f90a97750b36cc9f31f07257430aaabdf328426a17fb"
+    },
+    {
+      "file": "A_THREE_BOX_HOOK.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "2cb62f15bf999702579da313351565de45aff58e01970f228903f4db1cfb628c"
+    },
+    {
+      "file": "BC3_ADJACENT_FIRST.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b758e12ce08b91c71774d787df070e632ae6d3575eb68a9728a7e5616e2fdbac"
+    },
+    {
+      "file": "BC3_ADJACENT_LAST.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6110c575e0b1ce1a6cd76eb1b814ad4db46f26b9963eb47f0d76cf36456bb908"
+    },
+    {
+      "file": "BC3_FIRST_EDGE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9adbd02db49afa99b23720b0a2b234669908a77a369898f57b59636ba2561733"
+    },
+    {
+      "file": "BC3_LAST_NODE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "850a6adecd92393668bab0a67973cac2ee26162789afb82686dbf36defdb30a2"
+    },
+    {
+      "file": "BC3_MIDDLE_EDGE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4901e14bc1257ae6c8b5fbdc3a156af5a3c787685333910e4c9ab530901ca87b"
+    },
+    {
+      "file": "BC3_MIDDLE_NODE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "650be11d859707d6da7db9ea2916c30922d36b771d8916387cc1f8acfda60622"
+    },
+    {
+      "file": "BC3_REGULAR_DEGREES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "dba1d1061cfa78a5973b4b6c2e9c407d2ae40390ed13bfd017e203dd4f1dc0cb"
+    },
+    {
+      "file": "BC3_REGULAR_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f50a7caf8c004d83d792a4f41f226c6a5174bae4b801d90498f78c4121bf5351"
+    },
+    {
+      "file": "BC3_REGULAR_SEPARATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "0c7ed75180457405167907f1156916c1db359c14a9b44de47d7021d1744245cd"
+    },
+    {
+      "file": "BC3_TWO_END_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "0d8e16ac73c5017edc8188e5cfca669cd68c933225145ef8f0a04273e6585b06"
+    },
+    {
+      "file": "BC_EDGE_GCD_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a39eed0a220af5a9e266ac499f4762f01d66420a9e088947b35ee7370f91a6fb"
+    },
+    {
+      "file": "BC_MAIN_CHAIN_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3b2a0b530d8ffd9eea2255c201acbba4498a5d4ad4d8174a0f725458cab50787"
+    },
+    {
+      "file": "BC_MAIN_CHAIN_UNRESTRICTED.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8eafd642769f9133c318ba0649b8ab375bc1641bade4b5475e528799c6e5de7f"
+    },
+    {
+      "file": "BC_SPECIAL_END.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "dfd4d9ede355d1380878109c28d8e9f41327a6e67dcc990874fd0fe5326a492c"
+    },
+    {
+      "file": "BC_SPECIAL_END_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6a075e82db3f7d9fd4823890a4ad742f2e1da6649f31a2c1412c29eb06f328af"
+    },
+    {
+      "file": "BINOMIAL_CHARACTER_CLASSIFICATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "2f0a786e607fc15a7384756cf275ad6f84a1db904b6249d6b911c904a23e4952"
+    },
+    {
+      "file": "BLOCK_LOG_TRACE_THEOREM.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a6417af50878b312868079de63b0b60741f8beed7d6b1ce68284e0037befbff2"
+    },
+    {
+      "file": "BOUNDARY_EULER_ROTATIONS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c8eb987805ac40ed7166fe2d78a50e8e4c6768691554bc2d3c9bccacb0c9be3f"
+    },
+    {
+      "file": "B_STABLE_SPINOR_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e5e7781447dbba45b1587aa5d5aa41af314eed4ee59b463f0abbea039606531e"
+    },
+    {
+      "file": "B_TENSOR_BINARY_RETURN.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "7fc26e4abf1c18f7aefa587b11fa002fb681e39b3e49415e98bc281fdb06eba7"
+    },
+    {
+      "file": "B_TENSOR_NEGATIVE_RETURN.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ac6d2677c4b318e7a708d720f3956fbbcefda42a791c3a7f9bc3f711c2eb8442"
+    },
+    {
+      "file": "CARTAN_SQUARE_ROTATIONS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b2a6d4df0bbcc1645c02ae3165fee66c57196ccfb5d67d7357da5cfd039d6b7b"
+    },
+    {
+      "file": "CHARACTER_PRIMITIVE_ELEMENT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "fcae2a2e85ef4515597dbb13e6df7130c7460bcb8423113376e270b61345be6b"
+    },
+    {
+      "file": "CONICAL_INERTIA_THEOREM.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f5c0ceaf1b16185775a3f8e86a707c95316c09fab157ea90e61000e57ab97fae"
+    },
+    {
+      "file": "CROSS_HESSIAN_SEPARATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3d8f041e534c224027dfbae3198a8d405caf3425debb9e944c326ed27d0eff63"
+    },
+    {
+      "file": "CUBIC_VERTEX_OBSTRUCTION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8f774b649c52c8e99cf5d091ba0f36b7b92a8d0393002b8cf2c223a6e23f8d0f"
+    },
+    {
+      "file": "CYCLIC_ORIENTATION_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a40808b396d91b4cc2350bb5e019b44b7e35ecac168499d0c1d7c8cbd427ff2e"
+    },
+    {
+      "file": "DEGREE_DEFICIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f0d3aa53fb2ffba9b6b4d5f3a20bc1ab6c8c5b8bc18919fa6214c4d76fac1b68"
+    },
+    {
+      "file": "DOUBLE_TRANSITIVITY_THEOREM.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4d80966aacc4316133e4aeb48e52e0bc470467dc2c128b53cfe14270832abade"
+    },
+    {
+      "file": "D_SPINOR_ESCAPE_SCALES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ca7147a89d4281fc2498a51d91c484ab2d1cf9f93ca2a26e78ae11fadfe3e503"
+    },
+    {
+      "file": "D_STABLE_SPINOR_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "aa296786ec7a64300ff83aba702bfd916499844dd5e347aab0bd699d96843654"
+    },
+    {
+      "file": "D_STABLE_SPINOR_TRANSFER.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "383d2784cb1c4a75a4c8fbcadff3e7ebf1348fd9c2c5090d7a85e19d048a3336"
+    },
+    {
+      "file": "E6_ALL_DIRECTIONS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "12b68b06f53f6a98a3f83700e645a6d7829370db245621997d7c6e009f125c59"
+    },
+    {
+      "file": "E6_AXIS_MOMENTS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "1d2420911c59c6730bc8d2d8c052f578b49f3323af02901186d0e0f7586b3b25"
+    },
+    {
+      "file": "E6_AXIS_RAYS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f1840eec507178fb6ef328e60499c3f931e8ff034a9a9d08cefdf2529aecba7e"
+    },
+    {
+      "file": "E6_AXIS_SESSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "78d610301374ab03041bb85cdd40712e8c6dcfa6394cba504fbfc0a019231464"
+    },
+    {
+      "file": "E6_BRANCH_GEOMETRY_SESSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "32b0dd39decac8b0305d998f2b25e0415b897d3f4081933cb17c4388ea77dcb1"
+    },
+    {
+      "file": "E6_DETERMINANT_COORDINATES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8a20578182d292ed43c45cd7593bb5c04392d7bd1cf3b71819075ffc476eb004"
+    },
+    {
+      "file": "E6_DISCONNECTED_FACES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6d78e2304055bccf86d97ee718d215accf457979055bd7f3cb8ed9f5b7adafa7"
+    },
+    {
+      "file": "E6_FULL_VOLUME.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "15f79f136b64152f09d84b5184766347f48172158d4d3978c196a22abbe79310"
+    },
+    {
+      "file": "E6_HEIGHT_RULE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e75b65f61a0999456de5d7c14ea16e33dd0b97b3f3ac1a1bcfaa6fa5bd598b0a"
+    },
+    {
+      "file": "E6_JOINT_BRANCH.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "288937363832ecdcba1e49c20c876d4dec66bacaf2c723a2494139fa5462e63a"
+    },
+    {
+      "file": "E6_ODD_STRETCH.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b02bd318bab4cf700c164b895f24aaeaca99b29145bd32a9d8b160537090a295"
+    },
+    {
+      "file": "E6_PARALLEL_EDGE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8612ca3c3db99d03df4261c58791d47ac10b37a5702a32b6439c725351a7a8f6"
+    },
+    {
+      "file": "E6_PARITY_CHAMBERS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "611325fcb2a886fe5df7cb01131c1b2b2eb9f7b71ab3fd04f63d4534c68a64de"
+    },
+    {
+      "file": "E6_PIN_NEARBY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a4f4557838e8e8f13de11b080466e3692c390eba9cf83a2951e7b5fba79a6917"
+    },
+    {
+      "file": "E6_REGULAR_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "436dc6ffded73f62704c584847ff063174309fa7d6a7dd5b032ee24c2f8e632d"
+    },
+    {
+      "file": "E6_ROTATION_DENSITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8363c2f6a8c48fca1ba3e36dc8a94e605dc884c6b03a9998000e52cb563da905"
+    },
+    {
+      "file": "E6_SELF_DUAL_SYMMETRIC.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c1932a5f0396582bc8910a7a69b934f50321a32a5182de912bdceec761d28340"
+    },
+    {
+      "file": "E6_SHIFTED_HEIGHT_RULE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "26ecf8dd06674f7074c292d3d6e25983a40d5407468dfae8dde02df90d17d821"
+    },
+    {
+      "file": "E6_SIGNED_SESSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9f0b7725dec1571fc1ea99bdfeba37bb4a698dcfeb862608d647dc03a5fcd0bd"
+    },
+    {
+      "file": "E6_STRETCH_TOTALS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "98bc1aeac1c5ca6d072dfe8d42b8c5ed81726957b7937e4e2f2f59d7598e1112"
+    },
+    {
+      "file": "E6_S_PIN_CORNERS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d9ef89ac49227b2698e0d1a65cb236b7269a9f68d36ee98a4ae5c60a702cc9e0"
+    },
+    {
+      "file": "E6_TOTAL_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b83c707488821ef7d3fcbd6c3e3fe1a8d5726e57b266fb27e7c57f4f197d2c8e"
+    },
+    {
+      "file": "E6_TOTAL_SESSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "36ad22c642c48b39ec4ba14a819a961a8c93e95fd164aef506e34b9964123e65"
+    },
+    {
+      "file": "E78_FULL_VOLUME.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f28aa5752983aeb54fb681fe9868185d6207c971731fa1c0bcf45580c1595b5b"
+    },
+    {
+      "file": "E7_AXIS_MOMENTS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "39de94fbd04e61ee6fad2a95b7e5b9cfd49974ab6d2050c3463547f16a785dd0"
+    },
+    {
+      "file": "E7_D6_EDGE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f7b1659e1d0fd311034061cd7679b056e15d89741c09f83922a07a823acdb7e7"
+    },
+    {
+      "file": "E7_D6_PIN.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "de57898718a7eeb2cf14dc21e7f0b2dd9b1d2c5f16ee092ad0a9188dfd916518"
+    },
+    {
+      "file": "E7_REGULAR_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ce097f0304da2fd9d1f2bdd780dbd5c102f4405030169679975e675f1ec145ac"
+    },
+    {
+      "file": "E7_REGULAR_SYMMETRIC.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "dc44bc4cdf983e5f334582b20a8a34d2054d8878eaa79e0fb98b49f79bc203cd"
+    },
+    {
+      "file": "E7_SIGNED_PLANE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f745ac78b5f9b8a67176b78740948e2dc90e427899d4568a1b02547ea4886c32"
+    },
+    {
+      "file": "E8_AXIS_MOMENTS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f185bb230a52789ca78216b7abbb0cfd0699618f1c2f906d4b68a80fbb7b1583"
+    },
+    {
+      "file": "E8_D7_EDGE_SESSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "1508f573f3048fcbf0098f98caa193343da3ba1e33c174ff8cf5e0e0fafea6bc"
+    },
+    {
+      "file": "E8_E7_PIN.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6609ab48cafb7bf1e9a390314aa27e7f2e873168efcd208d3b5f5db42603eb1b"
+    },
+    {
+      "file": "E8_HARMONIC_BOUNDARY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "de685f15d61fc8c0874636d90891935bf8578ffa9d72eae3ac52b0ebab927d81"
+    },
+    {
+      "file": "E8_JOINT_BRANCH.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f262bc984e6515749a0258e572a77915850dd97421d4f48c916c8a9012ded3e6"
+    },
+    {
+      "file": "E8_LAST_TWO_SINGLE_FOLD.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6c2afd3e56320fb4a09979f21960cdaa1b597d1013c67825f183fe5b8833e72f"
+    },
+    {
+      "file": "E8_REGULAR_SYMMETRIC.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a8cd6ac0cbda390e17c93ed33c3a7149ec74361db735b347b29e9f08d8266527"
+    },
+    {
+      "file": "E8_SCALE_INDEPENDENT_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "574e2365e5e11ea11e5eb202ab0f7248999bd460e29977b0a107bd157db5d65e"
+    },
+    {
+      "file": "E8_SCALE_SESSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "626529ba182580e4cbbac14b8c006a998d2cc9fb879aa05dfee255ce72a3ee62"
+    },
+    {
+      "file": "ESCAPE_JACOBIAN_AND_BLOCKS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "7a02ccd1370637c1c9588ff90fb61ecb2e5572c2c460c82fdf259bdbb6924bbd"
+    },
+    {
+      "file": "EXCEPTIONAL_DOMINANCE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "01e7b6c7efdf69c3dbd965e50b1bacaf07e46d7f9b2aa30232d87b37cb015395"
+    },
+    {
+      "file": "EXCEPTIONAL_DOMINANCE_INDEPENDENCE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b1f8c1122cf9df1362b4e0b9d0a90a6b8229c0e5ce15b3a598c7501598b2cc68"
+    },
+    {
+      "file": "EXCEPTIONAL_MINIMAL_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f594f573f2b14a53684aa3708774856d6137b2ac9af72318a17a3813c1305ad3"
+    },
+    {
+      "file": "EXCEPTIONAL_MINIMAL_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "42486ddb331dc1824d5a6e3ccb1d4dc64f86fa0750c9d36240ceacac0349f894"
+    },
+    {
+      "file": "EXCEPTIONAL_VOLUME_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d1f03b3eba3588ea6080b388a69d28d959731d23663fa4365398e4b61363f597"
+    },
+    {
+      "file": "EXCEPTIONAL_WALL_SESSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "109a7caadd4188fa345413ddf9e4798071fb1a42a0aa74695128bb713e9da234"
+    },
+    {
+      "file": "EXTERIOR_ANGULAR_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "1174269a6fa217c79056d852fdf1eb6ab840f0d90c5fa9cc4625aeb42bd5740c"
+    },
+    {
+      "file": "EXTERIOR_ANGULAR_PROOF.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "72ecb8dbf7e006325d015367ab51a476187c31db1f7c44151558093259dbbad3"
+    },
+    {
+      "file": "E_TWO_LEAVES_SINGLE_FOLD.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "654264a17bc940219ea98fd596165064195ea54d9b00915f668de5929776b931"
+    },
+    {
+      "file": "F4_AFFINE_RIGIDITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "cf8b50f82f9d61d1776c1c6c8f6e6099f15be0614ba1e64a4cf9b424520d141a"
+    },
+    {
+      "file": "F4_CLASSIFICATION_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "93084970bec6475f98e6617236da017ae180a764e7a416ce70aae37b6200ea3e"
+    },
+    {
+      "file": "F4_CLASSIFICATION_SESSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "1e3b50a33e04261c806bdbe5ba4ea24340dbbdbf7da09754cd1b8edeb07712f0"
+    },
+    {
+      "file": "F4_CUBIC_POLAR.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "da18976e115bbfd98d22b59a1e70446313e22aea5644be91886f879a31c94ef7"
+    },
+    {
+      "file": "F4_DEGREE_GAP.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9cbeb5f03a00c07eeb7504f857095f8cf8072d3824865e7cacabc7a136a6934e"
+    },
+    {
+      "file": "F4_DUAL_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a848bb7a0214fa6e2b4486c0d1f676987b587c265d8ff6cd7ef0c5aa37f87df1"
+    },
+    {
+      "file": "F4_FINITE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "36c4d70496d942a973c23fff5fc60813913295ffd271da839d78570156ae2b5f"
+    },
+    {
+      "file": "F4_FREQUENCY_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "20889cff82814626c84a5bc4d71e0f60832c41a60725b5566b0e1f0de36b9f46"
+    },
+    {
+      "file": "F4_FUNDAMENTAL_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "11c36b01b59679a5d22a09e962488759c5d042ce066576a51ae94b9b2b63c6f8"
+    },
+    {
+      "file": "F4_FUNDAMENTAL_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f9309629b782b9e41130fa4a1311395b8ea3eee9ac539654c638123ea7b42363"
+    },
+    {
+      "file": "F4_GAUSS_COUNT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "eb21bb0e715e622605c5248a983a2949c984427530ea6933d8f0f66035339941"
+    },
+    {
+      "file": "F4_GEOMETRIC_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b19c91bd05e20224381e9f78f72a2f278858d8c475f738809875ac51275acacd"
+    },
+    {
+      "file": "F4_HEIGHT_REDUCTION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f88dc8a0e86ff53aa17773b1f0667d76673d36f59a2f194162f661fdfaf3bdf1"
+    },
+    {
+      "file": "F4_INDEPENDENT_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "045de8213539e6d0a829402b68f7a831a2af5c14f4f0c6a59f74d59672288b22"
+    },
+    {
+      "file": "F4_JOINT_BRANCH.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "45d0749a743e31facf6e946b2fd988d6ebfdf68d18ff009147966c19135f621e"
+    },
+    {
+      "file": "F4_JOINT_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "0b225aa36e6083b777a807a3cda3f898c31b8585913475bfb248d6455c5c00bc"
+    },
+    {
+      "file": "F4_LIE_RIGIDITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ee7ada82648a07b641de7561133fd5a5cb97e3bec71561e31bd823c4bd7e270e"
+    },
+    {
+      "file": "F4_LINEAR_GROUP_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "cc2a6684e3353c1cc478373ff6f4ee24e870771d7f4dcf8f2bcbd50790aa34f2"
+    },
+    {
+      "file": "F4_MIDDLE_EXACT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "de2b18a40a3a079f6d62130c68ba804600003e9040a833759e22c46cce7bc611"
+    },
+    {
+      "file": "F4_MIXED_EDGES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3c6c19e6d1d7486da97a4334a2282a9042439fbc8b6d0021f53f7297908ab3cc"
+    },
+    {
+      "file": "F4_MIXED_FACES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "db23b169a5b461f640365942bcb89bab8239a534565f2afd9969c08b6d360ca8"
+    },
+    {
+      "file": "F4_MIXED_GEOMETRY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "0360faeb2217efd0354c2d4c5b9d2e241182b1add89bd1cf807f9464dacc66fd"
+    },
+    {
+      "file": "F4_MIXED_SIGN_ALTERNATIVE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "496be29d0430c9302f717c93bcc3f75a776bb223278317db8a76cbe09fe65855"
+    },
+    {
+      "file": "F4_MIXED_TRIANGLE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9009b61a4b218b1a983a4cf8befab33ca99760f6018415bca176d5328edb7c6c"
+    },
+    {
+      "file": "F4_MIXED_UPPER.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a426eee081fb4c509b7ac141782fc766e5d923cd0b1e3e4f963788146407558d"
+    },
+    {
+      "file": "F4_MIXED_VERTEX.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9f685975179c3a2e2646d4331927c9038b15bc6d1b349fed992f06852d12d2ae"
+    },
+    {
+      "file": "F4_NONZERO_ROWS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "379d6f26560638d53bc3eacf983c359c02382a462f87fed06f1a69c184fd1aef"
+    },
+    {
+      "file": "F4_ONE_END_EXACT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f608333e3fe138a79dc13f09918a65f2246acc6f07619b67bb9619ee33b84cdc"
+    },
+    {
+      "file": "F4_ORDERED_GENUS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e82c9312682acc5c81e71e02d234d93c0b59b91b07ecb4b24d70f8b7be89ecd9"
+    },
+    {
+      "file": "F4_ORTHOGONAL_SUPPORT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f39bb4ce1ee233d27562c23724198e0ccec0fdcfb2f616b1a0f16ab8284555e3"
+    },
+    {
+      "file": "F4_PARTIAL_BASES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "0fdc264d645ef17a6d2662f06ffa9e62a316c02c64086c5771b372456c810df0"
+    },
+    {
+      "file": "F4_PATH_GENUS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d79782ccc10092f75f88208672ca0f159ae2401d170c37372f6466c3b9e91ec8"
+    },
+    {
+      "file": "F4_POLAR_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c9c5752c123045ee5c08fa40c6fb73d1116aa4e96de7dffe3f5f238015efd114"
+    },
+    {
+      "file": "F4_RAY_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d5f4f67f4100ccb0608269761765198886b7787f9fbbe87b572f6a2f4918676a"
+    },
+    {
+      "file": "F4_SHORT_PRODUCT_DEGREE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f03cf084031b70ab393c0a98eeafcecdcfcfe600b2a8032759019daba7690f15"
+    },
+    {
+      "file": "F4_SHORT_PRODUCT_INERTIA.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e32f28e6d32750f10c7c25f11f105535c2f060dd5ffca2934a7b6f73d9f977b7"
+    },
+    {
+      "file": "F4_SINGLE_FACE_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "46497accf37c6a560aebd9fe4b34f353b54cb8f8047bcf3222189357579104b6"
+    },
+    {
+      "file": "F4_SINGLE_FOLD_GUIDE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d7befb3e07f2ca64889729d915947dedb36666111154cf151fef5b1073085b2f"
+    },
+    {
+      "file": "F4_SINGLE_RAYS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9960efe9e3d865d1afa8aca3eebae890ad3094cdcb2ef0a93ee06193af0375ef"
+    },
+    {
+      "file": "F4_STRICT_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "fb622bee2477da744e3f0d2149e16b73a9699f506c6d6241237b4abaa285a365"
+    },
+    {
+      "file": "F4_SUPPORT_DEGREE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "89c2126a794729b07478440bcadad93bd5adb52bc88474a8c4faf33bebaa5dd4"
+    },
+    {
+      "file": "F4_THREE_NODE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "fd8c1f65d0ee45d6a3b6a2dcaebece7c603c1330447aef372ea4479aeee76aaa"
+    },
+    {
+      "file": "F4_THREE_NODE_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "37ed5ab67ab3c931a9349c70dc3604bbca9664aecb51ce4da81aeafebd802450"
+    },
+    {
+      "file": "F4_TIED_POLAR.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8433c7f95407e32a1a42a0f7df8f376b8dcd5cd4985dfd5c455b603f135d29d3"
+    },
+    {
+      "file": "F4_TORUS_LIFTS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ddeac4cc4b82e625eeba49da299e20f989f313c007382175217ab452326d9e3e"
+    },
+    {
+      "file": "F4_TWO_SIGNS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c62b0f23e0f050dc3c01bd225613c2edf34a2b2e584761874e2536e5e374bb1f"
+    },
+    {
+      "file": "F4_UNRESTRICTED_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "26484fd3e38001ddd5887a5969b5a7ec145e3cab8fe08aa3a44cefe14a254e32"
+    },
+    {
+      "file": "F4_UNRESTRICTED_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "1f072bbac99b07492425359e970e0f887a3d34cb4438a1a27a1cb687f7288c0a"
+    },
+    {
+      "file": "F4_WEYL_PARITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3eed3a470b587e72356bd2d485c517a10eaf9be51219f06c7816435f8beb516c"
+    },
+    {
+      "file": "FACE_NONDEGENERACY_CLASSIFICATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "66eadc3aaab4a6dddf485c66712671d42a8e939393a70740074b28a71a4674f7"
+    },
+    {
+      "file": "FINITE_EXCEPTION_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a631a3e984df17848687d2b2a4fbb7e16bd12529169915ddbc2af708145306fc"
+    },
+    {
+      "file": "FIRST_LAYER_TRANSFER.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "1d509f59ea83eabfac8c6ee7b385e136914de9519de95d10d8e23b91f2c37165"
+    },
+    {
+      "file": "FIXED_DEGREE_RESIDUES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "7a2a7e8176cc5adf418f463112c305ab3bc47e6090996790914e6e38591fbea4"
+    },
+    {
+      "file": "FIXED_EULER_ROTATIONS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "73153bde932024e014144186a9fc99dfbf9e177f996aabdb43da964345803389"
+    },
+    {
+      "file": "FORMAL_PHASE_TRANSFER.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "fb24a3607afbc5d5cbfff6bc24967ce713c708fbd0278a23cc7d782ed55d73b9"
+    },
+    {
+      "file": "FULL_CYCLIC_WREATH.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9c1d7e7f2d90a54e21f3d4d71b0fbe56fbf9cd3041f6b8968e16b4e9c35d2b4b"
+    },
+    {
+      "file": "GENERAL_LIE_LINE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "64cdbdd663e08bec9d23c6d34d7f13c07ffe4b7a58f3e50a9a79516edf1f058c"
+    },
+    {
+      "file": "GENERAL_LIE_LINE_SPECIALIZATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e52882a82680bdd05000cb74340a56eb7e6982b5312e4421f5e57b34f9ccd9e2"
+    },
+    {
+      "file": "GENERAL_ROTATION_FORMULA.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "bfedf20029a2ceba50a6fcd3c5aa95ec49dc400223d7dcafe019b59589e97405"
+    },
+    {
+      "file": "HIGHEST_LINE_PULLBACK.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "48c8dfc14f3c94515e3b99fbecb881c64501b919259d3a83f25821ac78fc484c"
+    },
+    {
+      "file": "HIGHEST_LINE_PULLBACK_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "dd09670bf5a373d69bb87af27ded49f570446562257afaf3dfc7ba6fe58f1386"
+    },
+    {
+      "file": "HOOK_ESCAPE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "588b5537903907f02f612fe49ffab6a8e82cb211961136f1b56e71bff9c88341"
+    },
+    {
+      "file": "INDEPENDENT_ZERO_SINGLE_FOLD.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c64328f8bdb40845d8064659feabd1368fabe8911dc6fc7de48be1f9b42bc865"
+    },
+    {
+      "file": "INTEGER_MIXED_PLANE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "fe3d45631a9c05af2391225808f00be5ad4260e244e8805e597f6b6f747ed6fe"
+    },
+    {
+      "file": "INTEGER_MIXED_PLANE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "5581b2413f836f166db8b5377cf77f3f443c7cfff9477cdeae678053aa34a252"
+    },
+    {
+      "file": "INVARIANT_LINE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "dd44a591b239af6a76d3d32b3207a23abe3c1414b0bbb211ba1c071c105d4d48"
+    },
+    {
+      "file": "INVARIANT_LINE_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f697ac99d0f191f719cb41d2e773ae64ecc7477bb1d937d1271e2dad45ee1da8"
+    },
+    {
+      "file": "INVERSE_POINT_STATISTICS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "75f00cfc24a9bfb7cb0da6e655b3b58792152047c7d7b239ad626db0f667d819"
+    },
+    {
+      "file": "INVERSE_SPECIALIZATION_GUIDE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d4327186fa450ec7ec371e38e777fb040d4c0c309ba0b2ef0a8a8b33b85339dd"
+    },
+    {
+      "file": "INVERSE_SPRINGER_CAYLEY_PROGRAM.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b719379fec7eb4f47623015d0e062ead9b474ed5fea1c238ccfff53fdd6a4b34"
+    },
+    {
+      "file": "IRREDUCIBLE_DECK_THEOREM.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "0b2e9db8c9570ed75e03b5ead442f94b636a5dbcf171645acc9514c8a0ab23f4"
+    },
+    {
+      "file": "IRREDUCIBLE_MONODROMY_CLASSIFICATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "51d4c3a1bdafb9861ce73f747ac314d68b9a29748e725f57fdfe844ed6b5fa38"
+    },
+    {
+      "file": "IRREDUCIBLE_MONODROMY_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "bc45e468f4be5d412f07d8aa1663837bb9271d89d0e975a2d930362fc0f821bd"
+    },
+    {
+      "file": "IRREDUCIBLE_MONODROMY_SESSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f0bc41104b4233df6a33bb948ad4c055be0bebeccbb330045f83adaf039ef334"
+    },
+    {
+      "file": "ISOLATED_FACET_POLAR_FORMULA.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "2433416392864057fa59d311a91e1d8b726870554ec58477393ee40549e86a5c"
+    },
+    {
+      "file": "JOINT_INTERMEDIATE_FIELDS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "176b5a2e9ec25e07fd4185d5fa3c8e3e098edcc02843ea4b63c2be08b8bc18d2"
+    },
+    {
+      "file": "JOINT_MONODROMY_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "dbd41912385b4f4459b960eb8350d3a0773bdbefb082a93543b85bfa9c0a3bf1"
+    },
+    {
+      "file": "JOINT_MONODROMY_RIGIDITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4f51472556977a2ef875c76324f7f10a7352679bd3b78dd6f539d3e8e07fd628"
+    },
+    {
+      "file": "LOW_GENUS_INVERSE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b5b8ab84df7cfc56ed0afbad10100d919e9ea4b26572394a543a25c65ac1256c"
+    },
+    {
+      "file": "LOW_GENUS_INVERSE_THEOREM.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4b9c15574b270779e7e62e91720402ec7c1e2bd3f97cc93035cdfab148798617"
+    },
+    {
+      "file": "MINUSCULE_MONODROMY_CLASSIFICATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "46d4ef2e96749b2d7bb0207e7650a54fd78df09b66b3c4e83670afbffd1a15ec"
+    },
+    {
+      "file": "MULTI_ACTIVE_SINGLE_FOLD.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a42a889ba07ca38d76d22bec33fceab7630f015323c5bfd725330d6ce6ac766b"
+    },
+    {
+      "file": "NEWTON_PIN_FORMULA.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "55ebe34fd56ba67a275069ba836f95e33d49bf5ab07b07580e215e1475840eb5"
+    },
+    {
+      "file": "ODD_CYCLIC_REALIZATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a2214b7bf781316f89dbc6ff32e4b8f188b7889a267d7b4d89b04d69140b81cc"
+    },
+    {
+      "file": "ONE_CHAIN_SINGLE_FOLD.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f673b5666fc55e40d385cd444795d0cc3e9ce5a24e60f0e1c0d455270d6888d7"
+    },
+    {
+      "file": "ONE_WALL_SINGLE_FOLD.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9945c6f06bf230125991b930c7d57498d990681010b4f68e776c9d0266b83d1f"
+    },
+    {
+      "file": "ORDERED_CARTAN_SPECIALIZATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "33446dcc7523dd7a4370ff6db01fa4650f1314418062e3a034fb550d1db1a626"
+    },
+    {
+      "file": "ORDERED_LINE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "015d078947e7e07eb41df3e7d60b567e91d604166ca22bc82cc5b70c7ffb48f3"
+    },
+    {
+      "file": "ORDERED_LOG_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "81a78a1218f7791f4aa574333ca31e875c80e4dc44ffcee342b1c29257c048ad"
+    },
+    {
+      "file": "ORDERED_LOG_RAMIFICATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8ed91fee04cc8d9b80513f418657b394d0b62ba4a91ce116722217ca72cbc795"
+    },
+    {
+      "file": "ORDERED_PACKET_RAMIFICATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "0a22ddc084702b941d35066409a5946afd8999b45819513e6221c02941ad9488"
+    },
+    {
+      "file": "ORDERED_SECTIONAL_GENUS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4f7a4b64f163ac0b962ffa20ca78b810599d9cd3b540053a76dced9f2a2d2ec6"
+    },
+    {
+      "file": "OUTER_E6_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "58e0175ad4722cca0ca0aaed0aa5b975713a65f87a35376ac210fefe2cc2a571"
+    },
+    {
+      "file": "PAIRED_A_ROOT_RETURN.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "77169a18d7e27781c0337a0520996ceba3840abbd0dab4626d6d6772e4c304b4"
+    },
+    {
+      "file": "POLAR_ROTATION_TEST.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6ae09f762873bac1cdee1ebf947262785d91c20a66be0f5ead3971f3f501dc97"
+    },
+    {
+      "file": "PRESCRIBED_CUBIC_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ee1653c4ebeca8c4a7baa096e6ca000648e19605d49fee46b1491df0fc540cdb"
+    },
+    {
+      "file": "PRESCRIBED_CUBIC_SPECIALIZATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "dc23e77fb16f2cd34f3ff8b06d5a58305de9413d45f843d518dc894a84a47697"
+    },
+    {
+      "file": "PRIMITIVITY_SUFFICES_E.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "926be1909d80ac2622e6ce5fa871fa91801c103ab4aff7deb91e0aa08b62ad32"
+    },
+    {
+      "file": "PROOF_STATUS.md",
+      "python_blocks_executed": 1,
+      "sha256_lf": "c1ee2962fb07a718a0a6348e113bf4c2034972fb4b5eaa54fe538bc9fbf645ac"
+    },
+    {
+      "file": "PURE_STRETCH_FIRST_LOSS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "987349cf5df1863559bbcea114a8e70ab2e99e61a16b21895d24eeec567b89e9"
+    },
+    {
+      "file": "RANK_THREE_ALL_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f40e4858ea356bbb1c520eac7c3970e7876bfa382de018353b8c24b58b8e0a32"
+    },
+    {
+      "file": "RANK_THREE_JOINT_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "69772ddc059dd8f2e75cfe4025bb886a7ebbc3f7e4cdcb93bd089a01cf468500"
+    },
+    {
+      "file": "RANK_THREE_REGULAR_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "699680faebc5ee6ed5418205d54f2e48aa46d9b2730fb621019ae82103c165ed"
+    },
+    {
+      "file": "RANK_THREE_SINGULAR_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b69ac7bf8b9fad909b5b7ac7e961d0e01b05e0b52d8cc07971b9ca6722b969e1"
+    },
+    {
+      "file": "RANK_TWO_JOINT_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "eafb138fdc2f5af604d101ab9722a4e4c412f110ce91a159b1d62fa8defbf9fc"
+    },
+    {
+      "file": "RANK_TWO_SINGULAR_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "090f850b1beedd5427894121b976ef322d2998cc374786b7a81f89b53039391c"
+    },
+    {
+      "file": "RANK_TWO_VERTEX_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e8fdd3133d3d63e5c1b8504b9839d0a69f003e4ff5d761a296296bf885e52480"
+    },
+    {
+      "file": "RANK_TWO_VERTEX_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d5fd62a2b27a3a1197d26fef6f456cad6f407bece62335346f96d57165a64e61"
+    },
+    {
+      "file": "RECIPROCAL_JACOBIAN_REPRESENTATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a55d721b2a4ff2aa1ccf18ec86a3a5b56c1062d01630775bbb90214824d02b50"
+    },
+    {
+      "file": "REGULAR_ALTERNATING_THEOREM.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "48cd7ce3620f2d6de6a121f6359ad4778a4edf36cd49d8d24f90682487dd7caa"
+    },
+    {
+      "file": "REGULAR_LIFT_AND_SIGN.md",
+      "python_blocks_executed": 1,
+      "sha256_lf": "ed797b9f568af4003306485ab8053e4c1e9c8267358a92c43c73b066d236630b"
+    },
+    {
+      "file": "REGULAR_MONODROMY_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a16e31a8bde1d31613af4b057ae25d2d62b847dfa3aaf6ea3367f9e539379c9f"
+    },
+    {
+      "file": "REGULAR_REAL_ODDNESS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "00fa404079dd5d55342040d7f8913e55b6ed069f87e8c1bbac9992e3d53c98c8"
+    },
+    {
+      "file": "REGULAR_SMALL_DEGREE_BOUNDS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9cf7f7f1e98390b43408419e9866d7b210e92110caf23ce9e86a4a19973d88bd"
+    },
+    {
+      "file": "RESEARCH_LEDGER.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8c7835552a91ae6a4922d1372b09cf186a28f432a65d19a5fc53b584e9379fc6"
+    },
+    {
+      "file": "RHO_ESCAPE_AND_DEGREE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6151e249811befed9d78049fe5ba772cb8e14a3fbf73bcdda0d68db4e3361589"
+    },
+    {
+      "file": "RHO_ESCAPE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ce230b03f0df6f2b67c485418207022c96477dc8574de9eefe8c62e210636090"
+    },
+    {
+      "file": "RHO_MULTIPLE_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "7ac341803565249157e3c4047195fcb26d2e5e6d441aa4c70675573cf96ea34b"
+    },
+    {
+      "file": "RHO_TRANSFER.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "1e917c21455ed28a602237518401771b1eb281f8744c6bcbc90c06c31f05db75"
+    },
+    {
+      "file": "SCALAR_PROJECTION_THEOREM.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f183b74ef2e614ade122c397656d330d87fd7439e2ed4d13f86a05e116570d2e"
+    },
+    {
+      "file": "SHIFTED_TRACE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "2a0fefcda0483f5f93965c66a4e7aa800bb73e690565683324a9dc12f3fe4ed7"
+    },
+    {
+      "file": "SHIFTED_TRACE_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f7067c9d68101201248bce12f94452c23c1db0bd9953f027b1c6a2bd93524c85"
+    },
+    {
+      "file": "SIGNED_ALL_EXTERIOR_POWERS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ce2c548663dfbec8ee07f86e16ae83fe45311928454073f1b4780fd0f9a17a2b"
+    },
+    {
+      "file": "SIGNED_ALL_SYMMETRIC_POWERS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a2992b87354a437051237f309c1dcda2b7c12d4331f3d17fd281cf16b63fd8d2"
+    },
+    {
+      "file": "SIGNED_COLUMN_DEGREES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e55254d0fd56f9e8523d7a0ef0006b80826b933e5a88a5942b7926c7387017e2"
+    },
+    {
+      "file": "SIGNED_COLUMN_INERTIA.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c13adf4e057c41ed15fd1c1551654329b380be49714bded6bf464f69c0a5acd5"
+    },
+    {
+      "file": "SIGNED_COLUMN_RECURSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ddaef956fdb8ba27a84b180e675f3c55de84faa5e36ad2409ef675f73beadb9a"
+    },
+    {
+      "file": "SIGNED_END_COLUMN_CRITICAL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a133e4acb4e3c3baa740cbb8d387fa1d411ea7f9546f4f047c5a58f50e3a5e31"
+    },
+    {
+      "file": "SIGNED_EXTERIOR_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c5ab58fd514337bbf7f4195c5d5b08fa720ca978bbc3e335aa67eed24a29ae8e"
+    },
+    {
+      "file": "SIGNED_HOOK_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d35d3b0a5ebf76a797b4ef20db60d1910d1502b89a2e68c37d6e90acac5efcf0"
+    },
+    {
+      "file": "SIGNED_HOOK_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "212d6e28cc8fa708f6915385f23378752022bf0d8f6926fd76fac36565150f83"
+    },
+    {
+      "file": "SIGNED_IRREDUCIBLE_BRANCH.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "70aede91ec1d2583bdd0c439b9da5a17bffee29058f3421ad9d582437c60c98c"
+    },
+    {
+      "file": "SIGNED_IRREDUCIBLE_BRANCH_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a323dc071c6dd7a280da8a8c229f31f9075e7e0493e7e5d9eda03935b99e9ae3"
+    },
+    {
+      "file": "SIGNED_JOINT_BRANCH.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "70fd722e827eddbb91049c9ca54e238041ba0b5b0b887e4c3316ee7e102640df"
+    },
+    {
+      "file": "SIGNED_ONE_INTERIOR_BOX.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "2920f11874f331502165420f9070589aec8428e7f1b1aa4fa625ba14d1b93c24"
+    },
+    {
+      "file": "SIGNED_PARTITION_GEOMETRY_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b2d938e48c9756d953e87ca030c1b11d3eb6710c9f60db5e0b0cd03d2ff62eae"
+    },
+    {
+      "file": "SIGNED_PLANE_PARITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "de589770d4cfb4027d8253f6de5341a1bfe7f04d4c242ae10fadda865d9484d6"
+    },
+    {
+      "file": "SIGNED_STABLE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "5e0136a99925fa754fb6f0987fc38c1c89890dfe000ca0402a28fba69f91c15c"
+    },
+    {
+      "file": "SIGNED_STABLE_DEGREE_LIFTS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c2ebc94afae87def7a817933453a2efce327834e06c06e26a946c9ebceb39f87"
+    },
+    {
+      "file": "SIGNED_STABLE_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "5317145bec77859ff6e28df94c16ab1b0bb1cf919aa29cad4ad826dcf9f0d1ff"
+    },
+    {
+      "file": "SIGNED_STABLE_SCHUR_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ea57decb0b5e846d3969791c59f94ddfb87ee77df6a4cebedf79469f3050e8e3"
+    },
+    {
+      "file": "SIGNED_SYMMETRIC_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f458627a910c14e746f6bcaecc63bf4a945f2974a9b7e9a7515be0b58cb4ccf3"
+    },
+    {
+      "file": "SIGNED_TRANSFER_AND_ESCAPE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "33b868b30b3ae8c0cf9d4ed2ab93283ed17012973f8d7d01c3ab262b68c8d6ae"
+    },
+    {
+      "file": "SIMPLE_VERTEX_SINGLE_FOLD.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "fa3d4b4a5d1aa13207a265acdd0916310f54a423724b31f5ccb50ef9a44d0e94"
+    },
+    {
+      "file": "SINGLE_FOLD_GENERIC_WEIGHTS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "7feea97e3535d606058e1d410a8da08aea20c71e69573d3210419ef513e677da"
+    },
+    {
+      "file": "SINGLE_FOLD_INDEPENDENT_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "091b2fe48114b4b1d1ab99105d4273d754bcc566c8dbef03c292b26a96b60754"
+    },
+    {
+      "file": "SINGLE_FOLD_POLYNOMIAL_CURVE_SESSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c9d14da664efd10007fd629e06f0cd05581cebe4c24531c2e12510dae7ee66a8"
+    },
+    {
+      "file": "SINGLE_FOLD_SURROGATE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "05ce353d0d8897355b393a55b5ad076f802c4107e2817acba1cdd2cc6eeb897c"
+    },
+    {
+      "file": "SINGLE_FOLD_UNIT_PROPAGATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d594993eeb18f3ff925b2eae02d3420877628eb6cf126001acf2f37d50891982"
+    },
+    {
+      "file": "SL4_ALL_IRREDUCIBLES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6f9e36b35419335df690aefa78c6b48aef2276b39abaefae131cf54cf48be89f"
+    },
+    {
+      "file": "SP6_TWO_LABEL_DEGREES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "1e370b1342b320c232b5374bf4028a0cf6ad392a4dc5933d71d10cd98f34378d"
+    },
+    {
+      "file": "SPIN_MINUSCULE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "127d602d235249cd84e1495684ee9eb8ee314939d84e645d1704c88fcdc0814f"
+    },
+    {
+      "file": "SPIN_MINUSCULE_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "1aa9c4174d299fd14a378d2742ef66cc749921515e1f88c10196be40d866ad58"
+    },
+    {
+      "file": "SPIN_ODD_SINGLETON.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3511ef8b519078a937ef899f424a527b9d729e9416e893ea95389cea49e680e5"
+    },
+    {
+      "file": "SPIN_PLANE_PARITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b5996d1608639ea43c1b43ad39f4c96212cca88c2377d040607dbc9241e00e35"
+    },
+    {
+      "file": "SPIN_QUARTER_SINGLETON_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f4d653e16e20d93ac5656629b255b67eaa2d0537e7ccbec4ac3300aef6b0332d"
+    },
+    {
+      "file": "SPIN_QUARTER_TURNS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6c72412f6902e2695b8a3a68d8499b391c9401180d969de17bdea5a16ee493d1"
+    },
+    {
+      "file": "STRETCHED_ADE_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3be584d42eba3a1fd4e70cf035fee3ce43ab427bfb66ec6664f73dba834572e2"
+    },
+    {
+      "file": "STRETCHED_A_COLUMN_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8656f464e3c506e5bcc0c8dddded5366ea6b3ab7da0c679c3ac14b48e73ecf79"
+    },
+    {
+      "file": "STRETCHED_BC_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "95edee3d60e34d1eb8549b883229aee08f122f3fce92b0d5e1c80b86a9e4a39c"
+    },
+    {
+      "file": "STRETCHED_COLUMN_NODES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "afed473f7e77778dfd2f9c604e9412b0e8f20d2344ca4905ae23152d7c4a00c9"
+    },
+    {
+      "file": "STRETCHED_CUBIC_SEPARATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "33977aa984d5e59741cdcf7c64c97bdc7afe9791dea5d755c2379e6987d3e3b6"
+    },
+    {
+      "file": "STRETCHED_E8_CUBICS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6177a9cd8593c5d6d1bae21c6fcb58ae56cf6b358d7b215a49c3a4a6d1251897"
+    },
+    {
+      "file": "STRETCHED_E8_FIVE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "354403de6b01a5bed5892782ac977a869124742e021e341fad69cbe38644af60"
+    },
+    {
+      "file": "STRETCHED_E8_SEVEN.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "96d19e539a861f9896cf76f5ea77297e0a3cc2c7462c15b59a5f0f485f051f78"
+    },
+    {
+      "file": "STRETCHED_E8_SPIN_FACES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "18790b6fb02b839a73817c2b9164b1d93b3f7b3110209ea8dcd4e9f2003ff0db"
+    },
+    {
+      "file": "STRETCHED_EXCEPTIONAL_SEPARATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "404abef220e277564649a04b1597f127bd1880a96eb5b9669a8e675551cc124d"
+    },
+    {
+      "file": "STRETCHED_F4_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b7007c210b1a44f88e8441ab6103639a1e4013aca1a6d8d5df6f7902b56a3138"
+    },
+    {
+      "file": "STRETCHED_HESSIAN_SEPARATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e374be4486b607d3117e6b6c3380e964b8144ea7bc54444f827f04e584b65839"
+    },
+    {
+      "file": "STRETCHED_ROW_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6485ba34d690bd714ac60d5590dc9f9cc88e5e0cbc5d578e28211e6ab80007ec"
+    },
+    {
+      "file": "STRETCHED_SEPARATION_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9971890d9cb24d8563c140421d45fd691721893adb85a70d7a00752010528c42"
+    },
+    {
+      "file": "STRETCHED_VERTEX_SEPARATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "81307e73a815af48ffdb2915e377df39565c14ab92797227514d67a2595877c1"
+    },
+    {
+      "file": "STRETCH_ALL_LEVELS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "24f52b93ae44d80923796af362116766c705fe492d8429a6d90c85d31318c354"
+    },
+    {
+      "file": "STRETCH_DEGREE_CONGRUENCE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e833975e9627366d8ff938f13734ae2cfc4aa478d26d49c2a25942a43c6dd8c1"
+    },
+    {
+      "file": "STRETCH_ESCAPE_DIVISIBILITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "670de38641dbc4a83e9eb066a4ccd3a2efb653587f747c82966863aae4e816c0"
+    },
+    {
+      "file": "STRETCH_FACET_INERTIA.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "2b41f7674915e95714dee4e5332f41730329befc2214ad1ba17d6d719a9f0b21"
+    },
+    {
+      "file": "STRETCH_QUASIPOLYNOMIAL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6314df9844123df31071a4fb50e30c483571f347198be403d7546ede8a18e6bd"
+    },
+    {
+      "file": "STRETCH_UNIFORM_CONGRUENCE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "eec1be6741ec6c900bee5f88d4b11a103d829b5f4715445e58b5c76e06d1fd52"
+    },
+    {
+      "file": "STRICT_ARITHMETIC_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "63b306035a92008b401faae87f98b20edeb846e749f88694b55aee7593e24d11"
+    },
+    {
+      "file": "STRICT_ARITHMETIC_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "5e5e5d503cb7b4a1bf5754544592cb023da899261e4ae6657814a949480a5ad0"
+    },
+    {
+      "file": "STRICT_EXCEPTIONAL_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "76c88566bd3036214dff693251106df1ed8ed6937030656c7df5f5cab941f353"
+    },
+    {
+      "file": "STRICT_EXCEPTIONAL_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "48a956500c3633433f1d8938bff000973c1b69e585310aa58ef2bbd651b839a6"
+    },
+    {
+      "file": "STRICT_EXCEPTIONAL_SESSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f9c27a66a99bb6bd52220fbe0289cee1a967e5c4d89d01f52d18dad2f8000f3f"
+    },
+    {
+      "file": "STRICT_LINE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "004ad09cdf21d40768e8ce2972cb3a9b2127a95c91ed1dcd3ee3026800e84af6"
+    },
+    {
+      "file": "STRICT_LINE_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "2ae274e92111032f4027f72fbf01b753dc05300e40b4950badf9869486f6f84a"
+    },
+    {
+      "file": "THREE_SINE_RIGIDITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "5b6b2cb378e71f450aaebd0d92d70c6be6da255b6dd83bb26ea0de967125cc53"
+    },
+    {
+      "file": "TRANSVERSE_STRETCH_DEGREES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ca46150c08ed05a9237ae814adcb49fc6b966106f52839ca62fef23b6103c6cb"
+    },
+    {
+      "file": "TWO_PRIMARY_TOTAL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ffe8456d58fe4194741934d90cd8584bcf9a0da6da2292261dbd94ed058409e6"
+    },
+    {
+      "file": "UNBOUNDED_CENTRAL_TOTAL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "67f48594b4eebe8ae2baf6222a3c402f780218fb227cd5679443966bf8ce923e"
+    },
+    {
+      "file": "UNIFORM_MONODROMY_TRANSFER.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "475a6c19e93da1b1a7e8cb1927d85ded5ac2c8d9faa1ba351da8b3da78467701"
+    },
+    {
+      "file": "UNIVERSAL_TORUS_DECK_THEOREM.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8630e9f42da96a7bfbd052ffeed8a7eeafa69695239fc988a0d871370e4f0adf"
+    },
+    {
+      "file": "UNRESTRICTED_VERTEX_COMPARISON.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c354c49936d7a54257e99fb77db6aead9d63d983efce13c86ded2bbd0be610ef"
+    },
+    {
+      "file": "VECTOR_AND_SHORT_ROOT_MONODROMY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "804a8b8453b998794f82779338db33919a34d064a045af806567fc05f7e61a11"
+    },
+    {
+      "file": "WALL_ADJUNCTION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "457df436c282d4638dc2f524c8048578bbe93b4827ba6ae7ed1c008f4bcaa822"
+    },
+    {
+      "file": "WALL_D4_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "5574326eaeac0c354f6d2197388c44f2855b9a0a983ac563f4ac204ddd5c889e"
+    },
+    {
+      "file": "WALL_DET_E6_RAY_PARITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a55a2a1e0371b5c0f6c0cec3ea69623075af8c3f5cb39c39fccc5babe4bc1282"
+    },
+    {
+      "file": "WALL_DET_END_ALTERNATING.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ce84f43f2bd4bef9e4cf974314918a632dd3d6ef691bbbc46695e9081231f035"
+    },
+    {
+      "file": "WALL_DET_END_RAYS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6da9059cf7a7f4e25167e33911aa984dabe7d3d82f63d15e4395def1ff06c83a"
+    },
+    {
+      "file": "WALL_DET_INTERNAL_ALTERNATING.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "7e88f97a15202da8b0d10c76ea71d341336c416a6523063995204e699b15797b"
+    },
+    {
+      "file": "WALL_DET_INTERNAL_EDGE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "0622135c73a9da139c1c950c40487429a0d5f27b93850f1c01be4bb0cd27b735"
+    },
+    {
+      "file": "WALL_DET_INTERNAL_RAYS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9ee0c064a4b86bc970038aa93c01c5b283a73e2ce093558d1c93d2867a3ba235"
+    },
+    {
+      "file": "WALL_DET_NEWTON.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "716538669efe60cd4bd28daaeb785d6728bc6ba4407328994ca4f538c1de748b"
+    },
+    {
+      "file": "WALL_E6_JOINT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "637e22103a2a89764281f9e751b8dca19874cde468963dd1d0c594c2efab8d51"
+    },
+    {
+      "file": "WALL_E6_QUADRATIC_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3d081c3393569398bb1b93d51f2eb73f6d71e94a2d96b8224dde5a938be38c3e"
+    },
+    {
+      "file": "WALL_E7_JOINT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "7d1abe4ef56e0150c9842f11928b593ccf8d2f38200bae37e301bbe63054387d"
+    },
+    {
+      "file": "WALL_E7_LAST_RAY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3278bc4df29ed799b5897717e2819ea1139320f4848f74082caa9ea0f70b97ef"
+    },
+    {
+      "file": "WALL_E7_NEXT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "455ce04f1394d9078f1c584f7f885251a22a21f569603c4455436c73d906a7ef"
+    },
+    {
+      "file": "WALL_E8_JOINT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ae0ffc0c67ef4daf863d5aa1c7aeda64ee865a84d4141e560caa47e000665320"
+    },
+    {
+      "file": "WALL_EFFECTIVE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "50ea980b418dac9521afa270100588488eae8f453acfa28109b6e472cc973e22"
+    },
+    {
+      "file": "WALL_E_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e39a25ad043ed5568c34d709653bf5eff3102b989fbc39e5b653fe4adb1a009f"
+    },
+    {
+      "file": "WALL_F4_BINOMIAL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e1a9547fd7222b3beb0b41375873dfe0ee0afe188568816ed7640e0fadc5c56c"
+    },
+    {
+      "file": "WALL_F4_BINOMIAL_EXACT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4d835834546c90d0899c06baff025ec5f182523d5b0e8e96624d016dbcabc0c6"
+    },
+    {
+      "file": "WALL_F4_JOINT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "80637573375fb1678b29b8edeef4cefe6a087a48808a34579dfa3e117b051746"
+    },
+    {
+      "file": "WALL_F4_JOINT_ALL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "65aa430abd75de5b883927bde97abfa477fd906cc7737984f06ec3f35bd44125"
+    },
+    {
+      "file": "WALL_F4_MIDDLE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d41dad0b6083d84db5414af56393977ff7881b6749ce9c8eda9d0f31509ca86c"
+    },
+    {
+      "file": "WALL_F4_ONE_END.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "002c5cfa11df98fe388023c85ea4d0fc783c8b5251567b972e0d8b9c48fb4c6e"
+    },
+    {
+      "file": "WALL_F4_PHASE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "58058e8adda34ccafec4e9885ea831b216d3d4edbc950c2b89ee5d466512b21c"
+    },
+    {
+      "file": "WALL_F4_REMAINING_PATH.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "04966c8607d731bed86f288b8da6f910664df961778f516947cbb8b7de6891aa"
+    },
+    {
+      "file": "WALL_F4_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b1b05440eb5fe9e5c9270b12a2cdcc7d6cc2c8f0d6567f6b2d184a7ff235bb9b"
+    },
+    {
+      "file": "WALL_F4_THREE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d620da41b29d46c52a67b56be8c515304aa4bab5eaf33860819536a8996d04b7"
+    },
+    {
+      "file": "WALL_FACE_SIEVE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "48e6d026d5e217fa65b0248518116ff2d8241e73de9992ab786174a96ed84f7e"
+    },
+    {
+      "file": "WALL_FIELD_ADJACENT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "91bba53cbde9fffe39c5ec58b8588ab63f636cc6c1f4ddfee2280e84e7b57db7"
+    },
+    {
+      "file": "WALL_FIELD_E6_COMPLETE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6fd50bba2368c28ea81816b54ed8bbb304979bc39f4c6022e8183d6c1e7c17d8"
+    },
+    {
+      "file": "WALL_FIELD_FOUR.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "415ad12ea6bae9906124f85fb98aacef3b6d7691b8317bf2e4d992e0bd326cb4"
+    },
+    {
+      "file": "WALL_FIELD_INTERIOR.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c9c8a6191e10a2091d4f2581a461ecfbaca98a99d9426abe2dc0e8dcc2a5ba83"
+    },
+    {
+      "file": "WALL_FIELD_PATH.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "44bdbb84a07c79f7da639157f5a2e5208766dfbab73a4f4a008b5233dad62f88"
+    },
+    {
+      "file": "WALL_FIELD_PHASE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "14e121d5d841080ec6f3b0fe1f823d7f9a8c1058f60da8c18216019e80f63372"
+    },
+    {
+      "file": "WALL_FIELD_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d5d37b31cb6194984d0e7b65d4a5733e2468fd99aff0d66cfc34a15169ded729"
+    },
+    {
+      "file": "WALL_FIELD_SPARSE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c344440da61e816a5885770210c12845a2c190fad144c177ba2454b2a8dbfa24"
+    },
+    {
+      "file": "WALL_FIELD_THREE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "690e725444c03ff9e84451393a8a566cfcf3757745c2303b87f6a43931916bad"
+    },
+    {
+      "file": "WALL_FIELD_TWO.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "24f2f064ab5066423f62717778d4bc7abf2c0ada42e62eb83d6af2141747c02a"
+    },
+    {
+      "file": "WALL_FOLD_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "69716f8982bd608b71c90d6c740af16f63a323183f9b070c4d0831bc6c6c290f"
+    },
+    {
+      "file": "WALL_FOLD_E6_PARITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "fc7cbc173043a170c8d5bb203508dddd73e4e8324fb3ad01a8dbfdedb4ccb6b2"
+    },
+    {
+      "file": "WALL_FOLD_E7_PARITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d82d15f61fdf58244064a6b64f7a41cc2a1aa6af666aef3e13672b177754a45c"
+    },
+    {
+      "file": "WALL_FOLD_E8_PARITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "57b35b5c7f67ee9f1002d089cefac5c4432e28e59055bf7ba0dd68d1fb077b15"
+    },
+    {
+      "file": "WALL_FOLD_F4_END.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "79417769448b0941cb80e7b158f7fb2769e0ed254e45b3c89ff95140cc726a3a"
+    },
+    {
+      "file": "WALL_FOLD_F4_END_SYMMETRIC.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "507ba6291f40564e46b5e3c2bf3d983af21387e5fe7554aaf927363259054db9"
+    },
+    {
+      "file": "WALL_FOLD_F4_INNER.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8c5819f07d340e4c6a194c1fcfdcdf4f8e8543f813001d753fd86cfa031609d5"
+    },
+    {
+      "file": "WALL_FOLD_F4_INNER_SYMMETRIC.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "35954c5c7c9cebd964f102f60d1999265e2d2f33ab3b3de6620f60002a549bd5"
+    },
+    {
+      "file": "WALL_FOLD_F4_PARITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b97ca8289eeaeb71776e67fc5609954df313b8b84cda71a3bdae3b2e568ec976"
+    },
+    {
+      "file": "WALL_FOLD_FUNDAMENTAL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "25bdd25b75c3f6e319e63cecf2c5fbc75266b0d12c24f9bfcc6742d8e8864997"
+    },
+    {
+      "file": "WALL_FOURTH.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "999ad8575dc7c356b7a9fd84d6b61a3d2a756c73732355e599fa8fe031fc3341"
+    },
+    {
+      "file": "WALL_FOUR_ACTIVE_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "06cb54093ad1aedff493ba93d204f3acb80af36663686a7725246ee06df60c50"
+    },
+    {
+      "file": "WALL_GEOMETRY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b80e143ec64427fc366a64949160c2eeec515ead639dfd06eb142922979c63cc"
+    },
+    {
+      "file": "WALL_LARGER_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "174f5feabf19b48ba458dc470358c8f5686ed77a523abdce36ebce248bb1e1aa"
+    },
+    {
+      "file": "WALL_LIFTS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8af927ffddf5ff9ee2f03db2b708b906d8696ad3f2ca554bf6c5eb9ed6b846c2"
+    },
+    {
+      "file": "WALL_PENCIL_CRITERION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "fd0566c8bd617ff62b1a2043b6633319ed587933123a708750b810f131e1e39c"
+    },
+    {
+      "file": "WALL_SHIFTED_RAYS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a14d99069989e4a47ce32478de423bde0fa13eab368f994114d47312a106c05f"
+    },
+    {
+      "file": "WALL_SIMPLE_VERTEX.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "5c42a6dd50d4961e7423499c7f0a3d406dbad28c30d5939bf0d9b391f1e3e28f"
+    },
+    {
+      "file": "WALL_TERMINAL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e02d47b218facac192caad5604f07ad57ef2c521f2369586124c3ade5b6f71c3"
+    },
+    {
+      "file": "WEIGHT_MOMENT_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "cedddaa9b82f9b453e6047ea1b63434c4d7e309c43794f9aa075be37bcdcfac3"
+    },
+    {
+      "file": "WEIGHT_MOMENT_ROTATIONS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b6afa1ffdd6f635ba196c579537d600ff1cefa41eef0a9595de015c3905b25fa"
+    },
+    {
+      "file": "WEYL_LINE_GENUS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "18744e2a2464ddb5b730686f435584ab2d534d36196f6b5d774ae4db47209a66"
+    },
+    {
+      "file": "WEYL_PARITY_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4adc9dbd23a8582086ed483048c827f7f036d7a55d098f2bd8fd93b7bde6dfbe"
+    },
+    {
+      "file": "WEYL_PARITY_THEOREM.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c4d498264fce053fcb19ab093156d6199faf0731061d99d6d1e94dea6239860e"
+    },
+    {
+      "file": "WEYL_SECOND_GENUS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6564d5dc9f5c44f523db7a60ef30185456a3fb78a897dd6c644fe57f4d19ca96"
+    },
+    {
+      "file": "WEYL_SECOND_ZERO.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "2414d8152e783fffd714dbdbb9efd86958d72582dfadac98f48d6cebbc496982"
+    }
+  ],
+  "local_links_and_anchors_checked": 4726,
+  "python_blocks_executed": 2,
+  "scope": "Python fences executed in reading order in a fresh namespace per document; local links and anchors checked. Shell snippets and external URLs were not automatically executed or crawled."
+}

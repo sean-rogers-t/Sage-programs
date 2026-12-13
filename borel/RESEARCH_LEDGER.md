@@ -1,5 +1,120 @@
 # Springer and Borel research ledger
 
+## 11 December 2026, all irreducibles in F4
+
+The [classification and proof guide](F4_CLASSIFICATION_SESSION.md)
+gives \(S_{N_\lambda}\) on the **actual** generic inverses of
+every nonzero irreducible Springer–Cayley map in type F4.
+All 15 ordinary Dynkin supports are covered with no size cutoff.
+The group is the same on the ordered Cartan, simultaneous Weyl
+quotient and Lie algebra. Distinct weights have independent actions.
+This supersedes the earlier finite-exception qualification for F4.
+
+The [mixed proof](F4_MIXED_GEOMETRY.md) and the
+[independent audits](F4_INDEPENDENT_REVIEW.md) give two routes
+through the remaining supports. After removing the square of the
+forced root product there is one reduced irreducible determinant
+factor for every weight, including [23](F4_MIDDLE_EXACT.md)
+and [123,234](F4_ONE_END_EXACT.md). There is one nonconical
+branch hypersurface with exactly one fold at its general point. Its affine
+symmetries and the joint actions with changed targets are
+determined on the [Cartan](F4_AFFINE_RIGIDITY.md) and the
+[Lie algebra](F4_LIE_RIGIDITY.md). Connected
+[torus isogenies](F4_TORUS_LIFTS.md) allow exactly the shifts
+of total zero.
+
+The [one-fold proof](F4_SINGLE_FOLD_GUIDE.md) excludes competing
+critical points for all weights. Its key additional obstruction
+for a perpendicular radial target uses the degree of
+[a derivative of the vertex support](F4_ORTHOGONAL_SUPPORT.md).
+It gives a second proof of full symmetry by transpositions.
+The [three-frequency calculation](F4_FREQUENCY_AUDIT.md)
+also gives a proposed proof of the pairwise disjointness
+assertions in Gutkin's Conjectures 1 and 2 in his preprint.
+
+The [degree comparison](F4_DEGREE_GAP.md) identifies the two
+smallest degrees, 96 and 384, uniquely. On general affine lines
+the sharp first possible genus of a substitution losing inverse
+permutations is 97 on the ordered Cartan and 191 on the Lie
+algebra. The Weyl marking alone can lose information at genus 10.
+See [ordered curves](F4_ORDERED_GENUS.md), the
+[path theorem and list tests](F4_PATH_GENUS.md) and
+[the graph and degree proof](F4_CLASSIFICATION_AUDIT.md), §§21–23.
+
+These are project deductions with internal checks. No priority
+claim is made. The all-types monodromy problem is still open.
+
+**Latest conclusion of the wall session.** The [two-layer E6 proof](WALL_FIELD_E6_COMPLETE.md)
+now proves maximality outside one unspecified finite set in the entire
+E6 chamber, also for lists with the joint norm condition. See the
+[quadratic review](WALL_E6_QUADRATIC_REVIEW.md). The new
+[plane determinant criterion](WALL_PENCIL_CRITERION.md) offers a
+route in higher multiplicity. Its remaining root applications are open.
+
+## 3 December 2026, exceptional chamber walls
+
+Read the [wall theorem and review guide](EXCEPTIONAL_WALL_SESSION.md)
+for exact hypotheses and reproducible checks. The full classification
+is **open**. These are project deductions. They extend the previous
+strict and rank-two results on geometric monodromy for irreducible
+Springer–Cayley maps on simply connected groups.
+
+* On **every fundamental ray**, and in E at **every simple highest
+  vertex**, the maximal group rule on actual inverse points now
+  holds without size exceptions. The [overlapping face proof](WALL_FACE_SIEVE.md)
+  eliminates all 48 simple wall supports from the outstanding list.
+  [Parity and lifting](WALL_LIFTS.md) reduce the individual question
+  to alternating containment on ordered packets in E. The E6 norm
+  condition and E7 even-total condition still apply.
+* In F4 both [middle labels positive](WALL_F4_ONE_END.md) also
+  suffice exactly. The [full F4 argument](WALL_F4_THREE.md)
+  leaves at most finitely many possible exceptions, confined to
+  seven mixed supports. In E, [phase specialization](WALL_FIELD_SPARSE.md)
+  covers every triple and 69 of 120 four-node directions, with
+  finite qualifications and arbitrary bounded other labels.
+  The report explains the remaining dimensions and the separate
+  last E6 argument. No failure of maximality is known here.
+* For lists of distinct irreducibles with common trace normalization,
+  packet signs are independent throughout [F4](WALL_F4_JOINT_ALL.md),
+  [E6](WALL_E6_JOINT.md) and [E7](WALL_E7_LAST_RAY.md). Thus in
+  individually settled families only joint E6 norm totals can couple
+  their actions. [E8](WALL_E8_JOINT.md) has a sufficient tensor test.
+  Arbitrary E8 lists remain open.
+* Independent checks, corrected errors and limitations are detailed
+  in the [report](EXCEPTIONAL_WALL_SESSION.md). The numerical checks
+  have a [replay manifest](irreducible-monodromy-verification.json).
+  No external verification, publication or priority claim is implied.
+
+## 3 December 2026, strict exceptional classification and finite exceptions
+
+The [strict exceptional theorem](STRICT_EXCEPTIONAL_MONODROMY.md) now includes **every** strictly dominant E6, E7 and E8 weight. It supersedes the earlier sign gaps and dominance restrictions below. These are project deductions with internal checks. No external certification or priority claim is intended.
+
+* The [E6 plane proof](E6_SIGNED_SESSION.md) supplies the missing odd permutation without assuming self-duality. E6 has all permutations on effective points. For central triples, both the zero-total group and the [full wreath product](E6_TOTAL_SESSION.md) occur. The [oriented boundary test](BOUNDARY_EULER_ROTATIONS.md) decides which, with an independent graph-ideal formula. The joint rotation sums can be dependent, for instance for a dual pair.
+* The [E6](E6_JOINT_BRANCH.md), [E7](E7_SIGNED_PLANE.md) and [E8](E8_JOINT_BRANCH.md) branch comparisons give independent packet permutations for arbitrary finite lists of distinct strictly dominant weights of one type. The E7 individual action permits exactly even total reversals of the pairs. E8 has full symmetric action. The more involved joint E8 proof has a [separate review](E8_SCALE_INDEPENDENT_AUDIT.md). None of that comparison is needed for the individual classification.
+* The [finite-exception theorem](FINITE_EXCEPTION_MONODROMY.md) proves a stronger **single critical packet** on the vertex branch outside a finite set of strictly dominant weights in every fixed irreducible root system of rank at least three. The [successive comparison](SINGLE_FOLD_SURROGATE.md), [unit estimate](SINGLE_FOLD_UNIT_PROPAGATION.md) and [independent review](SINGLE_FOLD_INDEPENDENT_REVIEW.md) explain the bound. We have no useful numerical threshold. The [simple vertex extension](SIMPLE_VERTEX_SINGLE_FOLD.md) reaches some walls. Single-packet geometry alone does not settle propagation across other critical divisors.
+* For the related map obtained by dividing by the character minus a common general constant, the [shifted trace theorem](SHIFTED_TRACE_MONODROMY.md) and [independent audit](SHIFTED_TRACE_AUDIT.md) give simultaneous monodromy including lifts for **all** nontrivial irreducibles in **all** simple types. The [projection theorem](SCALAR_PROJECTION_THEOREM.md) gives the degree drops at special constants and a common polarization. This rational change of the map can change monodromy.
+
+See the [session record](STRICT_EXCEPTIONAL_SESSION.md), [classification guide](IRREDUCIBLE_MONODROMY_CLASSIFICATION.md) and [review guide](IRREDUCIBLE_MONODROMY_REVIEW.md) for scope, proofs and reproducibility. Older entries remain useful as history.
+
+### Consequences of the strict theorem
+
+The [specialization guide](INVERSE_SPECIALIZATION_GUIDE.md) is the entry point for results on one numerical equation. These are additional project deductions. The main monodromy classification concerns a generic target. The specialization statements require the chosen general line to be fixed first, depend on the finite list, and give no effective exceptional set.
+
+* **Explicit computation.** [Weight convolution](WEIGHT_MOMENT_ROTATIONS.md) gives finite integer methods for degree and rotations, potentially very expensive. On one E6 sublattice [27 heights](E6_HEIGHT_RULE.md) decide all rotations. A common minuscule determinant then gives the only possible shared cubic. [Arithmetic descent](STRICT_ARITHMETIC_MONODROMY.md) over split fields adds at most one simultaneous reversal. There is a [diagram comparison](OUTER_E6_MONODROMY.md) as well.
+* **Geometry of restrictions.** A [general ordered translate](STRICT_LINE_MONODROMY.md) suffices. Lines through zero lose the totals. One [highest Kostant line](INVARIANT_LINE_MONODROMY.md) realizes everything including independent marking. On this last line the [only possible extra low-genus field](LOW_GENUS_INVERSE_THEOREM.md) through genus one is the explicitly tested minuscule cubic. This accounts for every rational or elliptic substitution and, by Faltings, every rational specialization outside a finite set.
+* **Ordinary lines.** On a general [ordered Cartan line](ORDERED_CARTAN_SPECIALIZATION.md), the full arithmetic group occurs with only finitely many exceptional rational values. A second [logarithmic proof](ORDERED_LOG_RAMIFICATION.md) even allows bounded algebraic degrees 3, 3, 4 respectively. On a general [Lie algebra line](GENERAL_LIE_LINE_SPECIALIZATION.md) one also retains the independent Weyl marking, through parameter degrees 6, 9, 15. These strengthened bounds use Song–Tucker, Proposition 2.3. Both comparisons admit higher degree paths. The [finite-field and prime densities](INVERSE_POINT_STATISTICS.md) for actual rational solutions follow by Chebotarev, including an exact test for dependence of the limiting hit events.
+* **Endpoint and comparison updates.** On a general degree-\(m\) polynomial path in the ordered Cartan the inclusive range is now \(\lfloor m\,\operatorname{rank}(G)/2\rfloor\) by the [strict finite ramification argument](ORDERED_PACKET_RAMIFICATION.md). On a straight ordered line every substitution from a curve of genus at most 24 preserves the full group. At genus 25 the only possible loss is the minuscule E6 cubic. The [separate adjoint result](ADJOINT_ORDERED_SPECIALIZATION.md) treats all five exceptional types and identifies the smallest genus of a proper intermediate field, attained precisely by choosing one effective inverse. The [mixed-list comparison](ADJOINT_STRICT_COMPARISON.md) gives independence of the adjoint entry from all strict E8 entries and from non-self-dual strict E6 entries. The analogous mixed comparison for self-dual E6 and E7 remains open here.
+* **Different scope.** [All-support single folds](ALL_SUPPORT_SINGLE_FOLD.md) and [reduction to primitivity](PRIMITIVITY_SUFFICES_E.md) are further research toward walls. The former needs more review of its uniform phase argument. Even accepting it, primitivity on arbitrary walls remains open. The [classical cyclic constructions](ODD_CYCLIC_REALIZATION.md) are additional work with their own specific hypotheses. None is used to establish the strict E theorem.
+
+For proof dependencies, independent audits, computational scope and open obligations see the [strict review](STRICT_EXCEPTIONAL_REVIEW.md). In particular independent checks here mean internal mathematical arguments and finite tests. Earlier narrower claims below describe preceding stages.
+
+**3 December 2026. Inverse monodromy by highest weight.** Start with the [classification guide](IRREDUCIBLE_MONODROMY_CLASSIFICATION.md), [internal review](IRREDUCIBLE_MONODROMY_REVIEW.md) and [session history](IRREDUCIBLE_MONODROMY_SESSION.md). The question concerns all nontrivial irreducibles of a complex simple simply connected group. The full classification remains open. The following are internal research deductions with separate dependencies.
+
+* **All weights.** The [trace separates effective points](CHARACTER_PRIMITIVE_ELEMENT.md), the [rational deck theorem](UNIVERSAL_TORUS_DECK_THEOREM.md) classifies the symmetries and pairings, and [conical inertia](CONICAL_INERTIA_THEOREM.md) isolates a transitive subgroup. [Rigidity](JOINT_MONODROMY_RIGIDITY.md) controls rational comparison in rank at least three outside the independent vector quadratics.
+* **Complete ranges.** All labels through rank three, even simultaneously. See [rank one](A1_JOINT_MONODROMY.md), [two](RANK_TWO_JOINT_MONODROMY.md), [three](RANK_THREE_ALL_MONODROMY.md). Other ranges include [minuscule and quasi-minuscule](MINUSCULE_MONODROMY_CLASSIFICATION.md), all classical fundamentals, stable diagrams and spinors, [F4 fundamentals](F4_FUNDAMENTAL_MONODROMY.md) and [exceptional fundamental stretches](STRETCHED_EXCEPTIONAL_SEPARATION.md). A [negative spin return](B_TENSOR_NEGATIVE_RETURN.md) first occurs for tensor weights in rank sixteen.
+* **Strictly dominant weights.** In A, D and E and specified double-bond ranges, [alternating containment](REGULAR_ALTERNATING_THEOREM.md) and [lifts](ALTERNATING_DECK_LIFTS.md) reduce even simultaneous groups to [abelian tests by divisor orders and half-orders](REGULAR_LIFT_AND_SIGN.md). [Compact parity](WEYL_PARITY_THEOREM.md) determines the individual groups throughout [E8](E8_REGULAR_SYMMETRIC.md), [E7](E7_REGULAR_SYMMETRIC.md) and [self-dual E6](E6_SELF_DUAL_SYMMETRIC.md). [D5 restriction](E6_AXIS_RAYS.md) and the [all-directions theorem](E6_ALL_DIRECTIONS.md) give symmetric effective groups along arithmetic progressions in every dominant direction from three E6 seeds, with [independent checks](tools/check_e6_regular_audit.py). [Dominance independence](EXCEPTIONAL_DOMINANCE_INDEPENDENCE.md) separates the three E families just specified along chains, with a [second proof and F4 extension](EXCEPTIONAL_DOMINANCE_AUDIT.md). [Joint intermediate fields](JOINT_INTERMEDIATE_FIELDS.md) are determined even without sign independence in the simultaneous alternating range. In [F4](F4_WEYL_PARITY.md) oddness holds without determinant assumptions. [Split real](REGULAR_REAL_ODDNESS.md), [fixed-plane](SIGNED_PLANE_PARITY.md) and [spin](SPIN_PLANE_PARITY.md) arguments handle further classical weights.
+* **Priority.** Resolve the odd sign for arbitrary non-self-dual regular E6, then reach weights on the walls. The compact parity argument gives oddness and leaves open uniqueness of the fold orbit. Preserve that distinction.
+
 **2–3 December 2026, exceptional adjoint monodromy.** The [classification and proof map](EXCEPTIONAL_ADJOINT_MONODROMY.md) complete the generic inverse permutation theorem for all simple types and central forms. On the effective torus every permutation occurs. Lifts have exactly the product-one rotations on the marked base, with only the known rank-one enlargement on forgetting the marking. The new ordered effective branch degrees for F4, E6, E7 and E8 are respectively 1536, 8748, 140224 and 2626560. The common critical-divisor proof uses widths along coroots of long roots. A [uniform lifting theorem](POSITIVE_CHARACTER_LIFT_THEOREM.md) extends the ordered result to arbitrary connected finite torus isogenies. The [large-target audit](EXCEPTIONAL_LARGE_TARGET_AUDIT.md) independently bounds the E6 and E7 degrees. Isolating one actual fold requires extra work. The [E6 proof](E6_ARITHMETIC_MONODROMY.md) lifts a critical source and 2748 smooth inverses together. The [E7 proof](E7_BRANCH_GEOMETRY_AUDIT.md) separates two opposite angular folds by the middle layer of roots. The [crosspolytope proof](EXCEPTIONAL_GAUSS_WORK.md) recovers critical points from tangent normals in F4 and E8. See the [research record](EXCEPTIONAL_MONODROMY_OVERNIGHT.md) for audits, repairs and the next question. These results concern the fixed adjoint character. Priority has not been established.
 
 **2 December 2026, consolidated classical adjoint theorem.** All ranks of A, B, C and D have symmetric effective monodromy and the full product-one central rotation group on the marked Cartan. The projective degree and the irreducibility of the effective branch divisor are known, with the two-point rank-one exception. Odd type D has an explicit correction from the poles of the torus Jacobian at finite escape walls. The unmarked group, actual Lie cover and generic regular Jordan fibers have separate comparisons. Both fundamental \(G_2\) representations were checked independently: the groups are \(S_6,S_{18}\). At this earlier checkpoint the two exceptional central-lift conclusions were still conditional. [Theorem, sources and proof map](CLASSICAL_ADJOINT_INVERSE_BRANCH_THEOREM.md) · [General Jordan-fiber criterion and scheme audit](JORDAN_FIBERS_OVER_ETALE_TORUS_POINTS.md) · [\(G_2\)](G2_CAYLEY_MONODROMY.md)

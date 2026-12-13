@@ -1,6 +1,10 @@
 # How do inverse branches of a Springer–Cayley map fit together?
 
+For the consequences at numerical targets see the [specialization guide](INVERSE_SPECIALIZATION_GUIDE.md). It distinguishes the ordered torus formula, ordinary Lie lines, general lines in the quotient and highest Kostant lines. A possible infinite family of cubic losses on the last kind of line disappears on the first three.
+
 Fix a simple complex group \(G\), a maximal torus \(T\), and a locally faithful representation \(\rho\). The map \(\theta_\rho:G\to\mathfrak g\) is trace projection. On \(T\) it is the logarithmic derivative of the character \(\chi_\rho\), after identifying covectors with the Lie algebra by the trace form. The question is whether the weights of \(\rho\) determine the geometry of the whole family of inverse solutions as the target moves. A count over a single target gives its size. Analytic continuation around a loop tells us which solutions can turn into one another. [Kostant–Michor](https://arxiv.org/abs/math/0109066)
+
+For the extension beyond adjoint representations see the [highest-weight classification guide](IRREDUCIBLE_MONODROMY_CLASSIFICATION.md). It gives the present theorems and the distinctions among rational symmetry, actual inertia, joint monodromy and lifting. The [strict exceptional theorem](STRICT_EXCEPTIONAL_MONODROMY.md) and its [internal review](STRICT_EXCEPTIONAL_REVIEW.md) cover arbitrary finite lists in the open E chambers, including non-self-dual E6. See [one-variable restrictions](STRICT_LINE_MONODROMY.md) and [arithmetic descent](STRICT_ARITHMETIC_MONODROMY.md) for related questions. The adjoint program below remains a separate input.
 
 ## Adjoint monodromy classification
 
