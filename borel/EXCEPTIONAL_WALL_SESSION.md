@@ -1,5 +1,13 @@
 # Which permutations of a Springer–Cayley inverse fiber actually occur?
 
+**E8 update, 14 December 2026.** The [all-weights theorem](E8_ALL_CLASSIFICATION.md)
+gives the full symmetric group on actual inverses, with
+independence for distinct E8 entries. See the [proof guide](E8_ALL_GUIDE.md)
+and the [classification for all five exceptional types](EXCEPTIONAL_ALL_CLASSIFICATION.md).
+These supersede the earlier restrictions on supports and
+joint lists in the exceptional monodromy problem. The
+stronger local single-fold question retains its own hypotheses.
+
 **E7 update, 13 December 2026.** The [all-weights theorem](E7_ALL_CLASSIFICATION.md)
 and [proof guide](E7_ALL_GUIDE.md) supersede earlier finite
 qualifications on the E7 **group**. All nonzero irreducible
@@ -11,9 +19,9 @@ updated for [F4 on 11 December](F4_CLASSIFICATION_SESSION.md)
 and [E6 on 13 December](E6_ALL_GUIDE.md).
 The [earlier classification](IRREDUCIBLE_MONODROMY_CLASSIFICATION.md)
 and [strict theorem](STRICT_EXCEPTIONAL_MONODROMY.md) are inputs.
-The all-representations question **remains open**. We have no
-counterexample to maximality. **G2, F4 and E6 are complete.** E7 and E8 still
-admit possible infinite families of exceptions. All extensions below are local project
+The E7 and E8 proofs now finish the group question for irreducibles.
+Earlier intermediate bounds below record how the problem was reduced.
+All extensions below are local project
 deductions, internally checked to the extent specified. No priority
 or external review is claimed.
 
@@ -102,8 +110,8 @@ also be settled by other arguments.
 | G2 | Every nonzero weight, by the previous [rank-two proof](RANK_TWO_JOINT_MONODROMY.md) | 3 of 3 |
 | F4 | Every nonzero weight, by the [F4 classification](F4_CLASSIFICATION_SESSION.md) | 15 of 15 |
 | E6 | Every nonzero weight, by the [E6 classification](E6_ALL_CLASSIFICATION.md) | 63 of 63 |
-| E7 | One positive label, or simple highest vertex | 24 of 127 |
-| E8 | Same | 30 of 255 |
+| E7 | Every nonzero weight, by the [E7 classification](E7_ALL_CLASSIFICATION.md) | 127 of 127 |
+| E8 | Every nonzero weight, by the [E8 classification](E8_ALL_CLASSIFICATION.md) | 255 of 255 |
 
 A highest vertex is simple here precisely when its primitive tangent
 edge roots form a basis of \(Q\). To test it on E diagrams delete
@@ -299,8 +307,8 @@ and the joint lift arguments give the stated internal actions.
   for instance at \(\omega_7\). This gives no dependence of signs.
   Independently the [earlier large-weight theorem](PRIMITIVITY_SUFFICES_E.md)
   supplies joint groups when every entry is sufficiently large
-  with primitive ordered packet action. Arbitrary mixtures with
-  small E8 entries remain open.
+  with primitive ordered packet action. The [all-weight argument](E8_ALL_SIGNS.md) now
+  allows arbitrary mixtures with small E8 entries.
 
 ## Why the literature does not already give this argument
 
@@ -356,24 +364,13 @@ PYTHONPATH=src sage -python tools/verify_irreducible_notes.py
 ~~~
 
 
-## What would finish the problem?
+## Outcome of the chamber-wall program
 
-1. **E6 is complete for the group.** See the [proof guide](E6_ALL_GUIDE.md)
-   for the distinction between packet monodromy and a single local exchange.
-2. **Remove infinite families in E7 and E8.** The [preliminary E7 directions](WALL_E7_NEXT.md) and the two-layer E6
-   calculation suggest testing principal minors for several
-   rank-one returns. There is also a new [plane determinant
-   criterion](WALL_PENCIL_CRITERION.md). Two higher-rank layers
-   can suffice even if no constant determinant can be made.
-   Its proof and a cubic control have been checked separately.
-   Whether actual remaining characters meet its hypotheses is
-   open. A single direction alone would leave exceptional affine
-   subspaces, so one should aim at a covering theorem.
-3. **Then finish arbitrary lists in E8.** Separate packet signs
-   even for the small entries outside the tensor test, or identify
-   a genuine dependence. Numerical arithmetic specialization and
-   other root systems are separate questions.
-
-The arithmetic results for E6 are in the [separate guide](E6_ALL_GUIDE.md).
-The all-weights classification across all five types and the stronger
-single-exchange question remain unresolved.
+The [E7 proof](E7_ALL_GUIDE.md) adds 103 mixed supports to
+the previous 24. The [E8 proof](E8_ALL_GUIDE.md) adds 225
+to the previous 30 and handles arbitrary common-target
+lists. The [classification](EXCEPTIONAL_ALL_CLASSIFICATION.md)
+explains what this means for each exceptional group. The
+separate local question is whether one can realize an
+individual packet exchange by one small loop around a
+branch with one simple ramification modulo the deck group.

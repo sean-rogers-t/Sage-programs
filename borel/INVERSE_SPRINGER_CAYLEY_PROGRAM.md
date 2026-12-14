@@ -1,5 +1,13 @@
 # How do inverse branches of a Springer–Cayley map fit together?
 
+**E8 update, 14 December 2026.** The [all-weights theorem](E8_ALL_CLASSIFICATION.md)
+gives the full symmetric group on actual inverses, with
+independence for distinct E8 entries. See the [proof guide](E8_ALL_GUIDE.md)
+and the [classification for all five exceptional types](EXCEPTIONAL_ALL_CLASSIFICATION.md).
+These supersede the earlier restrictions on supports and
+joint lists in the exceptional monodromy problem. The
+stronger local single-fold question retains its own hypotheses.
+
 **E7 update, 13 December 2026.** The [all-weights theorem](E7_ALL_CLASSIFICATION.md)
 and [proof guide](E7_ALL_GUIDE.md) supersede earlier finite
 qualifications on the E7 **group**. All nonzero irreducible

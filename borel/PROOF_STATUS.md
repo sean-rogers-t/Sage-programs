@@ -1,5 +1,52 @@
 # Proof and literature status of the Springer and Borel program
 
+## 14 December 2026, the E8 inverse group and the exceptional classification
+
+For each nonzero irreducible highest weight \(\lambda\) of
+simply connected complex E8 the geometric inverse group of the
+trace-normalized Springer–Cayley map is \(S_{N_\lambda}\) on
+the actual \(N_\lambda\) inverses of a general target. A finite
+list of distinct weights gives the direct product on one common
+target. The result holds on the ordered Cartan, the simultaneous
+Weyl quotient and the Lie algebra. The marking, if retained,
+contributes an independent Weyl group. The [guide](E8_ALL_GUIDE.md)
+explains the connection to the forward torus formula.
+
+The [proof](E8_ALL_CLASSIFICATION.md) combines eight rays
+and 22 simple supports with 225 mixed supports, with unrestricted
+positive integral labels on each support. The [width bound](E8_ALL_SIEVE.md)
+uses face tests through rank six. The [permutation argument](E8_ALL_BRANCH.md)
+uses the classification of finite doubly transitive groups.
+The [joint signs](E8_ALL_SIGNS.md) require additional comparisons
+when a transverse quadratic coefficient vanishes. The
+[audit](E8_ALL_FINAL_REVIEW.md) and [research record](E8_ALL_SESSION.md)
+separate published inputs, project deductions and computational
+checks. These are internally reviewed research claims.
+
+The [exceptional comparison](EXCEPTIONAL_ALL_CLASSIFICATION.md)
+now covers all five types and joint lists within each type.
+E6 can have coupled total rotations on triples and E7 has
+an even number of reversals on pairs. There is no such
+constraint for G2, F4 or E8. For E8 even [arbitrary complex
+rescalings](E8_ALL_COMPLEX.md) work on distinct weights.
+The **local** question asking for one ordinary fold with no
+other critical inverse over a general point of a given branch
+is stronger and remains open in general.
+
+The two smallest E8 degrees in this family are
+[328,320 at the adjoint](E8_ALL_MINIMUM.md) and
+[9,778,560 at the 3875](E8_ALL_SECOND.md), both unique.
+See [powers](E8_ALL_POWERS.md), [changes of target](E8_ALL_RIGIDITY.md),
+[number fields](E8_ALL_SPECIALIZATION.md) and
+[finite fields](E8_ALL_FINITE.md) for applications with
+their own hypotheses. A [common perturbation theorem](COMMON_QUADRATIC_PERTURBATION.md)
+gives a different uniform result in every simple type.
+Adding the same general combination of fundamental modules
+and tensor squares separates the new inverse groups from
+one another and from any fixed finite cover. A
+[polytope condition](COMMON_POLYTOPE.md) gives exact generic
+degrees and branch geometry for larger families of sums.
+
 ## 13 December 2026, all irreducibles in E7
 
 The [inverse classification](E7_ALL_CLASSIFICATION.md) now covers
@@ -176,7 +223,7 @@ Springer–Cayley maps on simply connected groups.
   [E6](WALL_E6_JOINT.md) and [E7](WALL_E7_LAST_RAY.md). Thus in
   individually settled families only joint E6 norm totals can couple
   their actions. [E8](WALL_E8_JOINT.md) has a sufficient tensor test.
-  Arbitrary E8 lists remain open.
+  The [later proof](E8_ALL_SIGNS.md) covers arbitrary E8 lists.
 * Independent checks, corrected errors and limitations are detailed
   in the [report](EXCEPTIONAL_WALL_SESSION.md). The numerical checks
   have a [replay manifest](irreducible-monodromy-verification.json).
