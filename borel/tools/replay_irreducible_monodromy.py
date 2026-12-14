@@ -184,6 +184,61 @@ check_e6_stretch_totals.py
 check_e6_total_audit.py
 check_e6_total_session.py
 check_e78_full_volume.py
+check_e7_all_angles.py
+check_e7_all_branch.py
+check_e7_all_branch_review.py
+check_e7_all_branch_spin.py
+check_e7_all_branch_spin_review.py
+check_e7_all_d6.py
+check_e7_all_d6_review.py
+check_e7_all_dual.py
+check_e7_all_dual_review.py
+check_e7_all_edges.py
+check_e7_all_edges_review.py
+check_e7_all_finite.py
+check_e7_all_finite_review.py
+check_e7_all_gonality_review.py
+check_e7_all_half_spin.py
+check_e7_all_height_review.py
+check_e7_all_isogenies_a3.py
+check_e7_all_isogenies_parity.py
+check_e7_all_isogenies_parity_review.py
+check_e7_all_isogenies_review.py
+check_e7_all_isogenies_rho.py
+check_e7_all_isogenies_sign.py
+check_e7_all_lifts.py
+check_e7_all_local.py
+check_e7_all_local_a2.py
+check_e7_all_local_a3.py
+check_e7_all_local_a4.py
+check_e7_all_local_d.py
+check_e7_all_local_d_review.py
+check_e7_all_local_interior.py
+check_e7_all_local_lines.py
+check_e7_all_local_pieri.py
+check_e7_all_local_projection.py
+check_e7_all_local_projection_review.py
+check_e7_all_local_spin.py
+check_e7_all_local_two_functions.py
+check_e7_all_marking_paths.py
+check_e7_all_minimum.py
+check_e7_all_minimum_review.py
+check_e7_all_outer.py
+check_e7_all_path.py
+check_e7_all_path_review.py
+check_e7_all_pencils_review.py
+check_e7_all_rectangle.py
+check_e7_all_scalars_review.py
+check_e7_all_sieve.py
+check_e7_all_sieve_review.py
+check_e7_all_sign_degree.py
+check_e7_all_sign_degree_review.py
+check_e7_all_signs_review.py
+check_e7_all_skew.py
+check_e7_all_skew_review.py
+check_e7_all_vertex.py
+check_e7_all_vertex_pencil.py
+check_e7_all_vertex_review.py
 check_e7_regular_audit.py
 check_e7_signed_plane.py
 check_e8_e7_pin.py
@@ -386,6 +441,8 @@ def main():
             command.append("--slow")
         if args.full and s == "check_polar_rotation_test.py":
             command.append("--polytopes")
+        if args.full and s == "check_e7_all_finite_review.py":
+            command.append("--full")
         if args.full and s == "check_e6_rotation_density.py":
             command.append("--polyhedra")
         if args.full and s == "check_fixed_degree_residues.py":

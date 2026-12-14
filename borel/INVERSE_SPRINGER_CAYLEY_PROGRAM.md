@@ -1,5 +1,11 @@
 # How do inverse branches of a Springer–Cayley map fit together?
 
+**E7 update, 13 December 2026.** The [all-weights theorem](E7_ALL_CLASSIFICATION.md)
+and [proof guide](E7_ALL_GUIDE.md) supersede earlier finite
+qualifications on the E7 **group**. All nonzero irreducible
+highest weights are covered, including joint lists and lifts.
+The local count of ramified packets remains a separate problem.
+
 **E6 update, 13 December 2026.** The [all-weights theorem](E6_ALL_CLASSIFICATION.md)
 and [proof guide](E6_ALL_GUIDE.md) supersede earlier finite
 qualifications on the E6 **group**. All nontrivial irreducibles

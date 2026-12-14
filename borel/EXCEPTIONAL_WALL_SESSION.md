@@ -1,5 +1,11 @@
 # Which permutations of a Springer–Cayley inverse fiber actually occur?
 
+**E7 update, 13 December 2026.** The [all-weights theorem](E7_ALL_CLASSIFICATION.md)
+and [proof guide](E7_ALL_GUIDE.md) supersede earlier finite
+qualifications on the E7 **group**. All nonzero irreducible
+highest weights are covered, including joint lists and lifts.
+The local count of ramified packets remains a separate problem.
+
 Research report for the chamber-wall session of 3 December 2026 (Chicago),
 updated for [F4 on 11 December](F4_CLASSIFICATION_SESSION.md)
 and [E6 on 13 December](E6_ALL_GUIDE.md).

@@ -196,6 +196,61 @@
     "tools/check_signed_quartic_euler.py": "26703a40610b6d7662c96dac8e752e3fe72728de98d0f28ae9c248c50041ad2a",
     "tools/check_signed_symmetric_audit.py": "dc239bcfdbac5637c44a068e3bf4e60bac709a54d96c686c89174cb9ad9814c0",
     "tools/check_stretched_exceptional.py": "34c02c38c12b642bcd6f99209422124e71591267cdf949398841ef97fe97300e",
+    "tools/check_e7_all_angles.py": "17dc0fb7ddf09f041809efdc2ffdb962596797656050cf34cea837f1d0e6e66e",
+    "tools/check_e7_all_branch.py": "a3742575ef71a07df519bfe97bf8420accf93ead510964d8961d64cfe2b22d3f",
+    "tools/check_e7_all_branch_review.py": "aaa331aa363f9c7364852caf0fb9ea74ea841d88c0e396aacb26d3b6c06b9730",
+    "tools/check_e7_all_branch_spin.py": "9038eb39c01677d27c829871ec6a0ab31ee6f58ed2e2342a107734c85fcd8861",
+    "tools/check_e7_all_branch_spin_review.py": "39ca30c7dcfdfd3f99f274760f8984bc1997be843c58250cc9c9ddd1d62c782e",
+    "tools/check_e7_all_d6.py": "caf412dc294f38f32b09798b597417de84942233226af369a914a32ae4ebce45",
+    "tools/check_e7_all_d6_review.py": "8b8078e01f29895c429eaaf610b163cde1aa71100cc64d879848890f8e7e5fe9",
+    "tools/check_e7_all_path_review.py": "75d3323479386ee35f85ad9241737ea300746dab73ebcce9360ae15e9e788523",
+    "tools/check_e7_all_dual.py": "9594bd9894d8d05f44b9649b167f8b571f940997571ca859b82999c0ae4e9b53",
+    "tools/check_e7_all_dual_review.py": "d56e5ec1f37c43ed0b684893749cb7fcab10577c13301588b3e4b7defc2b5613",
+    "tools/check_e7_all_edges.py": "a3898c303d9d8a3381d7875adb23a42a5441a256e706bad0b9e638e4d34ef698",
+    "tools/check_e7_all_edges_review.py": "1effccf08ec924d0506e44930cca4c8cf8ccc65dda44f5db2c23eb411dcb8ce1",
+    "tools/check_e7_all_finite.py": "42f43a0ca0a0e0817366e07876ebf8c44d1efd21778e33d077f2039b69a350cf",
+    "tools/check_e7_all_finite_review.py": "58c4e270413c8a502b356e5f79ac5f747e4a80a8de05a04fe6635461b3d70fb1",
+    "tools/check_e7_all_gonality_review.py": "8c340102b4ab6b84793454374b72238c6560e34ff475e1dc72f90c1feea76e10",
+    "tools/check_e7_all_half_spin.py": "20f6989d2e71edc9d70b106d5bb5e212d92de384d0795c3b1fd90e306ff76d7b",
+    "tools/check_e7_all_height_review.py": "7b939018e2c5d2ba3a03225a70e94a764f37f91b5797aaf0c2da4baa189f5d94",
+    "tools/check_e7_all_isogenies_a3.py": "9393f91f6da2f605966a410f88dfdf3b070c070f810a3dc4100357f41d3c2b44",
+    "tools/check_e7_all_isogenies_parity.py": "622886cfb2ee0d30e64c94827fe85cf3d85ccc8cc008ebadfc3055b03f2cea5f",
+    "tools/check_e7_all_isogenies_parity_review.py": "005e4ae4eb775c9ac74a98867ce03c904b3962ec147f45746b5ecffcba427eb4",
+    "tools/check_e7_all_isogenies_review.py": "c6962a5cc5dbd56ea2f9e5f34be55a62d2115a5ae975daef9bb76ab9049135c1",
+    "tools/check_e7_all_isogenies_rho.py": "0cc2952fb11c9a9b753c99127abdaf33a4080b0ef1ac9928e80dbaf9684aa365",
+    "tools/check_e7_all_isogenies_sign.py": "e486722f3d96ede4c001cb96eb9b2bd9413836e92e6358e33d23ece0736e4454",
+    "tools/check_e7_all_lifts.py": "33e0d931420c4b37b5bc9b736370124b2591817df34369239f5a6222f12336d5",
+    "tools/check_e7_all_local.py": "47b5e69e4682a824aaeafc4cffcc77ac5d1843b7aef5fb6b4c2615ebe0594a9b",
+    "tools/check_e7_all_local_a2.py": "2c636aeb82dce3fd45f981e301464f140b6f2cb9ba27a80761c735b044de5f91",
+    "tools/check_e7_all_local_a3.py": "51221f5298cd7a92efa1cf38d1b7ff76f681fa0fa48301dbe2f2d237eb55a35a",
+    "tools/check_e7_all_local_a4.py": "7d4c28472efa9f4966c40813a88121075728ae54799e6990b06f510aaedac531",
+    "tools/check_e7_all_local_d.py": "f3d64bf2f1accfc4dc27ac44de4819e05de0b662a2a59f705b942533dc9102fe",
+    "tools/check_e7_all_local_d_review.py": "1fff16ed1f1771c489b0a4f679e80ed10decd366d3298865749ce87d61a99aa4",
+    "tools/check_e7_all_local_interior.py": "bf18d1d07c62f1d6d2b7d4d004085fd388ea3c98d193df014e31bca068392c42",
+    "tools/check_e7_all_local_lines.py": "fa6fbbe49f36ed2c54b98dbba66d699588007d4ee6e4ecf44918645002579c42",
+    "tools/check_e7_all_local_pieri.py": "5ec5017783bb710ec33223f9f5b65429286658510521eb9668f157dc666cb88a",
+    "tools/check_e7_all_local_projection.py": "4ed7d27c428b71f4cca3900204d3b546eed36448075ebeb41310502b17cc35dc",
+    "tools/check_e7_all_local_projection_review.py": "341c370a16c5c13e3dc81f5513dd45a0f648d1fdbccff433d08494127c1dc532",
+    "tools/check_e7_all_local_spin.py": "037d687f4a5aa7bd9240ae16a85ed36fc6f6703438015b35092c59f63d728a78",
+    "tools/check_e7_all_local_two_functions.py": "9f3c558f28c8ed015d57f423e16a18b0563ebea5b8dd121cfda300a136ee1a70",
+    "tools/check_e7_all_marking_paths.py": "93591173c589e6cbe76e636a7692dca1920a960bae714f2b407c5a4bb8c74b58",
+    "tools/check_e7_all_minimum.py": "44316e265655567142dcfbafe91bc0d626570241d6ed58d4e43714ca0bc8fd6c",
+    "tools/check_e7_all_minimum_review.py": "fb7fcfebfc2c909332bb798e74957e49b3c4836a7bc08486e5347c48e6c3381a",
+    "tools/check_e7_all_outer.py": "1e0be0ddd316ba6a0648ac56c5f2d075abdeb68b3559684f469e6f5181e9818b",
+    "tools/check_e7_all_path.py": "544845c6a87c543ca251e4d511f81ee7791a8cf6caface6c1cede0c383b0817d",
+    "tools/check_e7_all_pencils_review.py": "27333e4957f589da0c70aa56acbb5cb4a8903f2fbc4f28f929d625428bde4267",
+    "tools/check_e7_all_rectangle.py": "082ff799ac373eebe227e3e07c5d221b6e858adeb4de607fda916479e217ea5c",
+    "tools/check_e7_all_scalars_review.py": "48ceb98ec37636141ebb5a71069c6ded55ee9b6b9d306ee8f55987e7c6af8395",
+    "tools/check_e7_all_sieve.py": "493df4a32e72be88ae2ce0c377db3e650bb63a7c3407865d96e04b56214e997f",
+    "tools/check_e7_all_sieve_review.py": "90a999d9cdd0a7b3205f0b514af23b92bee943ef8002d9f980009c6c47b4588a",
+    "tools/check_e7_all_sign_degree.py": "4dea3343e4861bbdd003a50b3d55b8b897839db400b9acfca5be29d8a04ce575",
+    "tools/check_e7_all_sign_degree_review.py": "e1f0d6790fe8f473e6356145f228b9d4f20f0f422486e052f42f9c239d454f90",
+    "tools/check_e7_all_signs_review.py": "a303c3345882ce79b34599f0143206f704f7302febcbfd9129e8aed1fa8c87bc",
+    "tools/check_e7_all_skew.py": "8f80de7a2ebbbd33ed256c68b76ebe3cd6e6e11a495d0dc6dec13663504776a0",
+    "tools/check_e7_all_skew_review.py": "01a4a098094fd2c845679d95e88aeeb4398c73b3bbaf33e2575d10ddc23c19cb",
+    "tools/check_e7_all_vertex.py": "c1531bcf946431afc6acdbde58a9db6622e5239ac528c516838ef4445da99393",
+    "tools/check_e7_all_vertex_pencil.py": "e8a8f4476494596194cb45ac7cffc4d53804aa5980c6d5eb09179f6467e245a4",
+    "tools/check_e7_all_vertex_review.py": "d6b74c23407cd9ca345c0d82ed56f7dfb29acf4992a8849efc3df07a907d3fcf",
     "tools/check_e7_regular_audit.py": "553ed963f464844e73452830b556a45e13a36755196489cdb933ecf9d6d338cc",
     "tools/check_e7_signed_plane.py": "277e78ac60841d3b6da6c31d308d3aacb3ac9827b5407d84206c3cb0bf06ab4a",
     "tools/check_e8_e7_pin.py": "96e7d47b06bba65211b03f3e64a795e343b4f9ca45406c4b3c82602c3aa5a5ce",
@@ -1821,6 +1876,502 @@
       ],
       "exit": 0,
       "tail": "ed\ndirect 6 (3, 0, 0, 0, 0, 0)\nx0^3 - 2*x0*x2 - x0*x5 + x1 + x3\npassed\nCasimir checks passed, E7\ndirect 7 (3, 0, 0, 0, 0, 0, 0)\nx0^3 - x0^2 - 2*x0*x2 - x0*x5 + x1*x6 - 2*x0 - x2 + x3\npassed\ndirect 7 (0, 0, 0, 0, 0, 0, 2)\nx6^2 - x0 - x5 - 1\npassed\nPinned witnesses passed.\n6 2 16 unit profiles\n7 3 40 unit profiles\n7 5 65 unit profiles\nDegrees passed."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_angles.py"
+      ],
+      "exit": 0,
+      "tail": "103 mixed E7 supports checked for private attachments.\nT2, T3, T4 angular moment, spectral gap and pole identities certified."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_branch.py"
+      ],
+      "exit": 0,
+      "tail": "E7 first-layer products, covariance and branch bounds verified.\n103 mixed supports, 43 nondefining. m >= 20, m >= 8||nu||."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_branch_review.py"
+      ],
+      "exit": 0,
+      "tail": "E7 direct root shell: 63 positives, 103 mixed, 17 simple multiactive.\nMinimum facet coefficient: 23/2 minimum squared ratio: 450/7"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_branch_spin.py"
+      ],
+      "exit": 0,
+      "tail": "red 25 moment rows, 10 pole rows per residue passed\nblue 25 moment rows, 10 pole rows per residue passed"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_branch_spin_review.py"
+      ],
+      "exit": 0,
+      "tail": "D5 spin via Freudenthal and character recurrence: both tables verified."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_d6.py"
+      ],
+      "exit": 0,
+      "tail": "D6 angular branch degree 342; first normal displacement and rotated conormal checked; E7 lower bound 170856"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_d6_review.py"
+      ],
+      "exit": 0,
+      "tail": "character layers 32 232\nprojective curve degree 260 removed (192, 120, 140) residual 1368\nkernel derivative -25000/153 conormal shift 2656/45 reflected minor -550625*sqrt(66)*I/294912 + 6949375*I/73728"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_dual.py"
+      ],
+      "exit": 0,
+      "tail": "101 flags by (tie size, potential zero sum) [((2, False), 60), ((2, True), 34), ((3, True), 7)]\n16 collapsed binary verified\n13 primitive stationary coefficients through degree six verified"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_dual_review.py"
+      ],
+      "exit": 0,
+      "tail": "101 mixed supports, maximum costs Counter({1: 69, 2: 32}) tied sizes Counter({3: 34, 2: 25, 4: 24, 5: 13, 6: 5})\n16 extra terms 4\n13 extra terms 3\n13 bounds for absolute stationary values [(1486300000000/98009291304027, 446324100/29374189321), (46125000/1951387061, 193618000000/8128890956641), (2013171875/34966188, 54416000000/936421201)]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_edges.py"
+      ],
+      "exit": 0,
+      "tail": "mixed supports 103 lower diagrams 96 private components 78\nexceptional mass comparisons [('14', '4', '5', Fraction(20, 1)), ('47', '4', '3', Fraction(24, 1)), ('57', '5', '4', Fraction(40, 1))]\nPASS E7 edge inputs"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_edges_review.py"
+      ],
+      "exit": 0,
+      "tail": "mixed 103 pointed 362 PBW branches 96 private 78\nincompatible heights 14 4 5 20 2 25/24 2/3\nincompatible heights 47 4 3 24 2 1 3/4\nincompatible heights 57 5 4 40 6 25/32 2/3\nPASS independent E7 edge audit"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_finite.py"
+      ],
+      "exit": 0,
+      "tail": "Direct wreath actions, fixed counts, full cycle comparison and 66 nested binary flags passed."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_finite_review.py",
+        "--full"
+      ],
+      "exit": 0,
+      "tail": "otients checked: 2 2 4\nPacket return, zero count, cycle law and two-sheet quotients checked: 3 2 2\nPacket return, zero count, cycle law and two-sheet quotients checked: 2 2 2\nPacket return, zero count, cycle law and two-sheet quotients checked: 3 2 8\nE7 Weyl elements by f, counts at each of delta=0 and 1\n[608768, 608832, 202944, 28980, 1932, 63, 1]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_gonality_review.py"
+      ],
+      "exit": 0,
+      "tail": "<= 93 b >= 3 g <= 900 max fixed-point cost and b (5406, 3)\nN >= 3636 d <= 104 b >= 6 g <= 256 max fixed-point cost and b (3084, 6)\nN >= 6608430 d <= 104 b >= 3 g <= 1089 max fixed-point cost and b (6540, 3)\nN >= 3636 d <= 72 b >= 3 g <= 529 max fixed-point cost and b (3180, 3)\nN >= 16832 d <= 104 b >= 6 g <= 256 max fixed-point cost and b (3084, 6)"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_half_spin.py"
+      ],
+      "exit": 0,
+      "tail": "4 5 18\n5 17 96\n6 49 342\n7 129 1059\n8 321 2972\n9 769 7932\n10 1793 20262\n11 4097 50439"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_height_review.py"
+      ],
+      "exit": 0,
+      "tail": "routes {'ray': 7, 'two leaves': 3, 'adjacent': 6, 'chain': 12, 'multi': 82, 'simple': 17}\nWeyl chambers 2903040\nmixed volumes [42624, 487872, 2727936, 30968064, 8925120, 1107072, 18432, 223242324480]\nbounds per base degree [149184, 1707552, 9547776, 108388224, 31237920, 3874752, 64512, 781348135680]\nbox bound per base degree and D^6 109001399592960"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_isogenies_a3.py"
+      ],
+      "exit": 0,
+      "tail": "y classes 105 candidate lengths Counter({4: 45, 3: 31, 2: 15, 5: 8, 7: 6})\nresidual patterns Counter({('1456', '127'): 24, ('1456', '1237'): 13, ('1456', '237'): 12, ('456', '127'): 8, ('456', '237'): 4, ('456', '1237'): 4, ('1346', '267'): 1})\nother diagrams Counter({'A4': 10, 'D5': 2, 'A5': 2}) binary checks Counter({'A4': 30, 'A5': 26, 'D5': 2})"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_isogenies_parity.py"
+      ],
+      "exit": 0,
+      "tail": "three-node test 15 isolated 36 A2 37\ncost bounds 58 minimum gap 2 path tests 185\nA2 multiple-root controls 144\nPASS E7 isogenies parity"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_isogenies_parity_review.py"
+      ],
+      "exit": 0,
+      "tail": " 123), (2, 16, 11, 51), (4, 80, 6, 1)]\n7 1887669 [(2, 27, 16, 597), (2, 36, 20, 2201), (4, 1080, 9, 15), (6, 2160, 6, 1)]\nedge-cost minimum 2 other paths Counter({(1, 2): 18, (1, 1, 2): 12, (2,): 6, (2, 3): 3, (1, 1, 1, 2): 1})\northogonal D4 classes [(0, 1, 1, 0, 0, 0, 0), (0, 0, 1, 0, 1, 0, 0)] A3 transfers Counter({(1, 3): 9, (3,): 6, (2, 3): 3})"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_isogenies_review.py"
+      ],
+      "exit": 0,
+      "tail": "mod 2 orbits and spans [(1, 2), (63, 128), (63, 128)] origin image 128\nD6 angular orbits [12, 20, 32] each has zero translation\nPASS E7 isogenies review"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_isogenies_rho.py"
+      ],
+      "exit": 0,
+      "tail": "2, 9, 7, 3), (2, 12, 6, 1)] 444\n5 15 1 [(2, 15, 6, 1), (2, 30, 8, 7)] 1545\n6 8 2 [(2, 5, 9, 15), (2, 10, 13, 123), (2, 16, 11, 51), (4, 80, 6, 1)] 47840\n7 3 1 [(2, 27, 16, 597), (2, 36, 20, 2201), (4, 1080, 9, 15), (6, 2160, 6, 1)] 1887669\nE7 rho (1109654, 50169, 9240, 444, 1545, 47840, 1887669) direct A6 chambers [1, 31, 115]\nPASS E7 isogenies rho"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_isogenies_sign.py"
+      ],
+      "exit": 0,
+      "tail": "E7 coweights [126, 576, 2016, 10080, 4032, 756, 56] binary [1, 63, 63]\nD6 coweights [32, 32, 240, 160, 60, 12] sum of positive coroots (34, 49, 66, 96, 75, 52, 27)\nroot cancellation controls 402\nPASS E7 isogenies sign"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_lifts.py"
+      ],
+      "exit": 0,
+      "tail": "fundamental orbits [126, 576, 2016, 10080, 4032, 756, 56] odd character (-2, 0, 1, 0, 0, 0, 1)\nwitness (0, 1, 0, 0, 1, 0, 1) sign 1 det(1-w) 128\nwitness (0, 1, 1, 0, 0, 2, 0) sign -1 det(1-w) 8\nPASS E7 lifts"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local.py"
+      ],
+      "exit": 0,
+      "tail": " 1, 0, 0, 0, 0))]\nUnit-path budget survivors by active component size and number of labels Counter({(4, 1): 57, (5, 1): 8, (4, 2): 7})\nMixed A2 by number of active components and double attachments Counter({(1, 0): 47, (1, 1): 17, (2, 0): 1})\nTwo-label chains and number of multiple attachments Counter({(3, 0): 26, (3, 1): 16, (4, 0): 5, (4, 1): 2})"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local_a2.py"
+      ],
+      "exit": 0,
+      "tail": "Endpoint derivatives and quotient checks passed\nA2 reciprocal matrix and interpolation checks passed\nRepeated A2 factors checked [(1, 1), (1, 1), (1, 3), (1, 3), (2, 4), (10, 1)]\nA3 confluent limit, modulus and elimination verified"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local_a3.py"
+      ],
+      "exit": 0,
+      "tail": "3 False [(1, 1), (1, 3), (1, 3), (2, 4), (11, 1)]\n3 True [(1, 1), (1, 3), (1, 1), (1, 3), (2, 4), (10, 1)]\n2 False [(1, 2), (2, 2), (7, 2), (9, 2)]\n2 True [(1, 2), (1, 1), (1, 1), (1, 2), (1, 2), (2, 2), (2, 1), (3, 2), (6, 2)]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local_a4.py"
+      ],
+      "exit": 0,
+      "tail": "0, 1)]\n4 2 [3, 3] [(1, 1), (1, 3), (1, 3), (2, 4), (11, 1)]\n3 1 [3, 5] [(2, 1), (2, 1), (2, 2), (5, 2), (16, 1)]\n3 2 [7, 7, 8, 3] [(1, 1), (1, 1), (1, 2), (2, 1), (3, 4), (28, 1)]\n3 2 [7, 7, 8, 3] [(1, 1), (1, 2), (1, 2), (2, 1), (3, 4), (27, 1)]\n3 2 [7, 7, 8, 3] [(1, 1), (1, 1), (1, 1), (2, 1), (3, 4), (38, 1)]\nRational p-roots [(1, 37), (-2, 40)]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local_d.py"
+      ],
+      "exit": 0,
+      "tail": "17 12345 1512 {(1/2, (1, 2), (0, 2, 0, 0, 4))}\n26 2345 12096 set()\n27 2345 4032 set()\n27 12345 4032 {(1/3, (1, 3), (0, 0, 0, 3, 9))}\n37 2345 12096 set()\n57 2345 12096 set()\n127 2345 24192 set()"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local_d_review.py"
+      ],
+      "exit": 0,
+      "tail": "), Fraction(1, 2), (Fraction(0, 1), Fraction(2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(4, 1)))]\n27 12345 44 6 [((Fraction(1, 1), Fraction(3, 1)), Fraction(1, 3), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(3, 1), Fraction(9, 1)))]\n26 2345 306 8 []\nspin Weyl jet 4275044352/244140625 tail bound 28328657637069628275861/488281250000"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local_interior.py"
+      ],
+      "exit": 0,
+      "tail": "A-chain rows at two labels 39 and none above\n['137@1345', '57@4567', '67@4567', '157@4567', '167@4567', '57@14567', '67@14567']\nprojection survivors 4 {(2/3, (1, 4, 6))}"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local_lines.py"
+      ],
+      "exit": 0,
+      "tail": "Counter({'defining': 60, 'ordinary': 31, 'other': 8, 'D': 4}) extra shared chains {'57': (5, 7), '147': (4, 1), '157': (5, 7), '1247': (4, 1), '1257': (5, 7)}\nPASS. Slope partitions, height inequalities, balanced Hessians and D faces."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local_pieri.py"
+      ],
+      "exit": 0,
+      "tail": "Unrestricted trace identities checked at four exact character values\nCollinearity resultant 2 37 {0: 5, -2: 6, -8: 9}\nCollinearity resultant 4 53 {0: 7, -4: 8, -10: 13}\nRectangle moment ratios and all three-value positions checked"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local_projection.py"
+      ],
+      "exit": 0,
+      "tail": "action(1, 2), (Fraction(2, 1), Fraction(4, 1), Fraction(0, 1), Fraction(2, 1))), ((Fraction(1, 1), Fraction(1, 1)), Fraction(1, 2), (Fraction(0, 1), Fraction(2, 1), Fraction(0, 1), Fraction(6, 1)))]\n57 456 1204 8 [((Fraction(1, 1), Fraction(1, 1)), Fraction(1, 2), (Fraction(0, 1), Fraction(2, 1), Fraction(6, 1)))]\nRectangle inventory 62 37 28 15 11"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local_projection_review.py"
+      ],
+      "exit": 0,
+      "tail": "Independent isolated A5 test rank four [0, 1, 0, 1, 1, 1, 1] [0, 4, -6, 0, 0, 2, 4]\nIndependent rectangle projection 62,37,28,15,11. Two-label projection excludes nonvertex moments."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local_spin.py"
+      ],
+      "exit": 0,
+      "tail": "Flat vertex. Quartic products, two-block rows and spin projector passed.\nFlat vertex. Infinite series derivative > 2 > absolute tail for d >= 26.\nFlat vertex. First derivative nonzero for all 25 smaller labels."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_local_two_functions.py"
+      ],
+      "exit": 0,
+      "tail": "Uniform reciprocal fold test Matrix([[5, 8, 10, 15, 12, 9, 6], [-1/3, -1, -2/3, -1, -1/3, 1/3, 1], [-101/528, -1/8, -101/264, -167/528, -1/8, 35/528, 0], [-666/5, -192, -1332/5, -360, -1308/5, -816/5, -144]]) 4"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_marking_paths.py"
+      ],
+      "exit": 0,
+      "tail": "Parabolics with no perpendicular root [((5, 6), 1), ((5, 7), 3), ((5, 11), 5), ((6, 10), 1), ((6, 13), 1), ((6, 16), 1), ((6, 21), 2), ((6, 36), 1)]\nFull rank determinant test {'A1A1A1A1A1A1A1': 128, 'A1A1A1A2A2': 72, 'A1A1A1D4': 32, 'A1A3A3': 32, 'A1D6': 8, 'A2A5': 18, 'A7': 8}\nIsotropic glue spaces 30 and 6\nHankel identities verified"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_minimum.py"
+      ],
+      "exit": 0,
+      "tail": "A6 1 6*(s - 1)*(11*s + 35)\nA6 2 6*(s - 1)*(17*s**2 + 77*s + 140)\nA6 3 6*(s - 1)*(23*s**3 + 119*s**2 + 308*s + 420)\nomega_2 N >= 38136\n78124 boxes. 3048 end survivors. {(0, 0, 0, 0, 0, 0, 1): 1980, (0, 1, 0, 0, 0, 0, 0): 672, (1, 0, 0, 0, 0, 0, 0): 2416}"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_minimum_review.py"
+      ],
+      "exit": 0,
+      "tail": "0, 0, 0, 0, 0)), (35848, (1, 1, 0, 0, 0, 0, 0))]\nA4 axial 1 4*(x - 1)*(7*x + 15)\nA4 axial 2 4*(x - 1)*(11*x**2 + 35*x + 45)\nA4 axial 3 20*(x - 1)*(3*x**3 + 11*x**2 + 21*x + 21)\nstationary D6 [((-8, -8388608), 6), ((8, -8388608), 10), ((32, 268435456), 1)]\nstationary E6 [((-3, 243), 80), ((6, 62208), 90), ((78, 63700992), 1)]\nomega2 bound 37296 PASS"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_outer.py"
+      ],
+      "exit": 0,
+      "tail": "/ 200/3\nsize 3 second degree / initial value 8 / 720 6 / 1240 6 / 3160/3\nsize 4 first degree / initial value 8 / 288 6 / 162 6 / 243/2\nsize 4 second degree / initial value 8 / 1248 6 / 6345/4 6 / 22995/16\nsize 6 first degree / initial value 11 / 960 8 / 29440/27 8 / 60160/81\nsize 6 second degree / initial value 11 / 5760 8 / 313120/27 8 / 844960/81"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_path.py"
+      ],
+      "exit": 0,
+      "tail": "rooted edges Counter({'retained': 261, 'free': 101}) last private shapes Counter({('2',): 118, ('3',): 18, ('2', '3'): 12, ('2', '4'): 4, ('ext5',): 4, ('ext6',): 1, ('3', '4'): 1, ('spin',): 1}) A1 Counter({'B': 60, 'adjacent': 34, 'shared': 24})\nPASS E7 path and pencil inputs"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_path_review.py"
+      ],
+      "exit": 0,
+      "tail": "minimal representatives with multiplicity over all pointed diagrams 3621\nties [('4567', 5, 6, 7, 4), ('14567', 5, 6, 7, 4), ('123457', 3, 4, 2, 1), ('123457', 4, 3, 1, 2), ('123457', 4, 3, 1, 5), ('124567', 5, 6, 7, 4)]\ninteger tied tests 84\ninteger shared tests 164 shared endpoints 58\nPASS independent displacement checks"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_pencils_review.py"
+      ],
+      "exit": 0,
+      "tail": "A1 endings Counter({'retained': 40, 'adjacent': 34, 'direct': 20, ('shared', True, False): 12, ('shared', True, True): 8, ('shared', False, True): 4})\nPASS. Pivots, constrained trace, terminal jets, cubic gaps and radial poles."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_rectangle.py"
+      ],
+      "exit": 0,
+      "tail": "es\n4 2 2 Jacobi-Trudi vs companion multiplication, mixed and coincident moment identities\n4 2 3 Jacobi-Trudi vs companion multiplication, mixed and coincident moment identities\n5 2 3 Jacobi-Trudi vs companion multiplication, mixed and coincident moment identities\n5 3 2 Jacobi-Trudi vs companion multiplication, mixed and coincident moment identities"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_scalars_review.py"
+      ],
+      "exit": 0,
+      "tail": "scalar height comparisons [(1, 2), (2, 1)] direct terminal [(4, 3), (5, 6)]\nterminals Counter({'direct internal': 40, 'adjacent': 34, 'shared': 24, 'direct i': 20}) corrected shared possibilities 12\ndistinct raw numerator tests 84\nPASS independent scalar and terminal checks"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_sieve.py"
+      ],
+      "exit": 0,
+      "tail": "6 5 5 0\n23467 5431627 1 1 25 15 10 3 1 0\n23567 1345267 1 1 15 25 17 8 1 0\n123457 6542371 1 1 20 78 30 2 2 0\n123467 5463217 1 1 23 104 22 2 2 0\n123567 4532167 1 2 31 37 33 7 2 0\n124567 3452167 1 1 25 28 15 5 2 0\nE7 mixed supports: 103\nPrefixes by length including the empty one: 95 96 581 1761 2832 1739 134 0\nWidths excluded for every tested support."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_sieve_review.py"
+      ],
+      "exit": 0,
+      "tail": ", 0]\n23567 [1, 1, 3, 25, 17, 8, 1, 0]\n123457 [1, 1, 20, 79, 61, 2, 2, 0]\n123467 [1, 1, 23, 104, 22, 2, 2, 0]\n123567 [1, 2, 34, 37, 33, 7, 2, 0]\n124567 [1, 1, 26, 27, 15, 5, 2, 0]\nPASS [95, 109, 260, 756, 2808, 2292, 522, 0] CacheInfo(hits=189854, misses=6840, maxsize=4000, currsize=4000) CacheInfo(hits=91374, misses=8710, maxsize=350, currsize=350)"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_sign_degree.py"
+      ],
+      "exit": 0,
+      "tail": "\nsupport 5 lower bound 66780\nsupport 6 lower bound 40544\nsupport 67 lower bound 72324\nsupport 17 lower bound 32256\nD5 1 dimension 16 good axial roots 4\nD5 2 dimension 126 good axial roots 12\nD5 3 dimension 672 good axial roots 20\nD5 4 dimension 2772 good axial roots 28\nD5 5 dimension 9504 good axial roots 36\nD5 6 dimension 28314 good axial roots 44"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_sign_degree_review.py"
+      ],
+      "exit": 0,
+      "tail": "two-plane search 1861 29\nA5 survivors and next [(87624, '3'), (134208, '13'), (180792, '113')]\n3 with D5 multiplier 152640\n13 with D5 multiplier 243072\nD5 axial checks for d=1..26 passed\n2 omega1, covector [-13*sqrt(6)*I/64, -13*sqrt(6)*I/64, -13*sqrt(6)*I/64, -13*sqrt(6)*I/64, -63/32] orbits 80 bound 150912"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_signs_review.py"
+      ],
+      "exit": 0,
+      "tail": "ring and reflected coefficient separation\nelimination paths {'square': 3, 'octagon': 123, 'growth': 413, 'last ray': 1, 'decay': 1}\ntwo pin cancellations and the perturbed octuple zero\nD5 stationary slopes, d=1 through 15\nD5 large-index rational estimates\nD4 and A1 at square corners via six full Demazure modules\nPASS independent packet signs checks"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_skew.py"
+      ],
+      "exit": 0,
+      "tail": "support regimes [109, 14, 4] ['1', '2', '6', '7']\nwall functional 1009 670\n(1,) 133 642\n(2,) 912 158\n(6,) 1539 87\n(7,) 56 593\nwall functional 1013 686\n(1,) 133 745\n(2,) 912 173\n(6,) 1539 801\n(7,) 56 783"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_skew_review.py"
+      ],
+      "exit": 0,
+      "tail": "t exponent -98\nBordered determinant 14851 7195 1479\nLabel 2 least exponent -139\nBordered determinant 21321 1342 4244\nLabel 6 least exponent -158\nBordered determinant 24120 3617 3630\nLabel 7 least exponent -89\nBordered determinant 12800 6895 3606\nSupports 127 first applicable template [13, 28, 15, 8, 10, 12, 7, 9, 10, 5, 10]\nVerified root shells 407"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_vertex.py"
+      ],
+      "exit": 0,
+      "tail": "192 0\n12356 26 117 0\n12357 78 405 0\n12367 99 465 0\n12456 20 76 0\n12457 48 224 0\n12467 61 278 0\n12567 99 465 0\n13457 20 76 0\n13467 26 117 0\n13567 26 117 0\n14567 26 117 0\n23457 20 76 0\n23467 20 76 0\n23567 30 152 0\n123457 20 76 0\n123467 20 76 0\n123567 26 117 0\n124567 20 76 0\nPASS {'ray': 7, 'mixed': 103, 'placements': 24, 'flexible': 19, 'simple': 17}"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_vertex_pencil.py"
+      ],
+      "exit": 0,
+      "tail": "ayers passed\npole denominator z^2 + 4*z + 1\nm 4 at 1 17/4*H^2 + 9*H + 19/4 at 4 mod17 3*H^2 + 8*H + 10\npole denominator z^4 + 15/4*z^3 - 19/4*z^2 + 15/8*z + 1/4\nm 5 at 1 1379/36*H^3 + 3197/18*H^2 + 3037/12*H + 1024/9 at 4 mod17 5*H^3 + 6*H^2 + 7*H + 10\npole denominator z^4 + 227/36*z^3 - 2*z^2 + 227/216*z + 1/36\nPASS E7 14 shared-chain deformations"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e7_all_vertex_review.py"
+      ],
+      "exit": 0,
+      "tail": "123457 {} None vertices 20 free 0 placements 0\n123467 {} None vertices 20 free 0 placements 0\n123567 {4: 1} None vertices 26 free 0 placements 0\n124567 {} None vertices 20 free 0 placements 0\n{'mixed': 103, 'angles': 50, 'shared': 14, 'flexible': 19, 'placements': 24, 'free1': 19, 'free0': 84, 'simple': 17}\nPASS E7 independent vertex reconstruction"
     },
     {
       "command": [

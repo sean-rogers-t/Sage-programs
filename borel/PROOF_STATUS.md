@@ -1,5 +1,57 @@
 # Proof and literature status of the Springer and Borel program
 
+## 13 December 2026, all irreducibles in E7
+
+The [inverse classification](E7_ALL_CLASSIFICATION.md) now covers
+all 127 nonempty Dynkin supports with arbitrary positive labels
+on each support for simply connected complex E7. For the
+trace-normalized Springer–Cayley map of highest weight
+\(\lambda=\sum_i d_i\omega_i\), write \(2p\) for its generic
+degree and \(z\) for the nonidentity central element.
+If \(d_2+d_5+d_7\) is even, pair \(g\) with \(zg\). If it
+is odd, pair it with \(zg^{-1}\). The permutation group on
+the actual inverses is \(W(D_p)\). Every permutation of the
+pairs occurs with every even set of interchanges within pairs.
+The packet count \(p\) is even. Distinct weights give the full
+direct product over the same target. This holds over the
+ordered Cartan, its simultaneous Weyl quotient and the Lie
+algebra. The [sign argument](E7_ALL_SIGNS_REVIEW.md) treats
+distinct positive rescalings too.
+
+The [guide](E7_ALL_GUIDE.md) and [research record](E7_ALL_SESSION.md)
+identify dependencies and independent checks. The substantive
+new group step treats 103 mixed supports by means of a
+[simple critical prime](E7_ALL_VERTEX.md), a [width bound](E7_ALL_UPPER.md)
+and [ordered-pair orbits](E7_ALL_BRANCH.md). Neither a claim
+of priority nor an external review is implied. A single small
+loop realizing just one exchange of packets for every weight
+is a [separate question](E7_ALL_LOCAL.md).
+
+The [smallest two degrees](E7_ALL_MINIMUM.md) are 7272 at
+\(\omega_7\) and 33664 at \(\omega_1\), both unique. The
+[branch comparison](E7_ALL_SIGN_DEGREE.md) concerns the sign of
+the packet permutation. See also [change of target](E7_ALL_RIGIDITY.md),
+[arbitrary torus isogenies](E7_ALL_ISOGENIES.md), [Weyl return](E7_ALL_MARKING.md)
+and [generic arithmetic groups](E7_ALL_ARITHMETIC.md). These
+are generic results. They do not assign the full generic group
+to every numerical specialization.
+
+The [end-to-end audit](E7_ALL_FINAL_REVIEW.md) separates the
+classification from its extensions. On mixed supports every
+equal-height competitor to the selected fold is excluded by
+[the full contact argument](E7_ALL_LOCAL.md) and
+[projection tests](E7_ALL_LOCAL_PROJECTION.md). Greater exposed
+height remains open. For general paths over number fields see
+[the specialization theorem](E7_ALL_SPECIALIZATION.md) and
+[height dependence](E7_ALL_HEIGHT.md). For finite fields see
+[the fixed-data theorem](E7_ALL_FINITE.md), [uniform reduction
+in a weight box](E7_ALL_REDUCTION.md) and [signed cycles](E7_ALL_CYCLES.md).
+The last results concern reductions of the characteristic-zero
+maps, with a controlled exclusion of primes. The estimates for
+[growing lists](E7_ALL_REDUCTION_REVIEW.md) and [growing cycle
+lengths](E7_ALL_CYCLES_REVIEW.md) give further bounds in
+both directions. The sharp field-size ranges remain open.
+
 ## 13 December 2026, all irreducibles in E6
 
 The [classification](E6_ALL_CLASSIFICATION.md) removes the finite
