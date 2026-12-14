@@ -1,5 +1,11 @@
 # How do inverse branches of a Springer–Cayley map fit together?
 
+**E6 update, 13 December 2026.** The [all-weights theorem](E6_ALL_CLASSIFICATION.md)
+and [proof guide](E6_ALL_GUIDE.md) supersede earlier finite
+qualifications on the E6 **group**. All nontrivial irreducibles
+are covered, including central triples and joint lists. A single
+local packet exchange in every weight remains a separate question.
+
 For the consequences at numerical targets see the [specialization guide](INVERSE_SPECIALIZATION_GUIDE.md). It distinguishes the ordered torus formula, ordinary Lie lines, general lines in the quotient and highest Kostant lines. A possible infinite family of cubic losses on the last kind of line disappears on the first three.
 
 Fix a simple complex group \(G\), a maximal torus \(T\), and a locally faithful representation \(\rho\). The map \(\theta_\rho:G\to\mathfrak g\) is trace projection. On \(T\) it is the logarithmic derivative of the character \(\chi_\rho\), after identifying covectors with the Lie algebra by the trace form. The question is whether the weights of \(\rho\) determine the geometry of the whole family of inverse solutions as the target moves. A count over a single target gives its size. Analytic continuation around a loop tells us which solutions can turn into one another. [Kostant–Michor](https://arxiv.org/abs/math/0109066)

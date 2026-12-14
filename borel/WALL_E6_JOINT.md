@@ -1,5 +1,11 @@
 # Independent packet signs for every E6 list
 
+**E6 update, 13 December 2026.** The [all-weights theorem](E6_ALL_CLASSIFICATION.md)
+and [proof guide](E6_ALL_GUIDE.md) supersede earlier finite
+qualifications on the E6 **group**. All nontrivial irreducibles
+are covered, including central triples and joint lists. A single
+local packet exchange in every weight remains a separate question.
+
 ## Theorem
 
 Work over the complex numbers with the simply connected group of type E6.

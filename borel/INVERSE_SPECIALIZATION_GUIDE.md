@@ -1,5 +1,12 @@
 # From a generic inverse to numerical targets
 
+**E6 update, 13 December 2026.** The [new guide](E6_ALL_GUIDE.md)
+includes arbitrary nonzero dominant integral weights, the exact
+rotation totals and [stronger results on ordinary paths](E6_ALL_SPECIALIZATION.md).
+The [Kostant line comparison](E6_ALL_KOSTANT.md) treats the effect
+of changing just one invariant. The earlier bounds below retain
+their original hypotheses.
+
 The [strict theorem](STRICT_EXCEPTIONAL_MONODROMY.md) answers a question about functions. Continue all inverse solutions as functions of a moving target, or take the normal closure of the corresponding function field. This note asks when the same group is visible in one parameter and in the solutions of **one numerical equation over a number field**.
 
 Throughout, choose a finite list of distinct strictly dominant weights of one split simply connected E6, E7 or E8. Use the original trace normalization. The project deductions below have internal proofs and checks. The arithmetic finiteness inputs are existing theorems. No explicit height cutoff or publication priority is claimed.

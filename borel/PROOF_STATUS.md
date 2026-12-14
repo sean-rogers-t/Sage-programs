@@ -1,5 +1,50 @@
 # Proof and literature status of the Springer and Borel program
 
+## 13 December 2026, all irreducibles in E6
+
+The [classification](E6_ALL_CLASSIFICATION.md) removes the finite
+qualification for simply connected complex E6, for all 63 nonempty
+Dynkin supports and arbitrary positive labels on a support. With
+trace normalization, work first on the character lattice
+\(M=Q+\mathbb Z\lambda\), then lift to the weight lattice \(P\).
+Every permutation of the \(p\) effective inverses occurs.
+If \(d_1-d_3+d_5-d_6\ne0\bmod3\) this is the whole action.
+Otherwise each effective inverse gives three points. The action
+allows rotations in each triple, constrained only by the total.
+For any finite list of distinct weights all packet permutations
+are independent. The vector of totals must lie in the span over
+\(\mathbb F_3\) of the divisor-order columns of the norms of
+\(t^{3\omega_1}\). This is exact on the ordered Cartan, simultaneous
+Weyl quotient and Lie target.
+
+The [guide](E6_ALL_GUIDE.md) separates the inverse problem from
+the published construction of the map. The [research record](E6_ALL_SESSION.md)
+and [final audit](E6_ALL_FINAL_REVIEW.md) describe the internal
+checks. Beyond the six ray and twelve simple tangent supports the
+proof uses a [leading critical prime](E6_ALL_VERTEX.md),
+[two width arguments](E6_ALL_SIEVE_REVIEW.md) and
+[ordered-pair orbits](E6_ALL_BRANCH.md). The extra condition that
+a single local meridian should realize just one swap retains
+a [finite qualification](E6_ALL_RIGIDITY.md). No external review
+or claim of publication priority is implied.
+
+The [two smallest actual degrees](E6_ALL_GROWTH_REVIEW.md) are
+1080 for the minuscule pair and 2754 for the adjoint. The adjoint
+has the fewest packets, 918. See also the [all-type growth bound](E6_ALL_GROWTH.md),
+[branch sign minima](E6_ALL_SHARP_AUDIT.md), [finite-field consequences](E6_ALL_FINITE.md)
+and [specialization on paths](E6_ALL_SPECIALIZATION.md).
+For a fixed list over a split number field and general ordered
+or Lie paths with pole degree \(m\) as specified there, the
+predicted arithmetic group occurs except at finitely many
+parameters in degrees below \(18m\). At equality a cubic loss
+can persist. The [plane obstruction](E6_ALL_PLANE.md) distinguishes
+the ordered and Lie problems even for the same representation
+on the same parameter curve.
+For the wider classification the next goal is alternating containment
+on the remaining E7 supports. The [E7 signs](WALL_E7_LAST_RAY.md)
+and [lifting argument](WALL_LIFTS.md) would then give the actual
+groups, without first requiring a theorem about every local fold.
+
 ## 11 December 2026, all irreducibles in F4
 
 The [classification and proof guide](F4_CLASSIFICATION_SESSION.md)

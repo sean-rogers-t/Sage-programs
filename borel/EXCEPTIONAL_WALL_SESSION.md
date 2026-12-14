@@ -1,12 +1,12 @@
 # Which permutations of a Springer–Cayley inverse fiber actually occur?
 
 Research report for the chamber-wall session of 3 December 2026 (Chicago),
-updated for the [F4 theorem of 11 December](F4_CLASSIFICATION_SESSION.md).
+updated for [F4 on 11 December](F4_CLASSIFICATION_SESSION.md)
+and [E6 on 13 December](E6_ALL_GUIDE.md).
 The [earlier classification](IRREDUCIBLE_MONODROMY_CLASSIFICATION.md)
 and [strict theorem](STRICT_EXCEPTIONAL_MONODROMY.md) are inputs.
 The all-representations question **remains open**. We have no
-counterexample to maximality. **G2 and F4 are complete.** E6 is settled
-outside one unspecified finite set. E7 and E8 still
+counterexample to maximality. **G2, F4 and E6 are complete.** E7 and E8 still
 admit possible infinite families of exceptions. All extensions below are local project
 deductions, internally checked to the extent specified. No priority
 or external review is claimed.
@@ -95,8 +95,8 @@ also be settled by other arguments.
 |---|---|---:|
 | G2 | Every nonzero weight, by the previous [rank-two proof](RANK_TWO_JOINT_MONODROMY.md) | 3 of 3 |
 | F4 | Every nonzero weight, by the [F4 classification](F4_CLASSIFICATION_SESSION.md) | 15 of 15 |
-| E6 | One positive label, or simple highest vertex | 18 of 63 |
-| E7 | Same | 24 of 127 |
+| E6 | Every nonzero weight, by the [E6 classification](E6_ALL_CLASSIFICATION.md) | 63 of 63 |
+| E7 | One positive label, or simple highest vertex | 24 of 127 |
 | E8 | Same | 30 of 255 |
 
 A highest vertex is simple here precisely when its primitive tangent
@@ -237,10 +237,10 @@ exceptional flats need not be effective.
 
 ### Removing every possible infinite family in E6
 
-**Theorem.** In E6 there are at most finitely many failures over
-the *entire chamber*. This improves the intermediate \(O(B)\)
-above to \(O(1)\). We do not know the finite set, or even whether
-it contains any weights.
+**Historical intermediate theorem.** In E6 the bound on possible
+failures over the *entire chamber* went from \(O(B)\) to \(O(1)\).
+The [mixed-support proof](E6_ALL_CLASSIFICATION.md) now excludes
+all remaining weights from the failure set.
 
 The [five-label proof](WALL_FIELD_E6_COMPLETE.md) resolves both
 remaining directions up to opposition. With node 3 missing, use
@@ -352,11 +352,8 @@ PYTHONPATH=src sage -python tools/verify_irreducible_notes.py
 
 ## What would finish the problem?
 
-1. **Remove the finite qualification in E6.** The corresponding
-   F4 step was completed on 11 December. There the proof uses
-   a simple vertex prime, root strings and moving germs, followed
-   by a finite divisor exclusion. The task in E6 is to bound all
-   possible exceptions or exclude them symbolically.
+1. **E6 is complete for the group.** See the [proof guide](E6_ALL_GUIDE.md)
+   for the distinction between packet monodromy and a single local exchange.
 2. **Remove infinite families in E7 and E8.** The [preliminary E7 directions](WALL_E7_NEXT.md) and the two-layer E6
    calculation suggest testing principal minors for several
    rank-one returns. There is also a new [plane determinant
@@ -371,6 +368,6 @@ PYTHONPATH=src sage -python tools/verify_irreducible_notes.py
    a genuine dependence. Numerical arithmetic specialization and
    other root systems are separate questions.
 
-No new arithmetic specialization theorem is asserted here.
-The requested all-weights classification and the stronger
-single-exchange question are both unresolved.
+The arithmetic results for E6 are in the [separate guide](E6_ALL_GUIDE.md).
+The all-weights classification across all five types and the stronger
+single-exchange question remain unresolved.

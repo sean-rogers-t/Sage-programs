@@ -125,6 +125,53 @@
     "tools/check_cartan_square_rotations.py": "ed368bfd175a068358e17f77384445ebb0baa531d8ba55d67eded6d1a3cbebef",
     "tools/check_degree_deficit.py": "7aca15b1fcbd25ba5b1986e653924801373c78d7a1a11f0b234d831bc8e9bdc6",
     "tools/check_delta27_specialization.py": "30bd7d6d3c40ba356c324d13b7c4fa9f5cff7259f644faf63c85f4e36de53a67",
+    "tools/check_e6_all_affine.py": "f2ebe32fc2046b06fba79f3016fa3a2a57b09511071d9e7892e741e44b29d397",
+    "tools/check_e6_all_affine_review.py": "47ef9f475bf897cccf3bd1d0d9b37c41ca7958db200af5b1eeeaa5d3b5ac6c14",
+    "tools/check_e6_all_branch.py": "c9289acb44da146582997c03a8e3d3ffe96256ae045d67a0d6260b03d620084b",
+    "tools/check_e6_all_branch_review.py": "32e40e92d204acd6fed84d7f1c86851700f61f4d6f324fbe16dfb604a40b2557",
+    "tools/check_e6_all_branch_touch.py": "3c669aef5f47c7cdc124842c5521706c02108248f7ec23f9ecf30609a255bc5a",
+    "tools/check_e6_all_coset_review.py": "31c16884ff374e87ef5be088733c6542baa84fce6640afa85ae6380a525ce58f",
+    "tools/check_e6_all_cubic.py": "6518878043ae8ac4c05dd2c0871a23d3bf1826bb6618c019ac9d88d22fd2102e",
+    "tools/check_e6_all_cycle.py": "d094afa9c86e05262bb2dd1e6d7ed9ddf891eb6480800348be2d173db5e5b93b",
+    "tools/check_e6_all_edges.py": "c5953b79f3fb3faea75c530c1f549fa40f6e061f961977f4f7e439f632a82260",
+    "tools/check_e6_all_finite_review.py": "517ac06a292de70160e7ab89083309dd59bf6ae71d2293487f195d61388a4ec0",
+    "tools/check_e6_all_free.py": "9fe55654f2173d5f936facb947928b978b5f989ef951bc89b0b6949601ac1967",
+    "tools/check_e6_all_free_angles.py": "a3432852c6f4553ec3b97dda435ed41e1109a9710c9c0c0a27f642e043b17b9d",
+    "tools/check_e6_all_free_raw.py": "1784550a1ab932212358de00510fe908954ea2aabdbabbfcf8c51b22381e7de1",
+    "tools/check_e6_all_free_review.py": "c64f9c96280945713907f35034fdb6be5dc3ab7cc3ea158c272b8dc12a3ab324",
+    "tools/check_e6_all_full_folds.py": "3eed6869926ccbb10790aeed1d2ff4a831f1ab5828e13e8b2201732c610de49d",
+    "tools/check_e6_all_global_review.py": "1137ed5cdee2a4b8f5112c1207b2310eb2200a19faa983f7d58a338bc726dce3",
+    "tools/check_e6_all_growth_review.py": "cb0323cb670d48e8ef9b831f5313fd26772e19379b44961301977601aaf0d953",
+    "tools/check_e6_all_hessian.py": "64e40ce5592d5e4e5af802c80fce259b091b0efeb65fc1d6d1f1af78958ed3d3",
+    "tools/check_e6_all_isogenies_review.py": "c385064abcfdb95483aac954609a55d0d41fd9822bdf82b9889ad1451f03fc05",
+    "tools/check_e6_all_joint.py": "35afe3504f8b4f4cab7e12054eb9378231345ec40f292745a415545adcc212ff",
+    "tools/check_e6_all_lie_review.py": "21de8f752ad928eb038a67c2fb4584cc1f4f8d3d3c9e186b47288bbfe1ca11a3",
+    "tools/check_e6_all_marking.py": "5c89ba5f2e2f62bf7ecea23b44a7076964f12bf5e7f8dad30d9263d1c6fb2a1a",
+    "tools/check_e6_all_minimum.py": "3c4b41fc8e56f8ba28cd537c82a284b9e9335cd2163d46d3c1a45dacf8236063",
+    "tools/check_e6_all_outer.py": "422c2183dd700f5b64d5626351b2084fe2a5bd753806e3416efc51fc1b0c7ab1",
+    "tools/check_e6_all_outer_review.py": "363727f56fcda3ba455e0bcdf1fedca6639ee478385b9ff746ebccaf16cead90",
+    "tools/check_e6_all_path_review.py": "b6b23b0e02d769bea130bf563006ce62d461e7789ffbfb725202930e802296e0",
+    "tools/check_e6_all_pencils_review.py": "d57b1537998be9081a3a15f88e8754b09ff7119aa365bc6a0b83d4564ae5ce7c",
+    "tools/check_e6_all_plane.py": "508dea9b846bd276209aa459e1fe0891ef83875f3e58216f68fb3e548b5f7c83",
+    "tools/check_e6_all_plane_degree.py": "ef4488795ba4189b589d057eabf50d63b23f414c76e48e4bbd5ed7f42e6307ea",
+    "tools/check_wall_det_end_rays.py": "62eb165f843a63d87ecd9bff088b6a8f0524868b251f58635b80442931a4302e",
+    "tools/check_wall_e6_joint.py": "b8ea50e9d67a2db46fe481e97b15b9aed6f757ef347c7c24db79cdbeed8a7bcc",
+    "tools/check_e6_all_plane_degree_review.py": "689b36745d7f19e23b9015df889a8106b36c56a5e5f9f91302c359b737a1adc3",
+    "tools/check_e6_all_power_review.py": "e9f4774a553b2d68e4e8956927e4b831e6fcaf471d90e356841b6fdea78421e9",
+    "tools/check_e6_all_rigidity_review.py": "32979e37b0749f375d626ad533105c7b3f9b349e9eb4567f73656eebfe1cda20",
+    "tools/check_e6_all_sharp.py": "53876f4c7b1734e0051b0b6e7d9ad1f6e4d1b398408c51217df46ecb18c4b562",
+    "tools/check_e6_all_sieve.py": "1c842f2bf4f71a9e3be205921d94a5176275631711326dac098b378977ce3fa6",
+    "tools/check_e6_all_sieve_alternate.py": "9b7e313edf36458b2a4f9abc47ea0494653c9d656b18bea456fb7a97c7007446",
+    "tools/check_e6_all_sieve_review.py": "5386bf518b2b7af3e2c035445e0b24cd2e1ba2f2a3b38b411f45f7da48dd5326",
+    "tools/check_e6_all_sign_audit.py": "fdb0124482e8ffc033c72773cc4ffda694e51b017934f175e2e51815d38f8ae7",
+    "tools/check_e6_all_sign_orbits.py": "dcbc9a2a9df2014fd6afda18f4e28a65e463bfae456f56829d27201df884710b",
+    "tools/check_e6_all_sign_orbits_review.py": "a37fe9c199f76d74be81bb2a23f9552cb9bf22f7d56cec308692b54f744538bf",
+    "tools/check_e6_all_skew.py": "6aaaf753c5c7ae6713d3b673c4cf8142de9164db727a8e33151de10bc14edf87",
+    "tools/check_e6_all_spectral.py": "fcbf92b1f0a43d8402783b0f827c2f25ee50ece17bee6d91438fabfce971f62f",
+    "tools/check_e6_all_touch.py": "2615f1aa499be47956a3e8197803100373dcad3dbfef0eff0ce9d90b9e4cb2cc",
+    "tools/check_e6_all_vertex.py": "ec2bb05def82f53a01777e53f650ecacb953c33e37d1951b08138a23aef1e365",
+    "tools/check_e6_all_vertex_pencil.py": "56e52b4491a9ba6552572a0914d7f2349749fa31bf99460113b68d3d2b45caa9",
+    "tools/check_e6_all_vertex_review.py": "8657a2bfebc2c513ae901aaf5138568b688cd07fb6b76841d8bb0e43311170b2",
     "tools/check_e6_axis_rays.py": "c911d7069926274f776e780bac66aea9ffc6b9b4667d3407f8c203d4bf93fdfc",
     "tools/check_e6_axis_session.py": "e6758892e071e574378328ee60e375efd6f210bf2853e2c93b4b198c7fdf887d",
     "tools/check_e6_branch_geometry_session.py": "7f0b0cf7db50b328f5d741a3ed743c700695cca3c4f9416bdfd9390884abec77",
@@ -230,9 +277,7 @@
     "tools/check_two_leaves_single_fold.py": "4f995ae5b05a535842abfc4f24f10b2ca284cad5036f50adec89c897fbabffbe",
     "tools/check_two_primary_total.py": "9498421db1d48d164dbeea90a8ecfc0256cd8700247babb11d86e4d47ea82192",
     "tools/check_wall_det_e6_ray_parity.py": "d10e0b84dab7b285095ea40e87beb11c5961b53956dbcb180296580e03366f08",
-    "tools/check_wall_det_end_rays.py": "62eb165f843a63d87ecd9bff088b6a8f0524868b251f58635b80442931a4302e",
     "tools/check_wall_det_internal.py": "ae0726011a710bda4ccc938be16bc3d799e8ff8407eba6d09c234f4cde27cf6e",
-    "tools/check_wall_e6_joint.py": "b8ea50e9d67a2db46fe481e97b15b9aed6f757ef347c7c24db79cdbeed8a7bcc",
     "tools/check_wall_e7_joint.py": "6825c234ec1b7f7ba15b6246470b425ad81ece18dd1d473acb92d04656fbdb6b",
     "tools/check_wall_e7_last_ray.py": "ce26574d55556315f378c4154cda1eda009138d27e3f1b42c0f20c574974738e",
     "tools/check_wall_e8_joint.py": "f4dc42624430ebdf7bc66c6f9fc5a03762f983f508dd98bf95dcd9fc0fdec491",
@@ -1198,6 +1243,411 @@
       ],
       "exit": 0,
       "tail": "two exact integer Jacobians nonzero, residues mod 101 66 54"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_affine.py"
+      ],
+      "exit": 0,
+      "tail": "Weyl group character norms and orthogonality [[51840, 0, 0, 0], [0, 51840, 0, 0], [0, 0, 51840, 0], [0, 0, 0, 51840]]\n36 lines, 10 missing-reflection pairs at each line"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_affine_review.py"
+      ],
+      "exit": 0,
+      "tail": "Perpendicular systems and both minuscule weight counts passed.\n726 root choices, 192 marked supports, 640 first layers passed.\n127 exact edge gcd checks passed."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_branch.py"
+      ],
+      "exit": 0,
+      "tail": "E6 nonsimple supports with >=2 labels: 45 orbits: 27\nMixed: ['12', '1236', '125', '126', '13', '136', '15', '16'] root-lattice inputs at sum <6: 123\nMinimum certified slice size: 16 all branch checks passed."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_branch_review.py"
+      ],
+      "exit": 0,
+      "tail": "Balanced 16 quotient, kernel, lattice index 16 and all signed weights\nUnequal e_2 stationary tuple has logarithmic eigenvalues {-6/5: 1, 3/5: 2, 6/5: 1}\n45 supports, height bound 45/32 and small rows [('16', (1, 1), 16), ('24', (1, 1), 23), ('35', (1, 1), 24)]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_branch_touch.py"
+      ],
+      "exit": 0,
+      "tail": "bridge red 24\nbridge shared 6\nextra pair correction 100\nfull pencils 829\nnext-order full Hessian 20\nordinary arrival 1142\npair correction 50\nshared arrival 56\nsimultaneous 262\ntouch 500\nunequal shared pair stages 32\nunequal simultaneous 16\nPASS full E6 numerator and determinant controls"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_coset_review.py"
+      ],
+      "exit": 0,
+      "tail": "Subset comparisons, 2 <= p <= 30: 368382\nEqual-block comparisons, 12 <= p <= 24: 18709\nStars at moved letters, 2 <= p <= 15: 6718\nRotation ranks, 3 <= p <= 20: 2710\nPassed, including the p=10 negative control and p=162 boundary tests."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_cubic.py"
+      ],
+      "exit": 0,
+      "tail": "27\n720 triples, rank 26 over F3, connected intersection graph"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_cycle.py"
+      ],
+      "exit": 0,
+      "tail": "det\nterms 340 7\nboundary in Z b * a * (U + V) * V^4 * U^4 * (U^4 - U^3*V + U^2*V^2 - U*V^3 + V^4)\nboundary in U b * a * Z * V^4\nboundary in V b * a * Z * U^4\ntorus degree 2\ndet\nterms 433 7\nboundary in Z (U + V) * V^5 * U^5 * (U^2 - U*V + V^2)\nboundary in U V^5\nboundary in V U^5\ntorus degree 3"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_edges.py"
+      ],
+      "exit": 0,
+      "tail": "lower diagrams 44 private components 21\nPASS E6 edge inputs"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_finite_review.py"
+      ],
+      "exit": 0,
+      "tail": "Split action: 1112334 words, full cycle types and conditional centers passed.\nOuter tagged pair: 17718 words, both multipliers passed.\nExtension visibility and first nonzero factorial moment: 1620 (p,r) pairs passed.\nTernary codes: all 2912 row spaces of lengths 1-5 passed, 495 labeled sign classes."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_free.py"
+      ],
+      "exit": 0,
+      "tail": "1 retained cosets 19\n1236 1 retained cosets 18\n1245 2 retained cosets 13\n1246 2 retained cosets 21\n1346 3 retained cosets 18\n1356 1 retained cosets 10\n12346 2 retained cosets 17\n12346 3 retained cosets 20\n12356 1 retained cosets 22\nprivate angular moments and poles passed\nlast satellite sign and next coefficient passed\ncompeting leaf heights passed"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_free_angles.py"
+      ],
+      "exit": 0,
+      "tail": "*m + 4*n + 8)/4 -m*(m + 2)*(n + 1)*(n + 2)/2\nsatellite 3 5 [2, 4, 6] blue n*(m + 1)*(m + 2)*(n + 2)/2 n*(m + 2)*(m + 3)*(n + 2)/2 (m + 1)*(n + 1)*(m*n + m + n + 3)\nsatellite 3 5 [4, 6] red -m*n -n*(m + 1) -m*(n + 1)\nsatellite 3 5 [4, 6] blue n*(m + 1) n*(m + 2) (m + 1)*(n + 1)\nsatellite 4 5 [3, 6] red -n - 1 -n - 1 0\nsatellite 4 5 [3, 6] blue n n 0"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_free_raw.py"
+      ],
+      "exit": 0,
+      "tail": "135 2 3 11 423 674\n135 2 5 13 197 258\n135 3 3 19 25 83\n135 3 5 21 22 164\n1235 2 3 13 908 943\n1235 2 5 15 746 787\n1235 3 3 21 673 170\n1235 3 5 23 522 61\n1245 2 3 13 755 771\n1245 2 5 15 96 173\n1245 3 3 21 583 505\n1245 3 5 23 18 731"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_free_review.py"
+      ],
+      "exit": 0,
+      "tail": "Inactive orbits and final positions: {'mixed': 45, 'touch': 100, 'outer': 3, 'free': 27, 'bridge': 6, 'simple': 12}\nA1 and A2 moment, splitting and radial-pole identities passed\nSatellite crossing, even moments and all odd residuals passed"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_full_folds.py"
+      ],
+      "exit": 0,
+      "tail": "'134', '1345', '13456'] exceptions [('1234', (0, 0, 0, 6)), ('12345', (0, 0, 0, 0, 0)), ('12345', (0, 0, 0, 0, 6)), ('13456', (0, 0, 0, 0, 3))]\nNode 2 connected faces ['1234', '12345', '2', '234', '2345', '23456', '24', '245', '2456'] exceptions []\nD5 vector cubic remainders and mixed derivative tests verified.\nD5 double-spin eliminations verified."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_global_review.py"
+      ],
+      "exit": 0,
+      "tail": "Quotient index 16 in Z^5, all sixteen doubled D5 weights\nIrreducible degree-eight root section over F_37\nSmooth fold, normalized cubic 10 and reconstruction minor 1\nRecovery identity over Q"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_growth_review.py"
+      ],
+      "exit": 0,
+      "tail": "000 3 675 2295\n001010 1 450 1800\n001110 1 774 3870\n002020 1 900 4896\n003000 1 675 19197\n003100 1 999 6426\n010100 1 522 2250\n010200 1 846 6768\n013000 1 873 24903\n020100 1 720 2880\n020200 1 1044 8352\n023000 1 1071 30609\n030100 1 918 3672\n101000 1 351 1431\n104000 1 1026 43308\n202000 1 702 10368\n303000 1 1053 30051\n401000 1 729 2349\n502000 1 1080 15984"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_hessian.py"
+      ],
+      "exit": 0,
+      "tail": "Orbit counts and both symmetric-square ranks 21 passed.\nCommutator witness rank 5 and dependent control rank 4 passed.\nInvariant polynomial dimension bounds in degrees 1-4 passed.\nDivisibility and all 40 two-endpoint tuples passed.\nOnly rho remains. Its Hessian ratios are 66 and 24/5."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_isogenies_review.py"
+      ],
+      "exit": 0,
+      "tail": "ctional pairs each.\nModulo 2, Q: 2 spanning orbits, 1953 functional pairs each.\nModulo 3, P: 4 spanning orbits, 66066 functional pairs each.\nModulo 3, Q: 5 spanning orbits, 66066 functional pairs each.\n2 omega_1: numerator, D5 layers 54 and 144, 80 Morse points, totals modulo 32.\nCubic pencils: no pencil among all 15400 partitions on the test line."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_joint.py"
+      ],
+      "exit": 0,
+      "tail": "Coxeter solution, central generator and scalar norm detector verified\nD4 sign changes give a primitive rank-four relation lattice\nAll three equal-height trace constants by Weyl dimensions\nCorner conic, 12 distinct directions, 650 circle and transverse moments verified\nAll 243 lifts of one swap on five triples pass the cube test"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_lie_review.py"
+      ],
+      "exit": 0,
+      "tail": "((10, 2, 1), 216), ((11, 0, 1), 216), ((12, 3, 0), 45), ((15, 0, 1), 36), ((16, 0, 1), 36), ((20, 1, 0), 27)]\nReflections 9 normalizer 1296 relative signs [(-1, 648), (1, 648)]\nReflections 12 normalizer 1152 relative signs [(1, 1152)]\nReflections 16 normalizer 1440 relative signs [(1, 1440)]\nReflections 20 normalizer 1920 relative signs [(1, 1920)]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_marking.py"
+      ],
+      "exit": 0,
+      "tail": "Recurrence controls: 540\nLow nonempty reflection systems: 9 orbits passed.\nMaximal (order,reflections) = [ [ 1152, 12 ], [ 1296, 0 ], [ 1296, 9 ], \n  [ 1440, 16 ], [ 1920, 20 ], [ 25920, 0 ] ]\nMultiplicity check passed [ 1, 0, 1, 0, 1, 1, 3 ] [ 0, 0, 0, 0, 0, 1, 1 ]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_minimum.py"
+      ],
+      "exit": 0,
+      "tail": "test set incl redundant labels 295 least lower bound (1296, (0, 0, 0, 1, 0, 0))\nfacet orbit sizes [27, 72, 216, 720, 216, 27]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_outer.py"
+      ],
+      "exit": 0,
+      "tail": "m = 3 red 18 exact values at -1/2\nm = 3 blue 18 exact values at -1/2\nm = 5 red 18 exact values at -2/3\nm = 5 blue 18 exact values at -2/3"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_outer_review.py"
+      ],
+      "exit": 0,
+      "tail": "one-mass collisions 8\nmixed supports, edges, active edges with inactive neighbors, private components 45 136 100 36\nmaxima 5/6 1"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_path_review.py"
+      ],
+      "exit": 0,
+      "tail": " 216}.\n3 omega_1 on Q has cycles {3: 17496, 2: 104976}.\n3 omega_6 on Q has cycles {2: 104976, 3: 17496}.\n3 omega_1 on P has cycles {3: 52488, 6: 104976}.\n3 omega_6 on P has cycles {6: 104976, 3: 52488}.\n2 omega_2 on Q has cycles {2: 89856}.\n2 omega_2 on P has cycles {6: 89856}.\nPassed genus-zero interpolation checks, including altered final values."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_pencils_review.py"
+      ],
+      "exit": 0,
+      "tail": "Pencil cutoff 26 max genus 9 max degree times fixed-point bound 120\nPencil cutoff 45 max genus 36 max degree times fixed-point bound 444\nWeyl order, parabolics, orbits, D5 module, perpendicular roots, projectors passed.\nD4 angular regular classes: 5"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_plane.py"
+      ],
+      "exit": 0,
+      "tail": "prime 1009 rank 212 additional rank 71 projection rank 141"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_plane_degree.py"
+      ],
+      "exit": 0,
+      "tail": "6907275*A/16 + 11791575/8 slope r**2 - 67*r/34 + 1\nPASS plane poles and transverse derivatives\n(0, 1, 0, 0, 0, 0) 1 1013 90 91\n(0, 1, 0, 0, 0, 0) 1 1031 90 91\n(0, 2, 0, 0, 0, 0) 2 1013 91 91\n(0, 2, 0, 0, 0, 0) 2 1031 91 91\n(0, 0, 0, 1, 0, 0) 2 1013 91 91\n(0, 0, 0, 1, 0, 0) 2 1031 91 91\n(3, 0, 0, 0, 0, 0) 2 1013 91 91\n(3, 0, 0, 0, 0, 0) 2 1031 91 91"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_plane_degree_review.py"
+      ],
+      "exit": 0,
+      "tail": "1009 23 420 300/300\nPlane (0, 0, 1, 0, 1, 0) 70070 1013 23 420 300/300\nAmbient 78 1009 origin 0 derivative 286 ranks [162] 162/162\nAmbient 27 1009 origin 536 derivative 250 ranks [46, 53, 63] 162/162\nAmbient 78 1013 origin 0 derivative 278 ranks [162] 162/162\nAmbient 27 1013 origin 110 derivative 375 ranks [46, 53, 63] 162/162\nPASS E6 degree review"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_power_review.py"
+      ],
+      "exit": 0,
+      "tail": "Dominant normal supports by vertex count: {1: 32, 2: 16, 3: 8, 4: 2, 5: 3, 6: 1, 10: 1}\n80 angular zeros, invertible Hessians, polar coefficient -1/2\nPacket degree 60480 and ordered line genus 162433\nSupport 12 no pencil in 15400 partitions\nSupport 16 no pencil in 2627625 partitions"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_rigidity_review.py"
+      ],
+      "exit": 0,
+      "tail": "supports 63 largest cost 4"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_sharp.py"
+      ],
+      "exit": 0,
+      "tail": "small list 315\n000100 4536 5 (5, 6, 6, 6, 6) [4, 7] 8856\n001010 6372 7 (0, 0, 0, 0, 6) [10, 4] 12420\n010100 7236 8 (1, 1, 1, 2, 11) [8, 12] 14148\n101000 3672 5 (0, 0, 0, 7, 9) [7, 8, 6, 5] 10152\n202000 7344 10 (3, 3, 3, 3, 7) [7, 8] 11664\nend labels [2, 3, 4, 6, 9, 12]\nD4 over F_10007: 256 reduced points, Krylov rank 128"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_sieve.py"
+      ],
+      "exit": 0,
+      "tail": " 1 1 1 13 59 22 0\n1245 314256 1 1 51 425 345 0 0\n1246 345216 1 1 16 16 12 0 0\n1346 245631 1 1 19 18 88 1 0\n1356 243516 1 1 1 20 40 2 0\n12346 564231 1 1 53 351 224 48 0\n12356 423156 1 2 66 140 576 144 0\nE6 opposite-pair representatives: 27\nPrefixes by length including the empty one: 23 24 300 1192 1668 257 0\nWidths excluded for every tested support."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_sieve_alternate.py"
+      ],
+      "exit": 0,
+      "tail": " 1 1 1 13 59 22 0\n1245 314256 1 1 51 425 345 0 0\n1246 345216 1 1 16 16 12 0 0\n1346 245631 1 1 19 18 88 1 0\n1356 243516 1 1 1 20 40 2 0\n12346 564231 1 1 53 351 224 48 0\n12356 423156 1 2 66 140 576 144 0\nE6 opposite-pair representatives: 27\nPrefixes by length including the empty one: 23 24 300 1192 1668 257 0\nWidths excluded for every tested support."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_sieve_review.py"
+      ],
+      "exit": 0,
+      "tail": "4, 1, 1, 0, 0]\n1245 [1, 26, 155, 20, 0, 0, 0]\n1246 [1, 12, 30, 2, 1, 0, 0]\n1346 [1, 18, 7, 7, 2, 0, 0]\n1356 [1, 1, 1, 5, 2, 0, 0]\n12346 [1, 31, 177, 536, 1, 1, 0]\n12356 [1, 2, 27, 8, 1, 1, 0]\nPASS [23, 214, 731, 652, 19, 2, 0] CacheInfo(hits=11757, misses=974, maxsize=4000, currsize=974) CacheInfo(hits=3945, misses=852, maxsize=12000, currsize=852)"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_sign_audit.py"
+      ],
+      "exit": 0,
+      "tail": "in and height parity\nDouble, hypothetical triple and deformed pin balances, D5 pin determinant\nBalanced/triangular jets, three scalar values and a distinct tied pair\n27 wall value, invertible transverse moment and nonradial tangent\n650 wall resultant, 20 simple nonzero roots and real field embeddings\n650 axial derivative and both transverse moments"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_sign_orbits.py"
+      ],
+      "exit": 0,
+      "tail": "E6 vector/projective ray sizes [(27, 27), (72, 36), (216, 216), (720, 360), (216, 216), (27, 27)]\nD5 vector facet 80 exponents, unique vector-wall extremum"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_sign_orbits_review.py"
+      ],
+      "exit": 0,
+      "tail": ", 1), ((11, 2), 4), ((11, 3), 2), ((11, 4), 2)]\nSix direct cases: ['000010', '100000', '110000', '110001', '120001', '130001']\nd omega_2: 3 angular values 31 lower bound 6858\nd omega_2: 4 angular values 46 lower bound 13464\nd omega_2: 5 angular values 61 lower bound 22230\n2 omega_2: D4 quartic algebra dimension 256, 128 distinct coefficient values."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_skew.py"
+      ],
+      "exit": 0,
+      "tail": "support regimes [44, 12, 7] ['1', '2', '3', '5', '6', '16', '126']\nwall functional 1009 992\n(1,) 27 753\n(2,) 78 536\n(3,) 351 332\n(1, 6) 650 782\n(1, 2, 6) 34749 132\nwall functional 1013 516\n(1,) 27 10\n(2,) 78 669\n(3,) 351 745\n(1, 6) 650 630\n(1, 2, 6) 34749 424"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_spectral.py"
+      ],
+      "exit": 0,
+      "tail": "minuscule marking [1, 10, 16] genus 190 ordinary nodes 135\nD4 conjugates and normalizer 45 1152\nlarge root systems [(12, ('D4',)), (15, ('A5',)), (16, ('A1', 'A5')), (20, ('D5',))]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_touch.py"
+      ],
+      "exit": 0,
+      "tail": "Incident inactive edges {'letters': 88, 'two tails': 4, 'shared': 8}\nIndependent two-strip tests 5\nPASS E6 retained-face tests"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_vertex.py"
+      ],
+      "exit": 0,
+      "tail": "95 390 2 1\n  excluded (0, 1, 0, 1, 1, 0) by [(0, 0, 0, 0, 0, 0), (0, 2, 0, 2, 2, 0)]\n145 20 78 1 0\n146 66 309 1 0\n235 22 100 1 0\n1235 22 96 1 0\n1236 72 294 1 0\n1245 16 52 1 0\n1246 45 178 1 0\n1346 20 78 1 0\n1356 20 78 1 0\n12346 16 52 1 0\n12356 20 78 1 0\n{'ray': 6, 'mixed': 45, 'orbits': 27, 'simple': 12}\nfirst-layer support and summand checks passed"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_vertex_pencil.py"
+      ],
+      "exit": 0,
+      "tail": "23 root layers and four coefficients passed\n123 root layers and four coefficients passed\n35 root layers and four coefficients passed\n135 root layers and four coefficients passed\n1356 root layers and four coefficients passed\nm 3 pencil, pole and irreducibility passed\nm 4 pencil, pole and irreducibility passed"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_e6_all_vertex_review.py"
+      ],
+      "exit": 0,
+      "tail": " 0, 0, 0, 0) 521 degrees [0, 3]\n23 18 0\n24 21 0\n34 20 0\n35 18 0\n123 22 0\n124 22 0\n125 93 0\n126 194 0\n134 20 0\n135 21 0\n136 95 1\n  width 1 missing at (0, 1, 0, 0, 0, 0) 503 degrees [0, 2]\n145 20 0\n146 66 0\n235 22 0\n1235 22 0\n1236 72 0\n1245 16 0\n1246 45 0\n1346 20 0\n1356 20 0\n12346 16 0\n12356 20 0\nPASS E6 graph reconstruction and univariate exclusions"
     },
     {
       "command": [
