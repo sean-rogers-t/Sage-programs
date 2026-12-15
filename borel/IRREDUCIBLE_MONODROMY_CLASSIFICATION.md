@@ -1,5 +1,16 @@
 # How much freedom is there to permute the inverses of a Springer map?
 
+**Strict type A update, 14 December 2026.** The
+[proof guide](A_STRICT_GUIDE.md) gives the joint packet
+and lift results for all inputs of \(\mathrm{SL}_5\)
+and \(\mathrm{SL}_{2^k+2}\) with \(k\ge2\), and two
+families in every rank. See the [label theorem](A_STRICT_THREE.md),
+[self-dual theorem](A_STRICT_SELFDUAL_PAIRED.md) and
+[mixed comparison](A_STRICT_MIXED.md) for exact hypotheses.
+For general strictly dominant type A the decision procedure
+below remains stronger in scope. The assertion that it always
+returns independent full symmetric packet groups is open.
+
 **E8 update, 14 December 2026.** The [all-weights theorem](E8_ALL_CLASSIFICATION.md)
 gives the full symmetric group on actual inverses, with
 independence for distinct E8 entries. See the [proof guide](E8_ALL_GUIDE.md)

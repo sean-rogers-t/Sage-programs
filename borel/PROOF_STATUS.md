@@ -1,5 +1,74 @@
 # Proof and literature status of the Springer and Borel program
 
+## 14 December 2026, strictly dominant type A
+
+**Partial all-rank classification.** The
+[proof guide](A_STRICT_GUIDE.md) separates the packet
+permutations, the remaining abelian totals and the stronger
+single-fold question. These are project deductions.
+
+For every \(n=2^k+2,\ k\ge2\), the
+[two singleton argument](A_STRICT_CONTACT.md) gives the full
+symmetric group on packets for every strictly dominant irreducible
+of \(\mathrm{SL}_n\). These symmetric factors are independent for
+any finite list after repetitions and duals of even central order
+are identified. The odd meridians have zero total deck shift.
+Combine with the [simultaneous lower bound](REGULAR_LIFT_AND_SIGN.md)
+for the actual inverses. See the [independent audit](A_STRICT_CONTACT_REVIEW.md),
+including the correction to the shifted alternant exponents.
+
+In every rank the same conclusions hold for lists consisting of
+**self-dual** strictly dominant weights, including the cases
+of central order two. See the [reciprocal plane](A_STRICT_SELFDUAL.md),
+[paired extension](A_STRICT_SELFDUAL_PAIRED.md) and
+[independent review](A_STRICT_SELFDUAL_REVIEW.md).
+
+In every rank the [label parity theorem](A_STRICT_THREE.md)
+works for arbitrary lists with each entry having at most three
+odd labels or all labels odd. This includes every strictly
+dominant input to \(\mathrm{SL}_5\). See the
+[cubic review](A_STRICT_CUBIC_REVIEW.md), [quartic review](A_STRICT_ANGULAR_REVIEW.md)
+and [pin audit](A_STRICT_PARITY_ANGULAR_REVIEW.md).
+The [mixed comparison](A_STRICT_MIXED.md) and
+[audit](A_STRICT_CONTACT_MIXED_REVIEW.md) combine these
+families whenever \(4\nmid n\), and otherwise except for
+a possible comparison between a self-dual weight outside
+the parity range of central order two and a non-self-dual
+weight in that range of strictly larger height and central
+order divisible by four.
+
+The [one-letter reduction](A_STRICT_LIFTS.md) tests the remaining
+abelian lift data. The [lift audit](A_STRICT_LIFT_REVIEW.md)
+corrected a factor of two at a confluent cluster without changing
+the stated counts. There is no assumption of free simultaneous
+translation totals.
+
+For general weights the [session](A_STRICT_SESSION.md) separates
+the sign problem from proving a generic *single* critical packet.
+The [rank and degree tests](A_STRICT_ALTERNATE.md),
+[joint velocity calculation](A_STRICT_ALTERNATE_RADIAL.md),
+[pinned bound](A_STRICT_PINNED_CYCLES.md) and
+[arithmetic test](A_STRICT_CONTACT_ARITHMETIC.md) constrain
+a competing singular-face family. The [second angular test](A_STRICT_ALTERNATE_FOLD.md),
+[quartic identity](A_STRICT_QUARTIC.md) and
+[sign partition](A_STRICT_SIGN_CYCLES.md) address a purely
+radial fastest motion. These necessary conditions do not
+yet exclude general real competitors.
+
+The [unscaled radial line](A_STRICT_RADIAL_CUBIC.md) in
+one remaining case has quadratic polynomial degree. Its
+leading shifts must be noncollinear by the
+[collinear](A_STRICT_CONTACT_RADIAL_COLLINEAR.md),
+[conic](A_STRICT_PARITY_RADIAL.md) and
+[two-point](A_STRICT_CONTACT_RADIAL_TWO.md) arguments.
+The [trace](A_STRICT_ALTERNATE_RADIAL_TRACE.md),
+[genus](A_STRICT_RADIAL_GENUS.md) and
+[null differential](A_STRICT_ALTERNATE_RADIAL_NULL.md)
+tests require field degree at least four, positive exponent-one
+weight and repeated leading shifts. These are constraints on
+one obstruction, not a solution for general mixed parity.
+Chamber-wall work remains deferred. No priority claim.
+
 ## 14 December 2026, the E8 inverse group and the exceptional classification
 
 For each nonzero irreducible highest weight \(\lambda\) of
