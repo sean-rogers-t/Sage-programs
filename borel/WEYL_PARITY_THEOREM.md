@@ -1,0 +1,37 @@
+# A fixed-subgroup test for odd monodromy
+
+## Why count modulo two?
+
+Consider the logarithmic gradient \(F=D\Phi\) of a Weyl-invariant Laurent polynomial on an effective torus over \(\mathbb C\). Fix an invariant real metric to identify weights and vectors. In the application \(\Phi\) is the character in [Rogers's formula](https://arxiv.org/abs/1701.01538) and the trace identification is restored for comparisons. Assume generic finiteness. Let \(S\) be an elementary abelian 2-subgroup of the Weyl group, with fixed space a line spanned by a real vector \(a\). Use the **entire fixed subgroup** \(T^S\), including disconnected components.
+
+Suppose a point \(t_*\in T^S\) has the following properties.
+
+1. Its image \(h_*\ne0\) is necessarily on the fixed axis. The one-dimensional restriction \(F|_{T^S}\) has simple ramification there.
+2. The transverse log Hessian of \(\Phi\) is invertible at \(t_*\).
+3. No other point of \(T^S\) mapping to \(h_*\) has vanishing derivative along \(a\).
+
+**Theorem.** The local image of the fold lies on a nonconical irreducible branch \(B\). The number of geometric critical inverses over the general point of \(B\), counting all components dominating \(B\), is odd. For this statement suppose the relevant critical inverses are isolated generically there and use their distinct points. If their generic ramification consists of ordinary folds and there is no divisorial escape there, the meridian acts by an odd permutation. In particular alternating containment then gives the symmetric group.
+
+**Compact variant.** Suppose \(\Phi\) is a self-dual character with real coefficients. For \(t_*\) on the compact torus condition 3 need only hold on **compact** points of \(T^S\). This is decisive for [all strictly dominant E8 weights](E8_REGULAR_SYMMETRIC.md).
+
+We state this version on the actual points of an unpaired effective cover. Counting upstairs modulo two destroys the information when an involution pairs all critical points. For a quotient by a pairing one must also control limits fixed only up to that involution. See the [independent proof and extensions](WEYL_PARITY_AUDIT.md). These tests detect an odd number of exchanges. They do not prove that exactly one exchange occurs.
+
+## Proof by successive specialization of finite fields
+
+The differential preserves the splitting into the invariant line and its orthogonal complement. Hypotheses 1 and 2 give corank one with nonzero quadratic acceleration in the cokernel along the kernel. Eliminate the transverse coordinates by the inverse function theorem. This gives an ordinary fold and a smooth local branch sheet with normal \(a\), over which the local critical locus is an isomorphism. Even if the algebraic branch has several local sheets, we work along this specified one. The sheet is \(S\)-stable, and \(a\cdot h_*\ne0\) excludes a cone. Its Zariski closure is \(B\). At generic critical inverses mapping dominantly to this branch the limiting conormal kills the differential, by separability and corank one generically (rank at least the branch dimension). The one-dimensional limit normal along our smooth germ is indeed the line of \(a\).
+
+Choose local parameters \(u_1,\ldots,u_{r-1}\) on this branch sheet by transverse projection about \(h_*\) in simultaneous eigenvectors of \(S\). Each parameter transforms by a sign. The function field of \(B\) embeds into the iterated Laurent field
+\[
+             L=\mathbb C((u_1))\cdots((u_{r-1}))
+\]
+by expansion in the germ. The group acts on this field. In the compact variant include the involution \(t\mapsto1/\bar t\), carrying \(h\) to \(-\bar h\). It preserves the specified germ by uniqueness of the local fold and the choice of compact point. Take parameters real for this involution by a factor of \(i\), so it acts by coefficient conjugation. The enlarged group is still a 2-group.
+
+Over \(L\) the generic critical points give a finite étale algebra, using reduced generic points. Decompose it into fields. The 2-group permutes these factors, acting semilinearly, and all nonfixed orbits contribute even total dimension. In each invariant factor take the unique extension of the last-variable discrete valuation. Its residue is a finite extension of the shorter Laurent field. The same symmetry acts there. Continue through the list. At every step the vector \(w\) of orders of the torus characters is fixed by \(S\), since these complete discrete valuation fields have unique valuation extension. Units can be reduced and the next step used, as follows.
+
+At the first putative nonzero order vector all target coordinates are finite, specializing finally to \(h_*\). Pair the residue target with \(w\). The result must be zero. Indeed along a transverse parameter the log derivative of \(\Phi\) is the pairing of \(F\) with the vector of logarithmic velocities. Each velocity is regular with constant term its order. The derivative of a Laurent series by this log parameter has zero constant term. Equicharacteristic zero permits a coefficient field and parameter here, or one can extend the residue field and use Puiseux series. This argument applies again after any number of unit reductions since \(F\) is Laurent and identities survive. Reducing the pairing finally gives \(w\cdot h_*=0\). But \(w\) is on the fixed line, so \(w=0\). Thus every coordinate is a unit at every step. This argument excludes only escape that could contribute to the parity count.
+
+The final complex point of any invariant field factor therefore lies on \(T^S\), over \(h_*\), and in the compact variant is fixed by compact conjugation. It kills the limiting conormal. Symmetry of the logarithmic Hessian makes this precisely vanishing of the differential along \(a\). By condition 3 it is \(t_*\).
+
+Exactly one geometric solution in the contributing factors can have that full specialization. To see uniqueness use the equations for the local critical inverse, namely the transverse target coordinates and the zero Jacobian. Their Jacobian in the source is nonsingular at \(t_*\) by the simple fold. Take two putative solutions in a common finite extension, first comparing their final reductions. Uniqueness of lifting from that reduction follows by the nonsingular Jacobian at that step (subtract the equations and invert the matrix of divided differences). Then move back one valuation at a time. Each intervening Jacobian remains a unit because its final reduction is nonsingular. All embeddings of any fixed field factor have the same final reduction since the extensions of the valuation tower are unique and the final residue field is \(\mathbb C\). Conversely the local critical inverse exists in the germ, hence already defines a point over \(L\), fixed by the action on factors. Its closure contributes a dominating critical component. There is consequently just one fixed field factor, of degree one. This proves oddness.
+
+For the irreducible characters in question, affine divisorial escape is conical by the same logarithmic residue identity on a place over a general divisor. In applications one must still establish the ramification and permutation lower bounds. For regular E8 these come from [the determinant proof](ADE_REGULAR_DETERMINANT.md) and [alternating theorem](REGULAR_ALTERNATING_THEOREM.md). The method gains leverage by specializing an entire algebraic branch to a chosen smooth **germ**, even when a fiber over the chosen point has additional components. It never assumes that a special fiber counts the general one with no corrections.

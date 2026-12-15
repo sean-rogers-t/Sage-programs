@@ -1,0 +1,39 @@
+# Independent audit of the \(F_4\) and two-factor \(E_6,E_7\) fiber calculations
+
+The [\(F_4\) classification](F4_ADJOINT_FIBER_DIMENSIONS.md) and [two-factor \(E_6,E_7\) classification](E6_E7_TWO_FACTOR_EXCESS.md) withstand the following checks. In particular the \(E_7/A_3+A_1\) rank-drop sheet cannot provide a second family over a generic target. The arguments here use larger full-rank branching or a distinct conormal derivative calculation. The actual regular-quotient transfer and generic scheme smoothness remain earlier project inputs.
+
+## \(F_4\): a single regular witness and the \(B_2\) zero locus
+
+For the full-rank long and short \(A_2\) factors the [weight calculation](F4_PURE_A2_EXCESS.md) gives
+\[
+ \chi=xy+ab-2+x(a^2-b)+y(b^2-a).
+\]
+Eliminating \(x,y\) gives \(a^3+b^3-a^2b^2-2\). At \(a=b=3/2\) both first derivatives vanish. The Hessian is \(\left(\begin{smallmatrix}9/2&-9\\-9&9/2\end{smallmatrix}\right)\), of determinant \(-243/4\). The eliminated values \(x=y=-3/4\) also give a regular \(SL_3\) conjugacy class. Indeed the cubic for equal fundamental traces \(d\) factors as \((T-1)(T^2+(1-d)T+1)\), with repeated roots only at \(d=3,-1\). Thus the full torus Hessian is nonsingular and the [regular Morse criterion](ADJOINT_NONEMPTINESS_CRITICAL_VALUES.md) proves generic occurrence for any Levi contained in the full-rank subsystem. This includes both pure \(A_2\)'s, every singleton, and the two different mixed three-node Levis. For \(124\), the long \(A_2\) is \(12\) and root 4 belongs to its orthogonal short \(A_2\); for \(134\), the short \(A_2\) is \(34\) and root 1 belongs to its orthogonal long \(A_2\). For the mixed orthogonal pairs, the \(A_2\) Weyl groups on \(12\) and \(34\) carry the orthogonal pair \(14\) to \(24\) and \(13\). Their all-component upper bounds follow separately from the full previous cubic equations. For each singleton a single quadratic with generically nonzero leading coefficient already bounds the incidence by the central rank: even a free variable over the leading-coefficient divisor adds at most one dimension.
+
+For \(B_2\) (nodes \(23\)), write the residual as \(\Psi+xP\), where \(P=U+U^{-1}+V+V^{-1}-1\). In original coordinates \(U=t_0t_1^2,V=t_0\) the scalar after completing the \(y\) square is invariant under \(t_1\mapsto-t_1\): the \(y\)-linear term changes sign and the independent scalar remains invariant. Hence it descends; the following argument works even by lifting to the cover. At \(U=1,V=\omega\), with \(\omega\) a primitive cube root, \(P=0\) and \(DP=(0,\omega-\omega^{-1})\). The curve is smooth there. Choose its tangent with \(d\log U=1,d\log V=0\). Along that tangent the derivative of \(DP\) is \((2,0)\). Thus the coefficient of \(x\) in the target Jacobian determinant of \(D\Psi+xDP\) is \(\pm2(\omega-\omega^{-1})\), nonzero. This proves dominance regardless of the linear and constant coefficients in the scalar. The entire incidence over \(P=0\) is a line bundle of dimension two. Even its rank-one-image subloci cannot add a positive-dimensional generic target component. Finally \(123,234\) have a derived coordinate with constant derivative \(1,-1\), respectively, in the full character. This confirms emptiness over every exact target.
+
+## \(E_6,E_7\): source correlations and boundary images
+
+For \(E_6/A_3+A_1\) restrict the \(A_5+A_1\) character \(x_1x_5+s^2+s x_3-2\) along the defining \(SL_6\) decomposition \(zV_4+z^{-2}V_2\), keeping the outer \(SL_2\) on its torus with trace \(s\). Let \(h\) be the remaining \(SL_2\) trace and \(m\) the exterior-square trace of \(V_4\). Completing the endpoint product leaves exactly
+\[
+  s h(m-z^6-z^{-6})-2.
+\]
+The shift in \(m\) is defined on the whole cover. Once shifted, every \(z\)-derivative vanishes on the relative critical scheme. This directly corroborates the empty generic entry. For \(E_6/A_4+A_1\) use \(zV_5+z^{-5}\) on the same \(SL_6\) and promote the outer \(SL_2\) trace to a derived variable \(s\). The \(x_3\) term is \(z^3\chi_{\wedge^3 V_5}+z^{-3}\chi_{\wedge^2V_5}\). Its two independent variables force \(s=0\), leaving central moment zero.
+
+For \(E_7\), use its full-rank \(A_3+A_3+A_1\) realization with character
+\[
+ x\bar x+X Z + mP+s^2+s(xX+\bar x Z)-3 ,
+\]
+up to exchanging duals. At zero on all seven fundamental coordinates the Hessian is a direct sum of three invertible paired blocks and a nonzero square. Both \(SL_4\)'s and the \(SL_2\) are regular there. This proves generic occurrence for the two \(A_3+A_1\) embeddings and the \(A_3+A_2\) embedding without any assumptions on independence of auxiliary central trace variables. The smaller Levi is obtained inside the second \(SL_4\) or in the displayed \(SL_2\); the respective perpendicular root systems separate the two \(A_3+A_1\) orbits.
+
+Eliminate \(x,\bar x\). The residual is \(mP+(1-s^2)XZ+s^2-3\). When the second derived factor is an \(SL_2\) inside the second \(SL_4\), split its defining four-space into \(tV_2\) and two singleton eigenvalues \(r_1,r_2\) with \(t^2r_1r_2=1\). Setting \(A=T(tr_1), B=T(t^2)\), with \(T(a)=a+a^{-1}\), gives \(P=Ah+B,\ XZ=h^2+ABh+A^2\). Those are independent trace parameters up to finite torus isogeny: \(tr_1\) and \(t^2\) are independent monomials on the two-dimensional cover. The remaining trace \(s\) is on a separate factor. Thus \(A=B=0\) imposes codimension two, and \(1-s^2=0\) imposes a third condition wherever needed. With the nonzero generic multiplier and the bounds on free variables this excludes positive excess as claimed.
+
+If the second derived factor is instead the full auxiliary \(SL_2\), the complementary \(SL_4\) variables \(X,P,Z\) are central traces. Its finite quotient gives independent polynomial coordinates. The derived equations are \(P=0,\quad 2s(1-XZ)=0\). Along \(P=0,\ XZ=1\) one has \(X\ne0\), and the eigenvalue polynomial factors exactly as
+\[
+ (T-X)(T^3-X^{-1}).
+\]
+Its torus inverse image lies in finitely many translates of one-parameter subtori, by permuting \(X,r,r\omega,r\omega^2\), where \(r^3=X^{-1}\). On each such curve both \(dP\) and \(d(XZ)\) annihilate the fixed logarithmic tangent. The full central covector is \(mDP+(1-s^2)D(XZ)\), so its image lies in a finite union of proper planes, regardless of how \(m,s\) vary. This includes intersection points between those tori by restricting the differential along either branch. No scalar derivative has been discarded. For \(A_3+A_2\), the multiplier equation has a unit coefficient on one of the \(SL_3\) traces. The remaining scalar quadratic has nonzero generic coefficient. Even an entire free variable at its zero divisor cannot make an incidence of dimension greater than the central rank.
+
+For the two \(E_7/A_4\) rows, use \(A_5+A_2\), with character \(x_1x_5+uv+x_2u+x_4v-2\), up to dual conventions. After splitting the defining six-space as \(zV_5+z^{-5}\), the independent \(\wedge^2V_5,\wedge^3 V_5\) variables force \(u=v=0\). Completing the remaining endpoints then leaves scalar \(-2\) on that locus. If the second factor is the whole \(SL_3\) this gives zero central moment. If it is an \(SL_2\), the two equations on \(u,v\) force a finite set in its torus parameter and \(SL_2\) trace. The independent \(z\)-direction has zero central moment throughout. For \(E_7/A_5+A_1\), the other note's calculation imposes \(z^6=1\) scheme-theoretically, fixes the \(SL_2\) trace, and then determines \(x_2,x_4\) uniquely because \(-6z^{-2}\) is a unit. The only free coordinate is \(x_3\), absent from the full character. Thus both realization and exhaustion of the one-dimensional quotient are verified.
+
+These checks found no gap in the quoted dimensions. As elsewhere, group scheme transfer uses the smooth regular quotient on the centralizer-exact target open and finite central étale descent. Dominance of any one Morse component alone was never used to infer purity of all components.

@@ -1,0 +1,369 @@
+# E7 Weyl markings along general Lie paths
+
+**Theorem (project deduction).** Use the split number-field
+setting, smooth base curve \(Y\), effective pole divisor \(A\)
+of degree \(m>0\) with \(|A|\) base-point-free and general
+Lie path of the [specialization theorem](E7_ALL_SPECIALIZATION.md).
+For any proper subgroup \(H\) of \(W=W(E_7)\), take the
+smooth complete coset curve \(f:X\to Y\) for the marking.
+Only finitely many points \(x\in X\) satisfy
+\[
+                k(x)=k(f(x)),\qquad [k(x):k]<30m .
+\]
+This applies after any fixed finite extension of the constants.
+It controls a possible loss of the marking itself. Correlations
+of the marking with other extensions are treated separately
+in the specialization theorem.
+
+We use the [minuscule line theorem](E7_ALL_MINUSCULE_PATHS.md)
+for one parabolic normalizer. The remaining cases use root
+systems and a second invariant interpolation for \(A_7\).
+The [finite checks](tools/check_e7_all_marking_paths.py)
+use no database of subgroups.
+
+```sh
+python -B tools/check_e7_all_marking_paths.py
+```
+
+## 1. Reduction and the differential test
+
+Passing from \(H\) to a larger proper subgroup preserves
+the residue-field equality on the intermediate curve and
+fibers of this passage are finite. We can assume \(H\)
+maximal. General paths have full geometric marking group.
+At the \(126m\) simple discriminant crossings inertia is a
+root reflection and the marked Cartan path after the double
+base change crosses a single root wall transversely. At the
+poles it has regular semisimple leading direction and no
+marking ramification. We use these transversality assertions
+from the path theorem throughout.
+
+If \(H\) contains no root reflection, all these involutions
+are fixed-point-free on \(W/H\). Thus the ramification degree
+divided by \(\deg f\) is \(63m\). The strict finiteness
+criterion of Song–Tucker–Vojta, stated with the ramification
+normalization in [Faber et al., Theorem 4.3 and Remark 4.4](https://websites.umich.edu/~zieve/papers/preimage.pdf#page=11),
+applies for \(d<63m/2\).
+
+Otherwise write \(\Psi\) for the root subsystem of all
+reflections in \(H\). It is stable under \(H\). Let
+\(\Phi_\Psi,\Phi\) be the products of chosen positive
+roots in \(\Psi,E_7\), evaluated on the Cartan marking.
+Put \(s=|\Psi^+|\). The ratio \(\Phi_\Psi/\Phi\)
+transforms by a sign character of \(H/W(\Psi)\), since
+the signs agree on reflections in \(\Psi\). Find a nonzero
+homogeneous polynomial \(b\) of degree \(l\) with that same
+character. Then
+\[
+           U=b\Phi_\Psi/\Phi,\qquad M=63-s-l
+\]
+gives an inclusion \(U f^*:f^*\omega_Y(MA)\to\omega_X\).
+Indeed a simple pole on the marked curve over a transverse
+discriminant crossing is canceled by the differential of
+the local double cover. Regularity descends since a pole
+of a differential persists on pullback. The pole-direction
+estimate follows by homogeneity. Nonvanishing is preserved
+because a path value at one ordinary parameter is general.
+
+If \(q\) is a homogeneous \(H\)-invariant polynomial of
+degree \(c\) that is not \(W\)-invariant, it gives a function
+of pole divisor bounded by \(cf^*A\), outside the geometric
+base field by the same general-value argument and full
+marking group. We can use the [two-prime interpolation](E7_ALL_SPECIALIZATION.md),
+§3, whenever \(M>2c\). With twists \(M,M-c,M-2c\)
+it proves finiteness for
+\[
+                             d<(M-c)m .                       \tag{1}
+\]
+Indeed the two inequalities are \(2d<(2M-2c)m\) and
+\(cm+2d-Mm<d\). For \(A_7\) we extend this test in §§4–5.
+
+## 2. Proper spans
+
+Suppose \(\Psi\) spans a nonzero proper space \(L\) in the
+real reflection representation. Its stabilizer is proper
+by irreducibility and contains \(H\), hence equals \(H\).
+Every root in \(L\) and every root perpendicular to it
+would give a reflection in \(H\). Consequently \(\Psi\)
+is the entire root system in \(L\) and **no** perpendicular
+root exists. This makes \(\Psi\) parabolic. Indeed it
+consists of the roots vanishing on a general point of
+\(L^\perp\). Move that point to the closed dominant chamber
+to see the simple subdiagram.
+
+The following are all possibilities for rank and number of
+positive roots. The multiplicities count standard subdiagrams,
+without identifying conjugates. The checker generates all 126
+roots and tests perpendicularity to each chosen simple subset.
+
+| Rank | Positive roots | Counts in this order |
+|---|---|---|
+| 5 | 6, 7, 11 | 1, 3, 5 |
+| 6 | 10, 13, 16, 21, 36 | 1, 1, 1, 2, 1 |
+
+The case of 36 is on nodes 1 through 6, the orthogonal of
+\(\omega_7\). Thus \(H\) is the minuscule line stabilizer,
+handled by the cited theorem. For the others we can take
+\(q\) to be the squared norm of projection to \(L^\perp\).
+It is not invariant under \(W\), since its kernel \(L\)
+is not stable.
+
+The group \(H/W(\Psi)\) acts faithfully on \(L^\perp\).
+The pointwise stabilizer fixes a general point there, whose
+Weyl stabilizer is generated by its wall reflections. This
+gives exactly \(W(\Psi)\), as also seen by moving the point
+to the dominant chamber. The perpendicular space has a
+rational lattice preserved by this group. In dimension one
+the order is at most two. In dimension two it is at most
+12, since the rotation subgroup is cyclic of order at most
+six by the integral trace \(2\cos\theta\). A sign character
+of a finite group acting faithfully is realized by a
+polynomial of degree at most its order minus one. Interpolate
+on a free orbit by a product of affine linear factors
+separating one point from all the others, project onto the
+character, and keep a nonzero homogeneous component. All
+steps work in the split field. This gives \(M\ge41\)
+by the table, sufficient in (1).
+
+## 3. Full rank
+
+The root lattice of \(\Psi\) has determinant twice a square
+by its index in the E7 root lattice. Here is the full list
+of proper rank-seven simply laced diagrams passing this
+necessary test, obtained by all partitions into A, D, E
+types with determinants \(r+1,4,3\) for \(A_r,D_r,E_6\).
+In particular \(D_4+A_3,D_5+A_1^2,A_4+A_3\) have
+determinants \(16,16,20\) and do not pass.
+
+| Type | Determinant | Positive roots |
+|---|---:|---:|
+| \(A_1^7\) | 128 | 7 |
+| \(A_1^3+A_2^2\) | 72 | 9 |
+| \(A_1^3+D_4\) | 32 | 15 |
+| \(A_1+A_3^2\) | 32 | 13 |
+| \(A_1+D_6\) | 8 | 31 |
+| \(A_2+A_5\) | 18 | 18 |
+| \(A_7\) | 8 | 28 |
+
+We need not assume every row embeds. In full rank the
+character to compensate is the parity of the permutation
+of the simple roots, after composing with \(W(\Psi)\)
+to preserve a chamber of \(\Psi\). Indeed the chosen positive
+product in the numerator is fixed then, and the determinant
+of the action gives the other sign. In each reducible type
+except \(A_1^7\), the squared norm of projection to the
+sum of components of one type gives \(c=2\) in (1).
+
+* A unique \(A_1\) implies preservation of a root line.
+  Its full stabilizer is \(W(A_1)\times W(D_6)\). Indeed
+  the perpendicular system has type \(D_6\) and the
+  stabilizer of the oriented root is its Weyl group.
+  Apply (1) to this larger subgroup with \(l=0\),
+  \(M=32\).
+* For \(A_2+A_5\) and \(A_1^3+A_2^2\) compensate
+  diagram reversal on each \(A_2\) by its cubic power sum
+  in trace-zero coordinates. Reversing \(A_5\) is even,
+  and interchanging two \(A_2\)'s is even. Compensate
+  permutation of three \(A_1\)'s by the Vandermonde in
+  the three squared coordinates. Thus \(l\le12\), and
+  (1) suffices.
+* On \(A_1^7\) the diagram permutations are even.
+  To see this let \(B\) be the quotient of the E7 lattice
+  by the subsystem lattice. It has order eight and embeds
+  in the discriminant space \(\mathbb F_2^7\). Its nonzero
+  words have weight four, since each half-root contributes
+  \(1/2\) to the norm modulo two and E7 is even. In a
+  three-row generator matrix the columns are the seven
+  distinct nonzero binary vectors. Indeed each nontrivial
+  linear combination has weight four, so adjoining one zero
+  column makes every such combination balanced, which forces
+  the uniform distribution by character orthogonality.
+  A preserving permutation therefore comes from
+  \(\mathrm{GL}_3(2)\). Its transvections swap two pairs
+  and generate that group by row operations. Take \(l=0\).
+  As \(q\) take the sum of fourth powers of axial components
+  in equally normalized coordinates. A Weyl translate of
+  one root to a nonaxial root changes this value by strict
+  inequality between the fourth-power sum and squared
+  second-power sum. Thus \(c=4\) works.
+* On \(A_1^3+D_4\), \(B\) has order four. The \(D_4\)
+  discriminant space has three nonzero elements represented
+  by the vector and two spin weights, all of norm one.
+  This follows at once from the even-sum lattice in four
+  coordinates. Diagram permutations permute those three
+  elements as the outer nodes. An isotropic nonzero class
+  for the full subsystem must pair a weight-two word on
+  \(A_1^3\) with a nonzero \(D_4\) class. Thus \(B\)
+  identifies the three weight-two words with the three
+  nonzero classes. The diagram permutations on both sides
+  have equal parity. Again \(l=0\).
+
+This leaves \(A_7\).
+
+## 4. An \(A_7\) quartic on the marking
+
+The normalizer is \(S_8\times\{1,-1\}\) on trace-zero
+letters, since diagram reversal is realized by negation
+composed with a permutation. It is proper, so we may
+take it as \(H\). Write \(p_j=\sum_i x_i^j\). Use
+\[
+            U=p_3\Phi_\Psi/\Phi,\qquad q=p_4 .
+\]
+The central negation is odd on the ratio of products and
+on \(p_3\), so \(M=32\). The quartic is not \(W\)-invariant.
+In these coordinates roots outside \(A_7\) are half-signs,
+with fourth-power sum \(1/2\), whereas differences have
+sum 2. Indeed coordinate differences of an E7 root are
+integral by pairing with \(A_7\). If its spread is two,
+norm two forces a difference root. Otherwise the two
+levels differ by one, and norm two and trace zero force
+four letters of each sign. On the general path \(q\)
+has degree greater than two over the base field. Otherwise
+its stabilizer would be all of \(W\) or an index-two
+subgroup containing a reflection, both impossible by
+conjugacy and generation by reflections.
+
+Suppose infinitely many same-field prime divisors \(D\)
+have degree \(d<30m\). By (1) we can suppose
+\(28m\le d<30m\). Use the setup of the
+[minuscule line proof](E7_ALL_MINUSCULE_PATHS.md), §2.
+No \(|D|\) moves since \(d<32m\) and the differential
+inclusion separates the canonical evaluations there, on
+discarding finitely many bad values. By Mordell–Lang as
+in [the interpolation lemma](E6_ALL_INTERPOLATION.md), §2,
+keep infinitely many primes with pairwise disjoint
+projections and with \(|D+E|\) moving for each pair. Denote
+the projected divisors by \(D',E'\). A canonical dependence
+on \(D+E\) over \(k\) has all coefficients nonzero by
+conjugacy and independence on each individual prime.
+
+Here are the precise pole bounds for the quartic, since its
+degree changes the recurrence estimates. On \(S=D'+E'\)
+use the same dependence with \(Uq^j\). Residue duality gives
+\[
+     P_j\in H^0(Y,\mathcal O(S-(32-4j)A)),\qquad 0\le j\le7,
+\]
+with simple-pole coefficients \(c_y q(x_y)^j\),
+\(c_y\ne0\) independent of \(j\). All are unique since
+\(32-4j>0\). In the Hankel matrix \(P_{i+j}\) the leading
+coefficients at every point of \(S\) have rank one.
+Thus a minor of size \(r\) with sum \(u\) of the row
+and column indices belongs to
+\(H^0(Y,\mathcal O(S-(32r-4u)A))\), by cancellation of
+all but simple poles. Three-row minors using these entries
+vanish for \(u\le9\). Put \(K=P_0P_2-P_1^2\).
+
+When \(K=0\), put \(r=P_1/P_0\). Successively use rows
+\(0,1,2\) and columns \(0,j-2,j-1\) for \(j=3,4\).
+The determinant is \(-P_0(P_j-r^jP_0)^2\), so \(P_4=r^4P_0\).
+The pole excess of \(r\) beyond \(4A\) has degree at most
+\((2d-32m)/4\). For fixed \(D\), two such interpolants
+agree on \(D'\), and their difference has pole degree at
+most \(d-12m\). Thus only finitely many \(E\) give this
+case, since \(q\) is not in the base field.
+
+For \(K\ne0\) set
+\[
+      R=(P_0P_3-P_1P_2)/K,\qquad L=(P_2^2-P_1P_3)/K .
+\]
+The identities \(P_{j+2}=RP_{j+1}+LP_j\) follow for
+\(0\le j\le5\) by definition and then by the minors on
+rows \(0,1,j\) and columns \(0,1,2\). Hence
+\[
+   (P_5P_7-P_6^2)/K=(-L)^5,\qquad
+   (P_0P_7-P_1P_6)/K=R^5+4R^3 L+3R L^2 .
+\]
+If \(Z_K\) is the zero divisor of \(K\) as a section
+with divisor allowance \(S-56A\), the right sides have
+poles bounded by \(40A+Z_K\) and \(20A+Z_K\).
+Put \(B=\lfloor Z_K/5\rfloor\). Then
+\[
+            (R)_\infty\le4A+B,\qquad
+            (L)_\infty\le8A+B,\qquad
+            \deg B\le(2d-56m)/5<4m/5 .
+\]
+Indeed for local pole excesses \(x,y\) above \(4A,8A\)
+the first bound gives \(5y\le\operatorname{ord} Z_K\).
+If \(2x>y\), \(R^5\) leads in the second bound, and
+otherwise \(x\le y/2\). The divisor \(B\) defined over
+\(k\) misses \(D',E'\) by degree. Taking residues now
+gives \(q^2-Rq-L=0\) on both primes.
+
+Fix \(D\) and take two different quadratics from the
+infinitely many \(E\), possible by the degree of \(q\).
+Write \(V=R_1-R_2,\ W_0=L_1-L_2\).
+Then \(Vq+W_0=0\) on \(D\). Both differences have pole
+degree at most \(8m+\deg B_1+\deg B_2<d\), so \(V\)
+has no zero on \(D'\) by conjugacy. The function
+\(W_0^2+R_1W_0 V-L_1V^2\) vanishes on \(D'\) and has
+poles bounded by \(16A+3(B_1+B_2)\), of degree less
+than \(21m<d\). Thus \(r_D=-W_0/V\) is a root of the
+first quadratic. The local root bound gives a graph
+through each retained prime with
+\[
+      B_D=((r_D)_\infty-4A)_+\le B_1,\qquad \deg B_D<4m/5 .
+\]
+
+## 5. Interpolating the entire \(A_7\) marking
+
+Choose \(D,E\) with different graphs. This is possible
+because a fixed graph meets the quartic only finitely often.
+Their difference has pole degree below \(6m<d\), so the
+graphs differ everywhere on \(D'\) by conjugacy. Use the
+dependence on \(D+E\) with
+\[
+                U\,(q-f^*r_E)\,F ,
+\]
+where \(F\) is any homogeneous invariant of \(H\) of
+degree \(j\le20\). This kills the coefficients on \(E\).
+The differential tests have divisor allowance
+\((28-j)A-B_E\) in addition to the canonical bundle, of
+positive extra degree. Thus the same duality gives unique
+sections
+\[
+       V_F\in H^0(Y,\mathcal O(D'+B_E-(28-j)A)).
+\]
+The simple-pole coefficients at \(D'\) are nonzero common
+multipliers times the values of \(F\). Let \(Z\) be the
+zero divisor of \(V_1\) as a section, disjoint from \(D'\).
+Then \(\deg Z=d+\deg B_E-28m<14m/5\).
+Consequently \(R_F=V_F/V_1\) interpolates \(F\) with poles
+bounded by \(jA+Z\).
+
+These assignments are linear in each degree by uniqueness.
+They are multiplicative whenever the total degree is at
+most 20. Indeed \(R_FR_G-R_{FG}\) vanishes at \(D'\) and
+has pole degree at most \(20m+2\deg Z<26m<d\). For an E7
+invariant they agree with its prescribed value on \(Y\)
+by the same comparison.
+
+To see why this suffices, the \(A_7\) invariants are
+\(p_2,\ldots,p_8\), by symmetric polynomials and Newton's
+identities. Negation retains the even generators and the
+products in pairs of \(p_3,p_5,p_7\). The interpolant for
+\(p_3^2\) is nonzero at the selected points by generality,
+discarding finitely many parameters. On this chart the
+invariant ring for \(H\) has independent coordinates
+\[
+          p_2,p_4,p_6,p_8,\quad p_3^2,\quad p_5/p_3,p_7/p_3
+\]
+with \(p_3^2\) inverted. Use the interpolants for the first
+five, and \(R_{p_3p_i}/R_{p_3^2}\) for \(i=5,7\). The
+values of all pair products agree with the interpolants,
+since
+\[
+      R_{p_3^2}R_{p_i p_j}=R_{p_3 p_i}R_{p_3 p_j}
+                 \qquad (i,j\in\{5,7\})
+\]
+uses degree at most \(6+14=20\). Hence the assigned point
+satisfies all the prescribed E7 invariant equations. Indeed
+the [basic invariant degrees](E7_ALL_MINUSCULE_PATHS.md), §1,
+are \(2,6,8,10,12,14,18\), so every monomial in each such
+equation can be assembled within the multiplicativity range.
+This gives a rational point on the generic fiber of the
+connected nontrivial marking quotient, impossible. Equivalently,
+a general marked Cartan lift would have an \(H\)-orbit fixed
+by the whole Weyl group.
+
+This proves the strict range \(d<30m\). It does not give
+an effective exceptional set or settle the endpoint.

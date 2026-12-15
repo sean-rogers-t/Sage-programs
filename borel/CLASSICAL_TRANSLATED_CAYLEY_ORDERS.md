@@ -1,0 +1,40 @@
+# Kostant–Michor's translated nilpotent map at every classical semisimple source
+
+Work in characteristic zero with \(G\) simple, simply connected and classical, and the generalized Cayley map attached to its adjoint representation. For a semisimple \(b\in G\), let \(K_b=Z_G(b)^\circ\), \(\mathcal U_b\) its unipotent variety and \(\mathcal N_b\) its Lie nilcone. Kostant–Michor prove that the semisimple part of \(\theta(bw)\) is \(\theta(b)\) for \(w\in\mathcal U_b\). They define \(\Phi_b(w)=\theta(bw)-\theta(b)\) and prove it is an isomorphism if the full differential \(d\theta_b\) is invertible. Their principal unipotent theorem and Corollary 4.7 concern \(b\) central. The existing project already proves a first-derivative isomorphism criterion on centralizer factors and power normal forms in type A, with odd-power analogues for symplectic nilcones. Here the **first surviving order is explicitly determined at every semisimple source** in the classical adjoint representations, and the resulting image is described at singular sources as well. [Kostant–Michor, §§4.6–4.13](https://arxiv.org/pdf/math/0109066) · [Earlier comparison and type A power normal form](CAYLEY_FIBER_ASSESSMENT.md) · [Earlier symplectic normal form](SYMPLECTIC_CENTRALIZER_REALIZATION.md)
+
+## The theorem
+
+Use the defining matrix image of \(b\), with eigenvalue \(\xi\). In A take each eigenspace separately. In B/C/D take one representative of each nonsign reciprocal pair and each signed eigenspace separately. The corresponding Lie nilcones are the general linear nilcones and the signed symplectic or orthogonal nilcones. When determinant-one relations are present, nilpotent matrices already have trace zero. Spin and its matrix image have the same Lie algebra; a unipotent matrix has a unique unipotent lift, and that lift centralizes \(b\) if its projection does. Thus these descriptions use the actual domain of the translated map.
+
+Identify \(\mathcal U_b\) with \(\mathcal N_b\) by the exponential. After an equivariant polynomial automorphism of the source on each factor, \(\Phi_b\) is the product of maps \(X\mapsto c_\xi X^{k_\xi}\), with \(c_\xi\ne0\), or of the explicit constant factors below. A power exceeding all possible nilpotency indices gives the zero map. The order is interpreted for the scalar Laurent function before truncating at the matrix dimension.
+
+* For \(SL_N\), put \(A=\operatorname{tr}b,\ B=\operatorname{tr}b^{-1}\). If \(A=B=0\), the full translated map is constant zero. Otherwise \(k_\xi=1\) if \(B\xi+A/\xi\ne0\), and \(k_\xi=2\) if \(B\xi+A/\xi=0\).
+* In B and D set \(\tau=\operatorname{tr}b\); in C set \(\tau=-\operatorname{tr}b\). For \(x=\xi+\xi^{-1}\), the order is one unless \(\tau x-2x^2+4=0\). At a critical sign \(\xi=\eta=\pm1\) (equivalently \(\tau=2\eta\)), it is three. At a critical nonsign it is two except when \(x^2=-2,\ \tau=4x\), in which case it is three. In particular, a critical point with \(x=0\) is impossible.
+
+Consequently **\(\Phi_b\) is an isomorphism exactly when it has order one on every factor with nontrivial nilcone**, with the all-constant case an isomorphism only on a point. An ambient root direction mixing two distinct \(b\)-eigenspaces can make \(d\theta_b\) singular while leaving this criterion satisfied. For \(SL_3\), take \(b=\operatorname{diag}(u,u,-u)\), \(u^3=-1\). Its image is zero, so the tangent to its positive-dimensional conjugacy orbit is killed by \(d\theta_b\). Yet \(A=u,B=u^{-1}\); the two-dimensional primary summand has first-order coefficient \(2\) in the unnormalized logarithmic coordinate and its translated cone map is an isomorphism. The dependence on the centralizer rather than the ambient tangent is consistent with the earlier scalar criterion.
+
+## Proof and the derivative tests
+
+The two traces in A, or the defining trace in the form-preserving groups, are constant on \(b\mathcal U_b\). Indeed \(w\) preserves the \(b\)-eigenspaces, with all eigenvalues one on each. On the \(\xi\)-primary space write \(w=\exp X\). The output there is
+\[
+  f(\xi e^X)-f(\xi)I,\qquad
+  f(u)=Bu-A/u\quad\text{or}\quad
+  f(u)=(\tau-u-u^{-1})(u-u^{-1})
+\]
+up to the fixed nonzero scalar of the defining form. Write its scalar series as \(c t^k U(t)\), \(U(0)=1\). The transformation \(Y=X\,U(X)^{1/k}\) is polynomial by nilpotence. Its inverse is also polynomial, by inverse formal series truncated to the matrix size. It is equivariant for all changes of basis. At a self-dual sign the scalar series is odd, \(k\) is odd, and \(U\) is even; consequently \(Y\) is again skew-adjoint. On nonsign paired spaces use duality to transport the coordinate from one side of the pair. This proves the factorization as an isomorphism of varieties followed by the indicated matrix powers. Necessity of order one on a nontrivial nilcone also follows from the differential at the cone vertex: higher powers have zero derivative there, whereas the cone of a nonzero semisimple factor has positive tangent dimension there.
+
+With \(D=u\partial_u\), for type A \(Df=B u+A/u\) and \(D^2 f=Bu-A/u\). Both can vanish only if \(A=B=0\). In the other types set \(w=u-u^{-1}\). Then
+\[
+ Df=\tau x-2x^2+4,\qquad
+ D^2f=(\tau-4x)w,\qquad
+ D^3f=(\tau-4x)x-4w^2.
+\]
+At a critical sign the third derivative is \(-12\); at a nonsign with \(D f=D^2 f=0\) it equals 24. This verifies all asserted orders and excludes higher ones. The nonsign cubic occurs for actual sources: take \(G=\operatorname{Spin}_8\) and the lift of a defining matrix with four eigenvalues \(\xi\) and four \(\xi^{-1}\), where \((\xi+\xi^{-1})^2=-2\). Then \(\tau=4x\) and a principal nilpotent on the \(GL_4\) factor has nonzero cube. By contrast, at generic target eigenvalues only the residual signed cubic can persist; the nonzero-block quartic discriminants miss those generic target strata. [Classical matrix formulas](CLASSICAL_ADJOINT_FIBERS.md) · [Generic spectra](SPIN_ADJOINT_BLOCK_COUNTS.md) · [Residual scheme when the semisimple target varies](CLASSICAL_ADJOINT_RESIDUAL_COLLISION.md)
+
+## Nilpotent partitions in the image
+
+For a Jordan block of size \(b=ka+r,\ 0\le r<k\), its \(k\)-th power has \(r\) blocks of size \(a+1\) and \(k-r\) blocks of size \(a\), discarding zeros. Apply this operation to each part of the source partition. The target Jordan types attainable on that factor are precisely the images of the allowable source partitions. In a signed orthogonal space the even parts of the source partition must have even multiplicity. In a signed symplectic space the odd parts must have even multiplicity. The test is literal on general linear and symplectic factors and gives orthogonal Jordan types up to the full orthogonal action; if a type splits into two connected orthogonal orbits, their orientation labels should be retained for questions about a particular orbit. At least one source of each permitted target orientation exists: conjugating by a determinant-reversing isometry commutes with powering and exchanges the two target orbits.
+
+For a fixed source orbit and an attained target orbit the fiber on that orbit is homogeneous under the stabilizer of the target in \(K_b\), with dimension \(\dim Z_{K_b}(H)-\dim Z_{K_b}(X)\). Indeed the map is equivariant, its image on the orbit is the target orbit, and the stabilizer of any source point lies in that of its image. The polynomial source-coordinate change preserves Jordan type and commutes with all stabilizers. This statement is about the orbit strata of the fiber; the power map can give nonreduced fiber schemes. The normal form itself is a variety-level equality of morphisms and hence also identifies their scheme-theoretic fibers by base change. [Orthogonal partition and split-orbit conventions](https://link.springer.com/article/10.1007/s00031-022-09722-y)
+
+An exact computation in the defining eight-dimensional orthogonal matrices verifies the nonzero cubic, including the paired dual block, over the number field cut out by \(u^4+4u^2+1\). [Sage verification](tools/audit_classical_translated_orders.py)

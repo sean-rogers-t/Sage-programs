@@ -1,0 +1,119 @@
+# One critical divisor on both F4 end rays
+
+**Theorem.** In Bourbaki type F4 let \(\lambda=d\omega_i\), \(i=1\) or \(4\), \(d\ge1\) integral. Put \(\Phi=\chi_\lambda,\ F=D\Phi,\ J=\det D^2\Phi\) in logarithmic torus coordinates. Then \(J\) is reduced and irreducible on the torus. There is no kernel lattice to restore. Consequently [the Jacobian block criterion](ESCAPE_JACOBIAN_AND_BLOCKS.md) gives primitivity of the ordered inverse action for the [Springer–Cayley map](https://arxiv.org/abs/math/0109066) by [Rogers's formula](https://arxiv.org/abs/1701.01538).
+
+This project deduction adapts [the E end proof](WALL_DET_END_RAYS.md), using its scalar edge identity, with two changes. The diagram is a chain, so propagation cannot tie two farthest leaves from the active end. We instead retain two free inactive variables. Also one first-layer determinant is reducible. Its components join by smoothing in the next layer. The standard representation inputs are highest-weight theory and the Weyl character formula.
+
+## 1. Joining the pieces of the first layer
+
+Let \(x=t^{-\alpha_i}\). First let \(x\) tend to zero while keeping all three inactive variables free. After removing \(t^{4\lambda}\) and monomials, the leading determinant is \(\det D^2P_*\), where \(P_*\) is the first character layer centered on the inactive torus. Indeed Cauchy–Binet needs the vertex and three independent projected weights to attain minimum total deficit three. The vertex is perpendicular to the inactive system, giving precisely this Hessian up to a nonzero scalar. The first layer consists of the roots with coefficient one at \(i\), each with multiplicity one, by expansion of the Weyl denominator after inactive cancellation. At grade one a nonidentity minimal representative would have to start with \(s_i\), already of shifted cost \(d+1\).
+
+Use torus variables \(z_1,z_2,z_3\) for the three orthogonal vector weights in the inactive system, with \(X_l=z_l+z_l^{-1}\). For C3 these coordinates are on the weight torus covering the root torus. For B3 the \(z_l\) are coordinates of the root torus, and half powers can be used temporarily.
+
+* At \(i=1\) the inactive system is C3 and \(P_*=\prod X_l+\sum X_l\). Its logarithmic Hessian determinant is absolutely irreducible even in the C3 weight torus. Multiply by \((z_1z_2z_3)^3\), obtaining a polynomial of degree 14. Modulo 11 it still has degree 14 and factors as a single irreducible with exponent one over the prime field. It has a smooth rational zero \((1,2,7)\) there. Thus it is absolutely irreducible since a rational smooth point lies on just one geometric component, which would have to be Frobenius-stable. Homogenize and use closedness of the reducible locus by properness of multiplication on products of projective spaces, or reduce any putative factors primitively over a valuation ring. This proves the assertion in characteristic zero. In particular the normalized initial after restoring monomials is reduced irreducible on the inactive root torus.
+* At \(i=4\) the inactive system is B3. Write \(b_l=z_l^{1/2}+z_l^{-1/2}\), so \(P_*=\prod b_l\). In logs of the half-coordinates its Hessian determinant is
+  \[
+                16P_*(X_1+X_2+X_3-2).
+  \]
+  This follows by writing the Hessian divided by \(P_*\) as the diagonal with entries \(4/b_l^2\) plus the outer square of the log gradient of \(P_*\). The factors on the inactive root torus up to monomials are the three \(z_l+1\) and \(K_*=X_1+X_2+X_3-2\). The last is irreducible. Its octahedron has primitive edges and triangular faces, so in any lattice Minkowski splitting every triangle must give all its edges to a single summand. Propagation and connectedness give a point for every other summand.
+
+Here is why the four factors at \(i=4\) belong to a single global factor. Let \(s\) measure radial deficit at node 4, centered so \(t^\lambda=s^{-2d}\). It differs from \(x\) by an angular monomial on a cover. Write
+\[
+       \Phi=s^{-2d}(1+sP_*+s^2 Q_*+O(s^3)).
+\]
+Using \(E_j=e_j(X_1,X_2,X_3)\),
+\[
+ Q_*=
+ \begin{cases}
+ E_1+2 & d=1,\\
+ E_3+E_2+3E_1+5 & d\ge2 .
+ \end{cases}
+\]
+Indeed the grade-two denominator roots give the vector character \(E_1+1\), added to the symmetric square of the spin character. For \(d=1\) subtract also the irreducible Cartan square by the first shifted numerator term. Its character is the symmetric square minus one, as is also seen by expansion or Weyl dimension.
+
+Remove \(s^{-2d}\) in each matrix entry and eliminate the invertible radial entry \((2d)^2+O(s)\). Divide the angular Schur complement by \(s\). It is
+\[
+ H_*+s\left[D^2 Q_*-\left(\frac{2d-1}{2d}\right)^2 DP_*(DP_*)^t\right]+O(s^2),
+ \qquad H_*=D^2P_* .
+\]
+Evaluate at \(X_1=-2,\ X_2=3,\ X_3=1\). Here \(b_1=0\) and \(K_*=0\), with \(b_2 b_3\ne0\). The matrix \(H_*\) has rank two. Its only nonzero entries are the first-row and first-column couplings to the log gradient of \(b_2 b_3\) times \(D_1b_1\). Its kernel is generated by the constant log direction \(n\) with first coordinate zero and \(D_n X_2=5,\ D_n X_3=-3\), since \(b_l^2=X_l+2\). Then \(D_nP_*=0,\ D_n^2 X_2=15,\ D_n^2 X_3=-3\). At \(X_1=-2\) the restriction of \(Q_*\) is \(X_2+X_3\) or \(-(X_2-1)(X_3-1)\), respectively. Hence \(D_n^2 Q_*=12\) or \(36\). The first radial derivative of the normalized determinant at this intersection is therefore nonzero. Two distinct global factors specializing respectively to these vanishing factors are impossible, since their product would have zero derivative there. Permuting the three variables joins all four. The use of half powers is étale locally, and factors can each be normalized by their least radial power before the test.
+
+In either case there is thus one simple global factor \(K\) carrying the entire nonmonomial initial. All other factors have monomial initial here. The inactive Weyl group preserves \(K\) up to units by uniqueness.
+
+## 2. Crossing the active wall
+
+Write \(j\) for the neighbor of \(i\). The remaining two nodes form A2. Use \(u\) as the lowering variable at \(j\) centered perpendicular to A2 by a monomial substitution as in §2 of the E end proof. Keep \(x\) and the A2 torus free. In these coordinates \(t^\lambda=x^{-a}u^{-b}\), with \(a=2d,\ b=3d\) at either end. Write
+\[
+ \Phi=x^{-a}u^{-b}f,\qquad
+ S=1+x+\cdots+x^d,\quad T=S-1,\quad
+ \partial=x\,d/dx,\quad W=S\partial^2S-(\partial S)^2 .
+\]
+Take the A2 vector character on the end attached to \(j\), with letters \(Z_1 Z_2 Z_3=1\), and let \(h_l\) be their complete symmetric polynomial of degree \(l\). Set \(k=2\) at \(i=1\), and \(k=1\) at \(i=4\). The layer expansion, proved just below, is
+\[
+ f=S+uTP+u^2 V+O(u^3),\qquad P=h_k,\qquad
+ V(\zeta)=-\zeta h_{2k}\quad(\zeta^d=1,\ \zeta\ne1).                 \tag{1}
+\]
+Consequently the leading \(u\)-coefficient of \(J\), up to monomials and a nonzero constant, is
+\[
+                         W T^2 \det H,\qquad H=D^2 P
+\]
+in angular A2 logs. Indeed the two radial entries give a block with determinant \(b^2 W\), after removing \(x^{-a}u^{-b}\) per entry, and each angular direction starts at order one with \(T H\), the mixed entries also starting at order one. The angular determinant is nonmonomial, e.g. by Cauchy–Binet using the independent pairs of extremal A2 weights.
+
+After this specialization the only factors depending nontrivially on the A2 torus come from \(\det H\), independent of \(x\). Every such Laurent factor must belong to the \(u\)-initial of \(K\). Indeed perturb the \(u\)-valuation by a sufficiently small positive cost at \(i\), keeping A2 free. This retains the full angular factor since the other factors only involve \(x\). This new valuation refines the first layer. Indeed in the [Newton support formula](WALL_DET_NEWTON.md) adding any positive cost at \(i\) raises every shortest path cost by exactly that amount since \(i\) is the only active node. Hence the support function on the sum of the two valuation vectors is the sum of its values, even on the closed chamber. The exposed face is therefore the intersection of the two faces. Thus all factors other than \(K\) have monomial initial after this perturbation. Reflection at \(i\) preserves the original \(u\)-valuation and fixes A2 pointwise, so the same argument on the other side gives those angular factors to \(s_iK\) as well. This proves \(s_iK=K\) up to units.
+
+For the promised expansion group the Weyl formula by the Levi on \(i\) and A2. The grade-one roots at \(j\) give \((1+x)P\). Grade two gives \(xR\) when \(k=2\), with \(R=h_2(Z_1^{-1},Z_2^{-1},Z_3^{-1})\), and \((1+x+x^2)\bigwedge^2P\) when \(k=1\). These are direct F4 root lists. In both cases the rest of the inverse denominator coefficient in grade two is
+\[
+         (1+x+x^2)\operatorname{Sym}^2P+x\bigwedge^2P .
+\]
+In the Levi numerator only length at most two can occur through grade two since each prefix root of a minimal left coset representative has positive grade, with positive shifted multiplicity. Grade one contributes \(-S_{d+1}P\) from \(s_j\), where \(S_l=1+\cdots+x^l\). For grade two the only possibility is \(s_j s_h\) where \(h\) is the adjacent A2 end and the cost at \(j\) in \(s_j\alpha_h\) is one. This occurs only for \(k=2\). The resulting term is \(S_{d+2}\bigwedge^2P\), using the A2 character identity \(\bigwedge^2 h_2=s_{31}\). Multiplying by the inverse denominator gives \(TP\) in grade one. At \(\zeta\) we have \(S=1,\ S_{d+1}=1+\zeta,\ S_{d+2}=1+\zeta+\zeta^2\). The grade-two product simplifies to (1), using \(\operatorname{Sym}^2 h_2=h_4+R\).
+
+## 3. Excluding any additional factor
+
+Normalize the product \(A\) of all other factors at its highest vertex. As in the [E end proof](WALL_DET_END_RAYS.md), §2, this gives a polynomial in lowering letters with constant term one. Indeed each other factor maximizes at one vertex throughout the open chamber by the first-layer argument. By full Weyl symmetry up to units, its centered product hull is the orbit hull of \(l\omega_i\) with \(l\ge0\) integral. The inactive reflections fix the maximizing vertex and the active edge differences are integral. If nonconstant, the polynomial therefore has an edge restriction \(A_0(x)\) of positive degree. It is the whole \(u\)-initial since this orbit hull has just the active edge on the indicated wall face (the A2 reflections fix it). Its roots must divide \(WT^2\). The coefficient \(A_1\) of \(u\) is Laurent on the angular torus. When \(k=1\) it is a scalar polynomial in \(x\) times \(P\), since the possible weights are below the vector weight in its root coset and A2 symmetry holds. Indeed after centering, Weyl scalars are trivial by \(J(1)\ne0\). For \(k=2\) we need only Laurent regularity.
+
+Write \(G=DP\), using angular logs. First consider a nonzero root of \(W\). By §4 of the E end proof it is simple and disjoint from \(ST=0\). The identity (5) there applies literally by (1), since \(b=2a-d\) and \(b\ge5d/3\). The relevant scalar is
+\[
+       \Delta=p-a+b\,\partial\log(T/S),\qquad p=\partial\log S.
+\]
+Here it is always nonzero. Indeed take \(n=d+1,\ v=S/n\). Then \(W=0\) gives \(v^2=x^d\) directly by differentiating \((1-x^n)/(1-x)\). In particular \(v\ne\pm1\) since the root is off the unit circle. Substituting \(x^n=xv^2\) gives
+\[
+ p=\frac{nv-1}{v+1},\qquad
+ \partial\log(T/S)=\frac p{nv-1}=\frac1{v+1},\qquad
+ \Delta=(d+2-3d)\left(\frac12-\frac1{v+1}\right).
+\]
+There are no nonzero roots of \(W\) when \(d=1\). Thus an edge root of \(A_0\) there would require
+\[
+                            G^t H^{-1}G
+\]
+to be Laurent on the angular torus. Indeed the slope of the edge root in \(u\) is Laurent by the simple-root formula for \(A\). In (5) the displayed expression occurs with nonzero constant coefficient, and all remaining terms are Laurent. This condition fails in both cases. Specialize \(Z_1=Z_2=t,\ Z_3=t^{-2}\), \(y=t^{-3}\). The direction \(m=(1,1,-2)\) is orthogonal for \(H\) to \(n=(1,-1,0)\) and is the gradient direction. Up to the common monomial \(t^k\) the expression is
+\[
+    \frac{(2-2y)^2}{2+4y}\quad(k=1),\qquad
+    \frac{(6-2y-4y^2)^2}{12+2y+16y^2}\quad(k=2).
+\]
+Each has a pole at a finite nonzero point. The Hessian is generically invertible on this specialization by positivity at \(t=1\).
+
+Finally take a nonzero root \(\zeta\) of \(T\). By §5 of the E end proof, including its argument comparing the two local orders, an edge root of multiplicity \(l'>0\) of \(A_0\) forces a degree-\(l'\) monic factor of
+\[
+             \det(h H -D^2 h_{2k}+c GG^t),\qquad c=d/(d+2).
+\]
+Its coefficients must be Laurent and its root sum must be a multiple of \(P\) for \(k=1\). Indeed these conclusions use only (1) and the properties of \(A_0,A_1\). The monic factor persists on the same specialization since \(\det H\) stays generically nonzero. Its selected roots cannot have poles at finite nonzero points by integrality, dividing out \(t^k\) throughout.
+
+For \(k=1\) the parallel root and perpendicular root, in this order, are
+\[
+ \frac{12+2y+16y^2-c(2-2y)^2}{2+4y},\qquad 4+y .
+\]
+The first has a pole since \(15-9c>0\). The second cannot supply the required root sum proportional to \(2+y\).
+
+For \(k=2\) the roots are
+\[
+ \frac{80+4y+12y^2+50y^3+64y^4-c(6-2y-4y^2)^2}{12+2y+16y^2},
+ \qquad
+ \frac{40+20y+8y^2+2y^3}{8+2y}.
+\]
+Both have poles. In the first the numerator remainder modulo the denominator has constant coefficient \((1775-1269c)/16>0\). In the second the numerator at \(-4\) is nonzero. The formulas follow by differentiating \(h_k,h_{2k}\) in the two indicated log directions.
+
+Thus the proposed edge polynomial has no possible roots. This proves reduced irreducibility.
+
+## Checks and scope
+
+Run `sage -python tools/check_wall_fold_f4_end.py` for the [finite checks](tools/check_wall_fold_f4_end.py), including the mod 11 absolute irreducibility input, root lists and edge identities. The [permutation proof](WALL_FOLD_F4_END_SYMMETRIC.md) combines this with logarithmic residues and [oddness](WALL_FOLD_F4_PARITY.md) to obtain full symmetric monodromy, even without determining the degree of restriction to the branch.
