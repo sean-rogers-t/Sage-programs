@@ -120,12 +120,30 @@
     "tools/check_a_strict_alternate_radial_trace.py": "582cdbace9a774cfa68a556f3502a9bbff3a28c259e8d82342d6eced2c583034",
     "tools/check_a_strict_alternate_singular.py": "d0bd8e73c26c783c1f73e6a738112aacb4926af1567b67ecefa41fa5ef15119d",
     "tools/check_a_strict_angular_pins.py": "7513fa2f02c1c5732e15d6675b7c9fb01939684d886ea713cabdd5287aef020e",
+    "tools/check_a_strict_change.py": "55686a990248239a65e95abaf1536cbdc5d16dd1d9fc5537c6a8d3021c363d65",
+    "tools/check_a_strict_change_equal.py": "e0fa27e3f3e326deba3aedf1021cd0fe5a1aea9a7d321c2e571a06d5ef70b7f4",
+    "tools/check_a_strict_change_legendre.py": "6317928b9455a89d7c9066f8a2c6bfe069b9c452636f1a82caf3f4e6353a153a",
+    "tools/check_a_strict_change_means.py": "7638d8d279919ae3b042e427c8f8ea94642569cc3607399650f9a8075c1d8e35",
+    "tools/check_a_strict_change_pin.py": "6995ce1475233a15e62557704415af66017cde5dc2d83c91b32a163d45a67a8d",
     "tools/check_a_strict_contact.py": "64c8ae3b6d5f2c580e062b9fa4048df6cef322c9e078c25d5de4c5bd4a5dec9c",
     "tools/check_a_strict_contact_cycle_factor.py": "a383d437b47f62c6da508d0e8f214e4b2ec66ab8e75c3ead6d58338bb86102f6",
     "tools/check_a_strict_contact_radial.py": "63b0dd83612f2af7791ce9d7c6761f0a89e05a3c96aa45fa0531bfb96faf5b7e",
     "tools/check_a_strict_contact_rankone.py": "f48193b008b5e4c8d22815b0fbaf4b00620b44ca4886632d3ba0318194fe20fa",
     "tools/check_a_strict_contact_stationary.py": "d9d8a8f301d9e73d0a59e847ea9baf2ab2ebe532be072a9ef5f77d6d8866b617",
     "tools/check_a_strict_cycles.py": "bfe8a7ccda9b2d08941ba8eba33b6aaa06b512316002735dac8f9773083848eb",
+    "tools/check_a_strict_deform_anchor.py": "6c39d826613d4ee2addd9788f0cfd3ce0b30ccade3f02bda66a7378b8f443b4b",
+    "tools/check_a_strict_deform_angular.py": "ba5d0594c798a94ffbf4e78fde78d0d490ee1fe3487895026bd80af4b7a9bb72",
+    "tools/check_a_strict_deform_block.py": "f77eeba5efadb7627e706021aaa72134a0fd862bcab0f3bad1d2d016e7af04a9",
+    "tools/check_a_strict_deform_drift.py": "0a3fdcdc1b6e0ebdae0f1226c61274c71191695bf8ab0ddc1c3a42bbca439eb5",
+    "tools/check_a_strict_deform_early.py": "465b375d494f71fb53d2310aac59a0c3c042f3d858d3f6f2063b061811b1c59a",
+    "tools/check_a_strict_deform_grid.py": "990454d7d0bdac233e67254067d2e30be8440b1c10d4c4960f66e0f84c6cd798",
+    "tools/check_a_strict_deform_height.py": "28dd923001ac8b1ee3672847e18c9d587d4919f29e3e2ccd5a80b6b122401035",
+    "tools/check_a_strict_deform_meeting.py": "3fc7d054cf516f34df2f43e3672ce228a9b138f00bb86878b0f8bfaf7dc09553",
+    "tools/check_a_strict_deform_moments.py": "71016fafc0d8e76794d30c306c26ac40e549b6098ea2131190b3917307a89cbd",
+    "tools/check_a_strict_deform_omitted.py": "2e8cb689558bf66035013ea92e2524ca2e71db82d82d903444e0709bca8ff30b",
+    "tools/check_a_strict_deform_pin.py": "e9fe5f1941708646c216338572dfd5e835143c8c764faf5a39bb956b0111c69d",
+    "tools/check_a_strict_deform_review.py": "6719849ef9744ee8fbdaaab348426acdc8906c88c1d4eb840150a8662986416c",
+    "tools/check_a_strict_deform_tie.py": "908cdc2311bf2381cd8f9b3f90568301f09f129a7c8576b5d7d69332b3b777d0",
     "tools/check_a_strict_lift.py": "c2f204e0521a7174cc1b489b57dc3547ea7566d491542d852b5711c86cea3f34",
     "tools/check_a_strict_lift_ends.py": "fe9e41b878f3b8996eab18f5313f6eebd37c6e9890727f744d6d90566b3f21c8",
     "tools/check_a_strict_lift_family.py": "0de831d5d623553b467994fe8c213e8ad93a1a4b7c73cea76efe00833ccc6561",
@@ -144,8 +162,31 @@
     "tools/check_a_strict_pinned_cycles.py": "fa0983aae4a0b91fea258d22a47d000393df600660b520db48f95ea6cd896cd8",
     "tools/check_a_strict_quartic.py": "5d3d98c255633c7b211845622647dcd798d4dee8ac906fd63df0a76db6128e0e",
     "tools/check_a_strict_radial_zeros.py": "b5e1ae56b67f9792c0315b66f8dafdcf422b27822edd401ae1d4c18441b9fe52",
+    "tools/check_a_strict_route_cycles.py": "caa2fc5ee56f699f8a3bb7d6b9a72d3710b4f7af6a1242a2b1e839f8448acbe8",
+    "tools/check_a_strict_route_moment.py": "2a1425bb067ffb2f5fa7b38be3725d8ac4983ee3cd39ad44053f803cebf1a782",
+    "tools/check_a_strict_route_projected.py": "edb30f5a57988b7c553563be1da8d90fac44bd89e28bd59c5fd8144d7be405ed",
+    "tools/check_a_strict_second_singleton.py": "b0bb59601425b9b851fe59675341b4b3927ec7535ef0717b999e125c96b64085",
+    "tools/check_a_strict_second_square.py": "bd4a2aef79d4d58d9d8acce9505d0d0cc51022a65891acc324546c6396051660",
+    "tools/check_a_strict_second_transfer.py": "ca8b8b84967f81f7dad942d4b119c7d500398031c82c6a1ab60d2cb79ca709e7",
     "tools/check_a_strict_selfdual.py": "dd6bae039400850a5a6a3eeae7cc7a62415b3c00feefcc1317217d69d49cdfec",
     "tools/check_a_strict_transverse.py": "630ca4309b310fcc249c8d365e0bd6fbf2e888cc51dbd22c553eca4acfc0ed3a",
+    "tools/check_a_wall_center.py": "7cb5caa65ba6ee9d780a11b3c980d6b69cff325c8a2e10af5c40981f38c42925",
+    "tools/check_a_wall_real.py": "d80cd2f197e4f809f73f0308aa3f1371e579b2aba8157af23bb381486b2a4d4c",
+    "tools/check_a_wall_signs.py": "f7b101fa137ff8633565d41df69ff6e3a3dd46f4555fa31a2cf492db3f9230c4",
+    "tools/check_a_wall_complex.py": "a655666632f84aac97fad26e12b2e263162efe2d9b368f1d74532b23a11d091b",
+    "tools/check_a_wall_exterior.py": "f372c060ed8a7cd5f2fa72869d2695680a148e84179a142a662e9d4f73de2c13",
+    "tools/check_a_wall_five.py": "3ff31cc7acc5c5f85db0057677a2fc02203d138cafef3db521f11202e80087d4",
+    "tools/check_a_wall_interval_width.py": "24dc147e83171838b04c60f174603f7e929d5c2db36d1227fb46546d2b3fdaae",
+    "tools/check_a_wall_jet.py": "4fef3c905f9ca993cefea310897960cc07554307cbbb1ebc75ebcbe5e500da47",
+    "tools/check_a_wall_jet_identity.py": "d16c38ccba42d282b9b392f3c29934e0c5836450875a7f9b4b39d7b23034f7a9",
+    "tools/check_a_wall_odd.py": "900fe99546a1e14eb1321d17550b7a4f00bb380b86d55c98050b58dc25735f5e",
+    "tools/check_a_wall_products.py": "68f03e4c18e8b01919ecf967031161e2070a1ce633033dcc6d13b65d7b74790f",
+    "tools/check_a_wall_quartic.py": "ad5b6646c73327f15acbb20fd31c7aa8f4f1aac998e2ec304885b1d688732d97",
+    "tools/check_a_wall_six.py": "9a8cd2a5457a7e156d2c09b8d13a9e056a8953048b78c7b2383957bfde5c941b",
+    "tools/check_a_wall_size.py": "1b037bfc3d0c93583303be411453f055015419c5376bb75a1730686e3dc56c16",
+    "tools/check_a_wall_size_more.py": "2a80c3a1cb5a799b852ae51b9e38b68a8a67186068384b37bdbd6af7b4532ff6",
+    "tools/check_a_wall_transfer.py": "81dd3393248782c33503176eba074444f3db3b07087ef5f04f342bf85aa42369",
+    "tools/check_a_wall_width.py": "8cb48fecb6cd32b36a88cbcf73bedfff53aae00b8aea21e2a8f78ea98def2b29",
     "tools/check_adjacent_active_single_fold.py": "3cf2cee2c35874e70a8affddfa5ddc7481090c9b15a14a2109e93b9fa5db6616",
     "tools/check_chain_single_fold.py": "b35ec8cf4f380a3fa801d961cafd7306060363a98cc8c5dfa88a95ccb9f9a390",
     "tools/check_adjoint_specialization.py": "83604d9d4a48f9d30f129998b57c02c766e2efae76174dfa00859ab4ee46fa38",
@@ -1362,6 +1403,51 @@
       "command": [
         "sage",
         "-python",
+        "tools/check_a_strict_change.py"
+      ],
+      "exit": 0,
+      "tail": "endpoint multiset pairs through degree 14 compatible 1547 mixed off-line obstruction 5180\nseparating quadratic and nonseparating cubic controls passed\nbalanced label tables 3861 passing finite-pair test 12\nevaluation ranks 0 through 4 [0, 5, 10, 10, 6]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_change_equal.py"
+      ],
+      "exit": 0,
+      "tail": "all ordered pairs, exact nonlinear determinant tests passed\ntriple supports d=4..16, no double plane, low/cross [1235, 14391]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_change_legendre.py"
+      ],
+      "exit": 0,
+      "tail": "onstant radial inverse, Schur and second derivative identities passed\nsix affine denominators, monic critical equation and output divisibility passed\npin trace and the first two drift derivatives, sizes 3..8 passed\n36 harmonic top forms, checked vertical exceptional directions: 12\nSchur error bounds and weighted commutator inequalities: 24120 43152"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_change_means.py"
+      ],
+      "exit": 0,
+      "tail": "ghted commutators, pair terms and skew projection passed\nactual evaluation-column derivatives and reference triangle signs passed\ntriangle ratio and comparison orders below, at and above threshold [788, 118, 370]\nmoment equations, centered eigenvalue and third-cluster compression passed\nshifted transfer trace, determinant and reciprocal rank passed"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_change_pin.py"
+      ],
+      "exit": 0,
+      "tail": "direct exponential determinant derivatives 01, 001, 012, 0123 passed\nall twelve nonreverse two-cycle decompositions and both cuts passed\nweighted harmonic forms degrees 2 through 13, nonzero fourth-order tests 43"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
         "tools/check_a_strict_contact.py"
       ],
       "exit": 0,
@@ -1411,6 +1497,123 @@
       ],
       "exit": 0,
       "tail": "Directed-cycle coefficients and contraction identities passed."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_anchor.py"
+      ],
+      "exit": 0,
+      "tail": "Exact cycle identities: 30\nRadial and weighted order comparisons: (5910, 81900)\nOriented supports and retained cases: ({2: 25, 3: 61, 4: 77, 5: 61}, {2: 20, 3: 44, 4: 492, 5: 1848})"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_angular.py"
+      ],
+      "exit": 0,
+      "tail": "trace matrices verified: 65\nnonzero determinant pair checks: 50\ndeletion coefficients verified: 380\ndrift, nonharmonic and rank-one controls passed"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_block.py"
+      ],
+      "exit": 0,
+      "tail": "Exact height, angular derivative, fourth log and cycle controls passed\nAugmented and tangent order checks [9000, 25000]\nPrimitive block kernels 90"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_drift.py"
+      ],
+      "exit": 0,
+      "tail": "Discriminant, tie, 81 positive graph pairs and 720 acyclic tournaments passed."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_early.py"
+      ],
+      "exit": 0,
+      "tail": "24 directed triangle equations, full fourth derivative, cubic Hessian and block variations passed."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_grid.py"
+      ],
+      "exit": 0,
+      "tail": "PASS: sign count, real and non-total covers, grid supports, budgets, ratios"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_height.py"
+      ],
+      "exit": 0,
+      "tail": "Height bound, 96 exact exchanges and one tied negative control passed."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_meeting.py"
+      ],
+      "exit": 0,
+      "tail": "PASS: 21 gauges and all active quartic coefficients with fixed and moving rank-one factors"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_moments.py"
+      ],
+      "exit": 0,
+      "tail": "PASS: full commutator, diagonal, incoming row and both skew corrections"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_omitted.py"
+      ],
+      "exit": 0,
+      "tail": "PASS: active commutator, translated jets, arrow products, Euler moments and height"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_pin.py"
+      ],
+      "exit": 0,
+      "tail": "PASS: column derivatives, moving singular gauge, weighted ratio jets"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_review.py"
+      ],
+      "exit": 0,
+      "tail": "Pin review passed. Six orientations, 36 graphs, cubic derivatives and sharp-root warning."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_deform_tie.py"
+      ],
+      "exit": 0,
+      "tail": "Discriminants, active and omitted jets, 24 graph products, 33 coherent cyclic orders and scalar identities passed."
     },
     {
       "command": [
@@ -1578,6 +1781,60 @@
       "command": [
         "sage",
         "-python",
+        "tools/check_a_strict_route_cycles.py"
+      ],
+      "exit": 0,
+      "tail": "small-cost partitions: 2232\nlarge-cost partitions: 4494\ndifferent placements: 46224\nendpoint controls passed"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_route_moment.py"
+      ],
+      "exit": 0,
+      "tail": "Checked 8 commutators, 8 pin clusters and 240 ordered mixed triples."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_route_projected.py"
+      ],
+      "exit": 0,
+      "tail": "Binary directional derivatives and Cramer defects through degree 9\n775 threshold checks in units of d\n32660 chord cuts of distinct directed Hamiltonians\n688 active-chord graphs plus both disconnected degree-four controls\n30 Laplacians with two active blocks and an omitted coordinate"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_second_singleton.py"
+      ],
+      "exit": 0,
+      "tail": "Skew and determinant controls, 247 order triples, spectator and trace identities passed"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_second_square.py"
+      ],
+      "exit": 0,
+      "tail": "Stationary-value tensor and gap controls passed"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_strict_second_transfer.py"
+      ],
+      "exit": 0,
+      "tail": "Pin transfer: evaluation columns, skew identity and Laplacian passed"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
         "tools/check_a_strict_selfdual.py"
       ],
       "exit": 0,
@@ -1591,6 +1848,159 @@
       ],
       "exit": 0,
       "tail": "67 two-rate folds, radial drift and anisotropic countermodels passed."
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_center.py"
+      ],
+      "exit": 0,
+      "tail": "ned matrices: symbolic two-letter tests and 8,24,48 high letters\nSlope resonance: f, det H, E, theta = 2816/2187 -18225/10903552 1183/1152 778624/6561\nArrival tests: scalar root and full determinants at 13 scales\nFive two-tail linear pencils verified against complete determinants\nFive later pencils including t=2n-4 checked against full determinants"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_complex.py"
+      ],
+      "exit": 0,
+      "tail": "General odd-pair coefficients at the fourth root verified.\nA4 (0, 2, 2, 0) order 3 violations [3, 4, 5]\nA4 (0, 2, 4, 0) order 3 violations [5, 6, 7]\nA4 (0, 43, 8, 0) order 4 violations [10, 11]\nA4 compressed (0, 43, 8, 0) order 4 violations [11]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_exterior.py"
+      ],
+      "exit": 0,
+      "tail": "Scalar rank identities and univariate Sylvester determinant passed.\nChecked 162 changed confluent minors including common nodes.\nSymbolic Hessian blocks verified in four sizes.\nIndependent interlacing characters by weight counts: [125, 707, 2562, 7227]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_five.py"
+      ],
+      "exit": 0,
+      "tail": "PASS: 54 five-letter charts, 26 two-label Hessians"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_interval_width.py"
+      ],
+      "exit": 0,
+      "tail": ", 2, (1, 1, 1, 3)), (6, 1, 2, (1, 2, 1, 1)), (6, 1, 2, (1, 3, 1, 2)), (6, 1, 2, (2, 1, 2, 2)), (6, 1, 2, (3, 1, 1, 1)), (6, 1, 3, (1, 1, 1)), (6, 1, 3, (1, 4, 1)), (6, 1, 3, (3, 3, 1)), (6, 1, 4, (1, 1)), (6, 1, 4, (4, 1)), (6, 1, 4, (10, 1)), (7, 1, 3, (1, 1, 1, 2)), (7, 1, 3, (2, 1, 2, 1)), (7, 1, 5, (5, 1)), (7, 2, 4, (2, 1)), (7, 3, 3, (1, 1))]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_jet.py"
+      ],
+      "exit": 0,
+      "tail": "Section 5: no bipartite survivor\nSection 7: 64 switched graphs, 7 types\nTrace margin: 2075 positive terms, 32 exact evaluation checks"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_jet_identity.py"
+      ],
+      "exit": 0,
+      "tail": "Section 8: weighted identity on 8 triangle patterns\nVerified all 5880 evaluations for exact polynomial interpolation"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_odd.py"
+      ],
+      "exit": 0,
+      "tail": "order 6 degree 1\n('siblings', (0, 1, 3, 0, 0, 0)) order 10 degree 6\n('delayed', (0, 1, 3, 0, 0, 0)) order 16 degree 3\n('first', (0, 1, 1, 1, 0)) order 7 degree 2\n('final', (0, 1, 1, 1, 0)) order 9 degree 1\n('first', (0, 1, 1, 1, 1, 0)) order 10 degree 3\n('second', (0, 1, 1, 1, 1, 0)) order 14 degree 2\n('final', (0, 1, 1, 1, 1, 0)) order 16 degree 1"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_products.py"
+      ],
+      "exit": 0,
+      "tail": "Product Hessians, one/two exact or finite unique/tied: 100 [5, 15, 33, 47]\nCut inequalities: 56320\nAdjusted alternants, sharp bounds, deeper same-sign contacts: 56 23 40"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_quartic.py"
+      ],
+      "exit": 0,
+      "tail": "s321 on six letters, full quartic scale -24 and both z^2 coefficients verified"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_real.py"
+      ],
+      "exit": 0,
+      "tail": "le critical levels: (0, 2, 1, 2, 0) q, gcd(A) = (2, 1)\nsimple critical levels: (0, 0, 2, 3, 2, 0, 0) q, gcd(A) = (2, 1)\nsimple critical levels: (0, 2, 2, 5, 2, 2, 0) q, gcd(A) = (2, 1)\nsimple critical levels: (2, 2, 2, 0, 0, 0, 0) q, gcd(A) = (2, 1)\nfourth-root obstruction: (n + 1)*(24*n**5 + 166*n**4 + 334*n**3 + 109*n**2 - 207*n - 84)/(3*(n + 2))"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_signs.py"
+      ],
+      "exit": 0,
+      "tail": "Confluence tests: 2044 charts: 60 ordered pairs: 888\nRational-gradient face gcd tests: 47 string degrees: 2 through 32"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_six.py"
+      ],
+      "exit": 0,
+      "tail": "Sextic, exchange, critical Hessians and opposite-plane obstruction verified.\nSix-letter s4321 through order six by interpolation: 420"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_size.py"
+      ],
+      "exit": 0,
+      "tail": " 773), (12, 1000), (13, 1278), (14, 1610), (15, 2001), (16, 2531), (17, 3114), (18, 3828), (19, 4719), (20, 5706), (21, 6884), (22, 8310), (23, 9943)]\nTotal 68882\nAdditional tests [(5, 1, 3, (6, 2), (4, 8), 10000), (5, 2, 2, (2, 2), (3, 8), 6144), (6, 1, 3, (2, 2, 2), (4, 8), 248832), (6, 1, 4, (2, 2), (4, 8), 7776)]\nSchur and angular checks passed"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_size_more.py"
+      ],
+      "exit": 0,
+      "tail": "), [(8, 1), (5, 1), (3, 15), (6, 2)], 117649)\n(7, 3, 3, (1, 1), [(6, 2), (4, 2), (3, 14)], 46080)\nEnhanced counts and final comparisons passed\nTernary eliminations mod 65537 [(1, 1), (1, 2), (1, 3), (1, 4), (2, 1), (2, 2), (3, 1), (3, 2), (3, 3), (4, 1), (5, 1)]\nNode Jacobians passed, total degree 170\nStationary sign counts [(1, 3), (2, 3), (3, 5)]"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_transfer.py"
+      ],
+      "exit": 0,
+      "tail": "vanishing exterior character, rank 2\nm 4 internal first, rank 3\nm 6 internal first, rank 5\nm 4 D 1 cancel at 1 rank 4\nm 4 D 2 cancel at 1 rank 4\nm 6 D 1 cancel at 4 rank 6\nm 6 D 2 cancel at 4 rank 6"
+    },
+    {
+      "command": [
+        "sage",
+        "-python",
+        "tools/check_a_wall_width.py"
+      ],
+      "exit": 0,
+      "tail": "PASS 198842 partition choices and four sharp configurations"
     },
     {
       "command": [

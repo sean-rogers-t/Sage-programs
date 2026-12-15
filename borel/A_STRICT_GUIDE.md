@@ -1,11 +1,14 @@
 # Strict type A Springer–Cayley monodromy
 
-**14 December 2026.** This is a guide to the local proofs.
+**Historical guide, first window on 14 December 2026.** See
+[the completed strict proof](A_STRICT_SECOND_GUIDE.md) for
+the current theorem in every rank. This earlier guide records
+the starting point and the proofs used in that argument.
 The program asks whether, after accounting for the symmetries of
 a representation, the inverse solutions of a Springer–Cayley map
 can be permuted arbitrarily by analytic continuation of a general
 target. The question includes different representations evaluated
-at the **same** target. The all-rank assertion remains open.
+at the **same** target. The all-rank assertion was open at this stage.
 
 ## What has been proved
 
@@ -137,7 +140,7 @@ possible multiplicity.
    moving scale can nevertheless intervene. The quartic bound
    cannot simply be reused.
 
-## Where the arbitrary-label argument stops
+## Where the first arbitrary-label argument stopped
 
 Here is a map of the partial results. In these notes powers
 are orders in a Puiseux parameter. A pin is an approaching

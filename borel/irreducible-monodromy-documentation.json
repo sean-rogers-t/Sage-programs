@@ -189,6 +189,101 @@
       "sha256_lf": "f55c4731b0179e333546ace388eb6e01a312b46025e4d473331230cbd29a8963"
     },
     {
+      "file": "A_STRICT_CHANGE_AUDIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "310a9d7e23a3c6547a94b59157e40181c0f506ff723f0d6771969dadd85978ab"
+    },
+    {
+      "file": "A_STRICT_CHANGE_CENTERED.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "47220b46ab5cf40c91aed7ad53d5ee2351ced545cb2a572374c5e628a2553a66"
+    },
+    {
+      "file": "A_STRICT_CHANGE_CROSS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "af33e7dd9225de83b2bfb766aa4be8f0d6f0c5dccb3f46e481ec09d20cbd7b6b"
+    },
+    {
+      "file": "A_STRICT_CHANGE_EQUAL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "67ac9796637fb3a691eba534511b530cc36361843b5ad54c5d287d43ec9f6c1d"
+    },
+    {
+      "file": "A_STRICT_CHANGE_GAUGE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4e8f1a1471c2db42f0503c6067bd802800ab2b3ebe3f0941a41ec64a383f0019"
+    },
+    {
+      "file": "A_STRICT_CHANGE_GLOBAL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "277c4f848733dfa2ee63a50de16a775595b002d1459faafaa530f30f6f729a78"
+    },
+    {
+      "file": "A_STRICT_CHANGE_INTERFACES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "abcf4dd7d2851d7197dedb69168d0af7beca0dc64a6ac9aa9023b49efb248167"
+    },
+    {
+      "file": "A_STRICT_CHANGE_LEGENDRE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "0a4517deb74038167bd0cf26c14b2405d735769a33e41df537a579d2bfa6a809"
+    },
+    {
+      "file": "A_STRICT_CHANGE_MEANS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4ea7f817cf867417b1c357c9af4420a56f57cc51631b2fb547d733715376c239"
+    },
+    {
+      "file": "A_STRICT_CHANGE_PAIR.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "0630d6c68bb7443d6737c350562e6df49af920c4f76d15973b9df6aa4086070f"
+    },
+    {
+      "file": "A_STRICT_CHANGE_PIN.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "bfc0e435d13a44acf09ba2dce454968eec43d2e53091147b2259e4fc0fb2ec36"
+    },
+    {
+      "file": "A_STRICT_CHANGE_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "5082a0e93826935885eba2dd6562f674e5b29a01d1e451b5e35a40be5f905bb1"
+    },
+    {
+      "file": "A_STRICT_CHANGE_SCALE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d35bea5d1d9a176ee5ea01f3cd3881109172c7e6b86120f4ca6737faaa8f10ee"
+    },
+    {
+      "file": "A_STRICT_CHANGE_SHORT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "bd32373bb918b57fc9048a6a99ae47bcd0efdfe2e5aaaf65f3405692f89ab38d"
+    },
+    {
+      "file": "A_STRICT_CHANGE_TANGENT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "13692e62858f51b03243fbee69dac6126ff0ef201b314fadc66b12cba0905db6"
+    },
+    {
+      "file": "A_STRICT_CHANGE_THRESHOLD.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9bc2d553d584e5abefd9d6e1b942c90e522992a8c7bffaa0274251ea0bb6ade3"
+    },
+    {
+      "file": "A_STRICT_CHANGE_TRANSVERSE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "5e335e40ea270f1b2b8dc253ea4af912317b2d792af450542bc823abfd645727"
+    },
+    {
+      "file": "A_STRICT_CHANGE_TRANSVERSE_CUBIC.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "230aae8e14e3c1df107d8872b710052e0d46081206fadeeb94bb0f6fc46a7cc1"
+    },
+    {
+      "file": "A_STRICT_CHANGE_VELOCITY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c15f6e5a7a2d5b36e9cfcde036a455519fefcf4bed0797562e4d2129c234cf18"
+    },
+    {
       "file": "A_STRICT_CONTACT.md",
       "python_blocks_executed": 0,
       "sha256_lf": "ccab22df118d8f867820093aae27dd9e1d141d010a3ad9ebd9a9abbb9d0006c7"
@@ -339,6 +434,91 @@
       "sha256_lf": "a6ca6375c608ddbbf562791c7985401e9bf90d080477cae8ff8e78ea57a0dbe8"
     },
     {
+      "file": "A_STRICT_DEFORM_ANCHOR.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4cf89ce9591ef394d612a8eeae171f7dd44ea5772680e5d58c5445c2aad18d6a"
+    },
+    {
+      "file": "A_STRICT_DEFORM_ANGULAR_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "035ef59dd3b07ea3aacd4b7754df8ac37b96e2273d3d2cd2559470b50999d972"
+    },
+    {
+      "file": "A_STRICT_DEFORM_BLOCK.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "99e81f890361cedfbde45be28b6ef71f74fd768d4c8caa15b320cbde9bbdc8b8"
+    },
+    {
+      "file": "A_STRICT_DEFORM_DRIFT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "bd181dc832e42fb9dbe3ecd2a765e7f421aa1582e8d99dfe87671006b37faf6a"
+    },
+    {
+      "file": "A_STRICT_DEFORM_EARLY_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "bab0c97ff5dce62263a1dd7c19dbfdb93d16ae16c45be199a376b828ca5230f0"
+    },
+    {
+      "file": "A_STRICT_DEFORM_GRID.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e3626fdbd9442fc2af045c155cb1deb1d011b4753b9d44e35a60a4703504f5d4"
+    },
+    {
+      "file": "A_STRICT_DEFORM_HEIGHT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3a302ee5877a74e1a463bc6e3fd3eb20ed59733a51743d986c9d0de9b5127003"
+    },
+    {
+      "file": "A_STRICT_DEFORM_MEETING.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "77218e338abc4fbbe0ac7c77ad54066aebf50bdabfede53bd883cb84d5111758"
+    },
+    {
+      "file": "A_STRICT_DEFORM_MOMENTS_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4903c1e7e7fb100cdc3a303a52811647923d2c2a33e295471788ddd5138bc733"
+    },
+    {
+      "file": "A_STRICT_DEFORM_OMITTED.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "da69f1f29ec100e1ba1378167a74dcf74ab4563fb1509360f1bcf14414f15019"
+    },
+    {
+      "file": "A_STRICT_DEFORM_PIN.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "671a54febd54c556ccee0b5a0ccf939de573940906499ad9f3888773ff6fc09e"
+    },
+    {
+      "file": "A_STRICT_DEFORM_PIN_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "49f2767efd73d0edeacdb14bdbcfc6c0d0f332bb934f0150adeeac135a6648f4"
+    },
+    {
+      "file": "A_STRICT_DEFORM_RADIAL_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "74770b4c4d7e9c88a5b14da2c07180ba692b8f1584e478a1483cd6d22d928821"
+    },
+    {
+      "file": "A_STRICT_DEFORM_SINK.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "7b3e562e7ffb616430fedcc3a074e0225cc6384a46423dadd5b2b3f2c83a77f7"
+    },
+    {
+      "file": "A_STRICT_DEFORM_TIE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "aa722e314c7f26158971861bd1165873d969fbd470647f69752724eea4f0ceaf"
+    },
+    {
+      "file": "A_STRICT_DEFORM_TIE_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "0793fa4635a4dcaccb6ec00eed4945da4a011b55b0dcb735e00e1a127d7dc557"
+    },
+    {
+      "file": "A_STRICT_DEFORM_ZERO_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "dda236c8171597aa5542be18db54d42177887e90e2af6d3780012d7ce41ce169"
+    },
+    {
       "file": "A_STRICT_END_SMOOTHING.md",
       "python_blocks_executed": 0,
       "sha256_lf": "04122ebf088766e0ffa829ab36513c74652d75adc2a29e99f902407a0290d12f"
@@ -346,7 +526,7 @@
     {
       "file": "A_STRICT_GUIDE.md",
       "python_blocks_executed": 0,
-      "sha256_lf": "1c91079568589d90d4c0d0d2126148fa0fc4fad85d443cce8f3c16f8e894c39e"
+      "sha256_lf": "d315449da8fe8e94f90bb86c6e59eef975fb0a4bef3e4d0c3fb01f0cbd14cee7"
     },
     {
       "file": "A_STRICT_HARMONIC_CONE.md",
@@ -486,7 +666,7 @@
     {
       "file": "A_STRICT_PINNED_CYCLES.md",
       "python_blocks_executed": 0,
-      "sha256_lf": "2f7e717dd349f65a05125a136193b4a3bc50dd268c0e019b2fee95fe5dbd94b5"
+      "sha256_lf": "c32d17e6a17f4d7c1ac2f3e8f7812a44dedc037d3191d9d213613acdf3e88df9"
     },
     {
       "file": "A_STRICT_PINNED_CYCLES_REVIEW.md",
@@ -532,6 +712,176 @@
       "file": "A_STRICT_RADIAL_ZEROS.md",
       "python_blocks_executed": 0,
       "sha256_lf": "1ffa3c64c1a6fbf760fe9f3c3f3192c443c58af0469a429564f87ef6dc4d4fef"
+    },
+    {
+      "file": "A_STRICT_ROUTE_BINARY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4ea3ab96b53b7da314618aadfae0bb06b6d5e67a54e3539ae3b88cd81565da0d"
+    },
+    {
+      "file": "A_STRICT_ROUTE_CONE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d0686d8818148c12f399a8e266e1f87f726cce80f5b22aff681fadc621f7e798"
+    },
+    {
+      "file": "A_STRICT_ROUTE_CYCLES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3f4c717359d03cf6af77c32d5c0b86d83dc91f4f80e73b2706ea3e3ef2eaa343"
+    },
+    {
+      "file": "A_STRICT_ROUTE_GENERAL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c18bb253140f22b42b9179a54d743230424200e23d4b4429adc5a799a6269b31"
+    },
+    {
+      "file": "A_STRICT_ROUTE_INTERFACES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "53a5b91a480ede43df1c9561c0139448e6fab00e99ee5fc2570abbb26cdc82c3"
+    },
+    {
+      "file": "A_STRICT_ROUTE_LATE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c5590473f91d23f95b4cc8cf1797acc5ffe4a13182b8350efeeef8caf7b3de75"
+    },
+    {
+      "file": "A_STRICT_ROUTE_LOG.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "36b5e903c987a7243995454fbfbb525087b502033722d119d092b979a0d36ade"
+    },
+    {
+      "file": "A_STRICT_ROUTE_MOMENT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f11ddab4587be44df35173e5952fd8230dc1032edc62a6ba6f6112b1ef7bcd0f"
+    },
+    {
+      "file": "A_STRICT_ROUTE_PIN_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "c3da48d4657b9b031136db2790a036b71316878d4016b4f680db4736d5169d4a"
+    },
+    {
+      "file": "A_STRICT_ROUTE_PROJECTED.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f3a7c2fd6fc96fdcee1328ce7a26a9e3b0a3f305b59d857d55bb110884bff183"
+    },
+    {
+      "file": "A_STRICT_ROUTE_RANK.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9a696242d2a9f1236c9bb95530b4bf541c150004fbc31351a6b6fbae6009a46e"
+    },
+    {
+      "file": "A_STRICT_ROUTE_RANK_ONE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6335496e6908bceba4cecb0b0ab20ae73e2db4f22a59f991345440a38f5134ee"
+    },
+    {
+      "file": "A_STRICT_ROUTE_SHIFT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "776b15eb4cd83e53d7b1433279e5350548059a26b425be0557c6b9d301965801"
+    },
+    {
+      "file": "A_STRICT_ROUTE_SINGLETON.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b15b24d78d14d4ef5ad447db78fba4a28cb33807780d1b0a0398a76a2b989d88"
+    },
+    {
+      "file": "A_STRICT_ROUTE_SKEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "81edc08ed19d6b2866140d7c25ec093beed7010e3c1113f3fcd815139cd8f05d"
+    },
+    {
+      "file": "A_STRICT_ROUTE_TRANSVERSE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "9b9dd8e796b4501f385049fd4e4b62a2aff81c49a2aed364296df102a87c8a06"
+    },
+    {
+      "file": "A_STRICT_ROUTE_UNIT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b2b92596d9313efba46703e597d72151ae6c83081a7de1faa6e6c953389ea268"
+    },
+    {
+      "file": "A_STRICT_ROUTE_ZERO.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "03db1e61b6e49d739ed3372ab7082e7f7befa12a5bc8ba6643a7ac9a0cb3211e"
+    },
+    {
+      "file": "A_STRICT_SECOND_AUGMENT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "2e571cbae27b42fcba5d92ed8ef6ee5c9ced050b6631366c50efa7e4acfb72da"
+    },
+    {
+      "file": "A_STRICT_SECOND_BINARY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "57476a636a6aac9d5f40f640cf42ca3f2c818e3f5e9fc12403ed184b52318310"
+    },
+    {
+      "file": "A_STRICT_SECOND_CLOSE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "8d94687b675b50b6be1ae09bfb074fc7610d09c021512ebb7ef8e53997ac10d1"
+    },
+    {
+      "file": "A_STRICT_SECOND_CYCLES.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3393f519e30fbe8d832966e17aadef5e89e0ce588e6933fdc9db97e21668b65e"
+    },
+    {
+      "file": "A_STRICT_SECOND_EARLY.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f986bfec6241ee93ab7145d1e6814e84ba17ffb4cc44b5cc4b3b274c63f25f8d"
+    },
+    {
+      "file": "A_STRICT_SECOND_FINAL_PIN.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e8b5e4148ff3651ba3d86b8a83910f386ef29f6211fe880424c69456a9475ad3"
+    },
+    {
+      "file": "A_STRICT_SECOND_GRAPH.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "80d8f9527cc581a398e41548868df097793ed72b256f2eabd50cd2faaa4f2814"
+    },
+    {
+      "file": "A_STRICT_SECOND_GUIDE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "84a67095e6a17412c555aa2b123b919f650ba1375e65523aa3b7a5abff995e51"
+    },
+    {
+      "file": "A_STRICT_SECOND_LARGE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "16380d0d2c1dbba5a32c87d64d7a6cf80adc01c84098fd2aae1ff8d01741cf68"
+    },
+    {
+      "file": "A_STRICT_SECOND_MOMENTS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e557770c27a3279bd1bc54c0651e71bfef179ebd2fe0417bbddb1856adf0d1d8"
+    },
+    {
+      "file": "A_STRICT_SECOND_PENCIL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "63a860c7839f51d0c13cc1dfa696a86f95d34ca076434e165f530918ae4142da"
+    },
+    {
+      "file": "A_STRICT_SECOND_SCHUR.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "31ebfb3b071c80593224f9032289dea170de9059c8e32641548c8f709c6131e7"
+    },
+    {
+      "file": "A_STRICT_SECOND_SESSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3e6a75b912b7120ba01d4d91edf4bc2cf9f1d0b441bab24344300da4f08373da"
+    },
+    {
+      "file": "A_STRICT_SECOND_SIGN.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "7436b6b736df7a1fbc108b8fad6cc4253f6b97c668400a744277f12f8a7050cf"
+    },
+    {
+      "file": "A_STRICT_SECOND_SINGLETON.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "cdc06c78ea0d9de35189fa360dab3721f9a40735c279a76c84527c56b4407e07"
+    },
+    {
+      "file": "A_STRICT_SECOND_SQUARE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "355d4e055f746618b1c6a27576421440e5cd3f4c6c42cb1b68770ad0ad2e99b5"
     },
     {
       "file": "A_STRICT_SELFDUAL.md",
@@ -582,6 +932,176 @@
       "file": "A_SYMMETRIC_POWER_MONODROMY.md",
       "python_blocks_executed": 0,
       "sha256_lf": "5d192d34639031c0c388f90a97750b36cc9f31f07257430aaabdf328426a17fb"
+    },
+    {
+      "file": "A_WALL_ADJUNCTION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "15d47aaf50891b1f076f298dca311aa2757a89034dc1c827fe5f1ef43dc1d399"
+    },
+    {
+      "file": "A_WALL_CENTER_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "6efd6f9c69c12e6f8e25585f0ade631c0676a89469e1a579a617491f6c86e897"
+    },
+    {
+      "file": "A_WALL_COMPLEX.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ddd02b93d7f7237e25c730b08d82389c13b12e092fcbb293f707f03be8beafa8"
+    },
+    {
+      "file": "A_WALL_CONFIGURATION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "56fc143cefe8afe98330cf28a42d2badef810e99bbcd3b67a8c3bfd269f54d98"
+    },
+    {
+      "file": "A_WALL_CUBIC.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4a22ac309baa3a61f3813e5a8bf8904ce437c9b0663fe94ced9c87e120a30ed1"
+    },
+    {
+      "file": "A_WALL_CUBIC_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "42fad3fbadbd1810cd6e8daca64f1686ff5f337e0acbc6e67977c2f7a9d9555f"
+    },
+    {
+      "file": "A_WALL_EQUAL.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "b523119474730451a1da362e0e2743f168482f7e6339e3873bed56917ceb833b"
+    },
+    {
+      "file": "A_WALL_EVEN_DETERMINANT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "54f021efda46073a1b5643cbde7edc3e1d2a9d710b50cdfbc19ba5f371d6a64c"
+    },
+    {
+      "file": "A_WALL_EVEN_GUIDE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f87a8147d2bd96d5e82670c066ceef8e37f2ee0e938d8bca55dcdbcde333e0aa"
+    },
+    {
+      "file": "A_WALL_EVEN_SIGNS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "195996ef7191561f4d4eeccae1e14691d4c57003a4d156742227e53be3ffb7ee"
+    },
+    {
+      "file": "A_WALL_EXTERIOR.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "7b924e6ba0591b4165f2ed7007606dee62e187e3899a44247e2214244c63c89e"
+    },
+    {
+      "file": "A_WALL_FIVE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "e7312cbeeae6a6ef62d8467fa8654c1e78b56c8aa511eb371d42f9ed19991524"
+    },
+    {
+      "file": "A_WALL_INTERVAL_GUIDE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "161ff46d3471f006e066cdef4f79baa5f1e2e8e0d4967a4a521f29532a4eeef6"
+    },
+    {
+      "file": "A_WALL_JET.md",
+      "python_blocks_executed": 2,
+      "sha256_lf": "4d3f6cd0c835dad120cc8ea12747776ad53b3a6f50433125b3e8d8930d5d2771"
+    },
+    {
+      "file": "A_WALL_MIXED_CENTER.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "300f46c0839bdeec8a5077a63eb06d5e94bfbc49a2f6177a75f3e1aec3ebcddf"
+    },
+    {
+      "file": "A_WALL_ODD.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "384c22a5fa2a1cccf2e31a99b570c8a3aeccaef7e6a4c85bd3511916fdb561d5"
+    },
+    {
+      "file": "A_WALL_ONE_SIGN.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "7e58166bc3107937933ae01ebec8eda7ada77d00fc69731b74f2d70f3bae8b64"
+    },
+    {
+      "file": "A_WALL_PRODUCTS.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "2143021910e28c6ce1816c7c8b5a91b31608b486a46844d9d93fbd164b6d8b01"
+    },
+    {
+      "file": "A_WALL_QUARTIC.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "4c6714a4b353f0d7ff8b8685d2f48fbf363db195a511a2efd6bb8fd42271adc3"
+    },
+    {
+      "file": "A_WALL_RANK_TWO.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "3e957acfd72bd36fbe4db845de8d08daeaad7a3bd6e84dd9adbe9005506f35ef"
+    },
+    {
+      "file": "A_WALL_REAL_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "f5d258842fcf8280812c4a23df2784f4a7acc31d2129f361c2ff1ca4b5ef0d8f"
+    },
+    {
+      "file": "A_WALL_SCALE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "629645acaa784d52f26eb1f8264939af68bcc95647931e7d2b9821be288f3d0b"
+    },
+    {
+      "file": "A_WALL_SIGN_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "736d1a9cd8d8b687c7054f88cbec0b12a13d8eae37d8a4626ebeff4c912450e0"
+    },
+    {
+      "file": "A_WALL_SIX.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a638ac9b4dc6f6c4333da570ddc07a16097b8864e07bb34691ae6491c17c5090"
+    },
+    {
+      "file": "A_WALL_SIX_DIMENSION.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "30cb096624462e955c0a64c94804d77e55aab9ea572f832a24428cda2c352e7b"
+    },
+    {
+      "file": "A_WALL_SIX_REDUCE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a3c1364c36b36381ea78496a9418126a6992221a1dda7556bf3ffaf13b2fd280"
+    },
+    {
+      "file": "A_WALL_SIX_TANGENT.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "a1599462c33a2df832614cc4248a57635c1e218464f1d37db4ce809744ded621"
+    },
+    {
+      "file": "A_WALL_SIZE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "0c18de437ea3a244f58b916eedcff660e8d8eabfdf49116fd36b0742eef5ac64"
+    },
+    {
+      "file": "A_WALL_SIZE_MORE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "44b790c6fae4905d71ee3ee1852623a48391099ce7bc9f2cb7d24b875ecef77a"
+    },
+    {
+      "file": "A_WALL_THREE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ea840a325c442979355b3574a04b6d4646c364b7f0f7c0a0b5d9cf7f391f9fec"
+    },
+    {
+      "file": "A_WALL_TRANSFER.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "d9b2cf9967fa4d2a0302eee5d0d7f34a23157cc9adae2752e955d5e5e06ba256"
+    },
+    {
+      "file": "A_WALL_TWO_SIGN.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "ceca04f6fa3aab5bdd5ddf1e7de269f30501684657a51ea4b8c7b0bd995bbff3"
+    },
+    {
+      "file": "A_WALL_UNIFORM_REVIEW.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "83c229edac95f9c37ea714f1ef83e22c0b65f35c74f3b4cefaa2a58edab77350"
+    },
+    {
+      "file": "A_WALL_ZERO_VALUE.md",
+      "python_blocks_executed": 0,
+      "sha256_lf": "2816e382aa95f57ab0a9accb80f24ffc1fe821a42fcf2699de1c67037adedc9d"
     },
     {
       "file": "A_THREE_BOX_HOOK.md",
@@ -2431,7 +2951,7 @@
     {
       "file": "IRREDUCIBLE_MONODROMY_CLASSIFICATION.md",
       "python_blocks_executed": 0,
-      "sha256_lf": "9012a08564b0217165c244d36b93be22c60b0733203989b5c01587c4c9583ad6"
+      "sha256_lf": "ce0c0d86c7cda0ac17d544b9b17014e49f6b8a629664e4a23f0d001b847f59ac"
     },
     {
       "file": "IRREDUCIBLE_MONODROMY_REVIEW.md",
@@ -2566,7 +3086,7 @@
     {
       "file": "PROOF_STATUS.md",
       "python_blocks_executed": 1,
-      "sha256_lf": "8be7c404a1d548386c0093ec97196107fd8a75639db6f3af62d89c8fe1788ebf"
+      "sha256_lf": "9155c147404a9a24fd0b42cefab4318c1c39250432f4f8b44487ee6cb3fdff6f"
     },
     {
       "file": "PURE_STRETCH_FIRST_LOSS.md",
@@ -2626,7 +3146,7 @@
     {
       "file": "REGULAR_LIFT_AND_SIGN.md",
       "python_blocks_executed": 1,
-      "sha256_lf": "ed797b9f568af4003306485ab8053e4c1e9c8267358a92c43c73b066d236630b"
+      "sha256_lf": "0a66711e7d669b83fa7e1c7f7d0cd582aa5b1fc6fad4d163497426a8d8a5f7b5"
     },
     {
       "file": "REGULAR_MONODROMY_AUDIT.md",
@@ -2646,7 +3166,7 @@
     {
       "file": "RESEARCH_LEDGER.md",
       "python_blocks_executed": 0,
-      "sha256_lf": "7b91aefda54d776f4baa2452b6b30c8a23502f585f6f46a3b388bc65c3a67188"
+      "sha256_lf": "6e85a741a62a2db08c11b38080dffe955b1c94f2d0eb2aea48cd9882aab2c9c9"
     },
     {
       "file": "RHO_ESCAPE_AND_DEGREE.md",
@@ -3359,7 +3879,7 @@
       "sha256_lf": "2414d8152e783fffd714dbdbb9efd86958d72582dfadac98f48d6cebbc496982"
     }
   ],
-  "local_links_and_anchors_checked": 7938,
-  "python_blocks_executed": 4,
+  "local_links_and_anchors_checked": 9004,
+  "python_blocks_executed": 6,
   "scope": "Python fences executed in reading order in a fresh namespace per document; local links and anchors checked. Shell snippets and external URLs were not automatically executed or crawled."
 }

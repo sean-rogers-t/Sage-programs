@@ -1,15 +1,26 @@
 # How much freedom is there to permute the inverses of a Springer map?
 
-**Strict type A update, 14 December 2026.** The
-[proof guide](A_STRICT_GUIDE.md) gives the joint packet
-and lift results for all inputs of \(\mathrm{SL}_5\)
-and \(\mathrm{SL}_{2^k+2}\) with \(k\ge2\), and two
-families in every rank. See the [label theorem](A_STRICT_THREE.md),
-[self-dual theorem](A_STRICT_SELFDUAL_PAIRED.md) and
-[mixed comparison](A_STRICT_MIXED.md) for exact hypotheses.
-For general strictly dominant type A the decision procedure
-below remains stronger in scope. The assertion that it always
-returns independent full symmetric packet groups is open.
+**Type A wall update, 15 December 2026.** For \(n\ge5\), take
+a list with each support a consecutive interval of at least
+two nodes. The [interval theorem](A_WALL_INTERVAL_GUIDE.md)
+gives a full decision by signs and deck totals. The
+[sign theorem](A_WALL_THREE.md) removes the sign test entirely
+if each wall entry has at most three odd labels. Any strictly
+dominant entries are allowed in the same list. The
+[six-letter proof](A_WALL_SIX.md) removes the condition
+for every interval in that size.
+
+**Strict type A, 14 December 2026.** The [joint theorem and proof guide](A_STRICT_SECOND_GUIDE.md)
+gives the product of full symmetric groups on the retained
+packets in every rank of \(\mathrm{SL}_n\), with the rank-one
+conventions stated separately. On individual inverse points
+keep the simultaneous deck totals. The [two-function count](A_STRICT_SECOND_SIGN.md)
+settles changing incidence even when the endpoint cover has
+positive genus. The proof also needs the higher contact
+comparisons, [independent checks](A_STRICT_SECOND_SESSION.md)
+and the [group transfer](A_STRICT_CHANGE_GLOBAL.md).
+The exact number of complex folds over the branch is a
+stronger question and remains open.
 
 **E8 update, 14 December 2026.** The [all-weights theorem](E8_ALL_CLASSIFICATION.md)
 gives the full symmetric group on actual inverses, with
@@ -158,7 +169,7 @@ The decisive [E6 argument](E6_SIGNED_SESSION.md) instead keeps a real plane of a
 
 For any one of E8, E7 or E6 take **any finite list of distinct strictly dominant weights**. Every combination of packet permutations occurs along one common loop. In E7 and E8 all individual actions occur independently on actual points. In E6 compute the joint central totals by the common meridian rule. For instance, distinct duals with triples can individually admit every total while their two totals must sum to zero. All statements hold on all three bases. See the [joint theorem and proof](STRICT_EXCEPTIONAL_MONODROMY.md). It separates even incomparable weights by identifying a vertex profile on a local image branch. In E8 this needs the additional [harmonic boundary argument](E8_HARMONIC_BOUNDARY.md).
 
-The [signed classical comparison](SIGNED_JOINT_BRANCH.md) and [F4 comparison](F4_JOINT_BRANCH.md) also give independent symmetric packet actions, with the usual even-order dual identifications in the signed classical types. In B, C and D one must still compute the joint deck totals in the correct abelianization on the chosen base. In F4 there are no lifts. Thus among strictly dominant irreducibles, type A in higher rank is the outstanding unrestricted packet-sign problem in this program.
+The [signed classical comparison](SIGNED_JOINT_BRANCH.md) and [F4 comparison](F4_JOINT_BRANCH.md) also give independent symmetric packet actions, with the usual even-order dual identifications in the signed classical types. In B, C and D one must still compute the joint deck totals in the correct abelianization on the chosen base. In F4 there are no lifts. The [strict type A theorem](A_STRICT_SECOND_GUIDE.md) now supplies the remaining unrestricted packet signs. Together these results cover all strictly dominant inputs, with the low-rank conventions stated in the respective theorems.
 
 There is a separate proof for dominance chains in E7, E8 and self-dual E6. It remains useful in other types and avoids the hardest boundary calculations.
 
@@ -242,8 +253,16 @@ One decisive counterexample would be an additional invariant partition on deck o
 
 ## What is still open and where to resume
 
-1. **Propagate the symmetric action on chamber walls.** The [finite-exception theorem](FINITE_EXCEPTION_MONODROMY.md) and [wall extension](INDEPENDENT_ZERO_SINGLE_FOLD.md) give new ways to find a single transposition. Showing that its conjugates connect all packets still requires a separate argument. Try to prove that connectivity by support of the highest weight.
-2. **Finish strict type A.** Prove unconditional oddness in higher rank and distinguish different branches after accounting for duality. In the signed classical types, simplify the deck total tests on the requested base.
+1. **Propagate symmetric actions on chamber walls.** For
+   [type A intervals](A_WALL_INTERVAL_GUIDE.md) the outstanding
+   uniform sign step starts at four odd labels. A two-cluster
+   initial form can already have degree six. Seek a bound
+   on actual moving inverses at such contacts. For other
+   supports the [finite-exception theorem](FINITE_EXCEPTION_MONODROMY.md)
+   and [wall extension](INDEPENDENT_ZERO_SINGLE_FOLD.md)
+   provide methods for obtaining a transposition. Connectivity
+   of its conjugates is a separate obligation.
+2. **Reduce the lift calculations.** Give a short rule for joint deck totals in classical types on each base. In type A the [one-letter theorem](A_STRICT_LIFTS.md) already reduces the calculation for strict weights to selected coefficients and a reflection evaluation.
 3. **Turn the E6 total test into a short rule in the labels.** We now know both possible outcomes in infinite families and can compute the subgroup for arbitrary input. The 27-height rule already does this on the shifted three-sublattice. A general short classification would avoid the large boundary or matrix calculations. The same question makes sense simultaneously for several weights.
 4. **Count actual folds.** In fixed type only finitely many strictly dominant weights can fail the single-packet prediction. No useful cutoff or counterexample is known here. Either an effective small bound or an argument excluding simultaneous folds even there would strengthen the geometry.
 5. **Compute degree more directly.** General elimination, Euler and weight matrix tests terminate. The [degree deficit](DEGREE_DEFICIT.md) and [forced facet inertia](STRETCH_FACET_INERTIA.md) quantify two kinds of loss. A practical closed degree rule without large matrices or a resolution would go further. Arithmetic specialization and the minimum over all equivariant rational maps are separate problems.

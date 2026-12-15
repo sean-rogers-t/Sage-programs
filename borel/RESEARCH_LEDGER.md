@@ -1,6 +1,96 @@
 # Springer and Borel research ledger
 
-## 14 December 2026, strictly dominant type A
+## 15 December 2026, type A chamber walls with consecutive support
+
+**Project theorem.** For fixed \(n\ge5\) use any finite list of
+complex \(\mathrm{SL}_n\) irreducibles with positive labels on
+one interval of length at least two and zero elsewhere. This
+includes the strict case. Use the trace-normalized
+Springer–Cayley map with differential the identity at one.
+Keep the simply connected lattice \(P\), the effective
+\(Q+\mathbb Z\lambda\) and the dual and packet conventions of
+the strict theorem below. No parabolic or integral cycle
+comparison enters this statement.
+
+* The simultaneous packet group contains the product of
+  alternating groups. The exact group on inverse points is
+  the full preimage of an explicit subgroup of packet signs
+  and deck totals. A polynomial of a single diagonal letter
+  determines the subgroup on all three bases. See
+  [the theorem and prescription](A_WALL_INTERVAL_GUIDE.md).
+* If each **wall** input has at most three odd Dynkin labels,
+  the packet group is the product of full symmetric groups,
+  independently of the joint totals. This includes all
+  two-node and three-node intervals and all the intervals
+  under consideration in \(\mathrm{SL}_5\). See
+  [the joint sign proof](A_WALL_THREE.md). Even for an
+  unrestricted interval list, every input with at most
+  three odd labels has a free sign. Keep its deck total.
+  The [six-letter extension](A_WALL_SIX.md) also includes
+  every such interval in \(\mathrm{SL}_6\). It uses a
+  sixth-degree potential, its first exchanged quadratic
+  and a dimension bound on the inverse of a line under
+  their combined gradient.
+* The [equal-height theorem](A_WALL_EQUAL.md) excludes
+  competing real inverses outside the marked packet in
+  arbitrary rank at the marked monomial height. The key
+  [weighted identity](A_WALL_JET.md), §8, works at any
+  nonzero real Schur evaluation with nonzero letters,
+  including arbitrary repetitions. See also the
+  [sum of squares check](A_WALL_UNIFORM_REVIEW.md).
+  Greater-height competition is a separate problem.
+* The finite degree and angular size reductions, real jet
+  comparisons and independent character checks are detailed
+  in the [session record](A_STRICT_SECOND_SESSION.md).
+  These are internal checks. The trace projection and
+  torus formula are published inputs cited in the guide.
+
+**Open.** Remove the general sign test for longer intervals
+in \(\mathrm{SL}_n\) with \(n\ge7\).
+With four odd labels a face can have order six. No failure
+of symmetric monodromy follows from that local example.
+Disconnected supports and single supported nodes require
+separate arguments. Earlier results for individual such
+families remain in force. The generic complex fold count
+is stronger than the sign statement.
+
+## 14 December 2026, strictly dominant type A in every rank
+
+**Project theorem.** For every \(n\ge3\) take any finite list
+of strictly dominant irreducibles of complex \(\mathrm{SL}_n\)
+at the same general target. Normalize each trace projection by
+\(d\theta(1)=I\). On the torus of the simply connected group
+the weight lattice is \(P\), on the effective torus it is
+\(Q+\mathbb Z\lambda\). Remove repetitions and identify duals
+of even central order. The joint geometric permutation group
+on packets is the direct product of the full symmetric groups.
+On the actual inverse points take the full inverse image of
+the attainable joint deck totals. The
+[theorem and proof guide](A_STRICT_SECOND_GUIDE.md) gives
+the finite total calculation, changes of base and the separate
+rank-one conventions. This is a statement about inverse covers,
+independent of parabolic choice and integral Borel images.
+
+The new ingredient is independent odd packet permutations
+on the ordered base, supplied by distinct nonconical branches.
+The [two-function count](A_STRICT_SECOND_SIGN.md) rules out
+changing endpoint incidence, and [logarithmic projection](A_STRICT_ROUTE_LOG.md)
+with the [cycle bound](A_STRICT_SECOND_CYCLES.md) treats
+positive angular rank. The [two weighted moments](A_STRICT_SECOND_MOMENTS.md),
+[fixed-ratio motion](A_STRICT_SECOND_CLOSE.md) and
+[transpose interpolation](A_STRICT_SECOND_FINAL_PIN.md) close
+the last isolated-letter case. See the [audit record](A_STRICT_SECOND_SESSION.md)
+and [group comparison](A_STRICT_CHANGE_GLOBAL.md).
+
+This resolves the sign obligations recorded in the earlier
+entry below. It leaves the single-fold question open. The
+proof excludes other real critical packets in the marked
+chart. It does not count the conjugate nonreal pairs.
+These are internal proofs and checks. The external sources
+supply the construction, weight formula and background
+results as cited. No priority claim is made.
+
+## 14 December 2026, strictly dominant type A (first session)
 
 **Partial all-rank classification.** The
 [proof guide](A_STRICT_GUIDE.md) separates the packet

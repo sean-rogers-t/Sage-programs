@@ -405,8 +405,9 @@ and total degree at least five there must be at least
 three \(R\)'s. Before the first \(R\) of each column except
 possibly one, and between successive \(R\)'s in a column,
 there must be a \(J\). This consumes at least two.
-If two \(R\)'s are in one column there must then be an
-\(RJR\), giving an extra \(1/2\) or more in order by the
+For \(t>0\) the cost \(1+3t\) already exceeds \(D\).
+For \(t=0\), if two \(R\)'s are in one column there must
+be an \(RJR\), giving an extra \(1/2\) or more by the
 trace identity. If the three \(R\)'s lie in three columns
 the two columns starting with \(JR\) are proportional.
 Thus all terms of degree at least five have order greater
